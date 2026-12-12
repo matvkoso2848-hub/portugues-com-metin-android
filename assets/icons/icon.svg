@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Português com Metin">
+  <rect width="512" height="512" rx="108" fill="#183d4b"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="#2d6477" stroke-width="6"/>
+  <path d="M108 150 C108 132 122 120 140 120 L256 140 L372 120 C390 120 404 132 404 150 L404 358 C404 374 392 386 376 386 L256 368 L136 386 C120 386 108 374 108 358 Z" fill="#f6f2e9"/>
+  <path d="M256 140 L256 368" stroke="#c8d4cf" stroke-width="8" stroke-linecap="round"/>
+  <path d="M144 196 H224 M144 238 H224 M144 280 H208" stroke="#183d4b" stroke-width="14" stroke-linecap="round"/>
+  <path d="M288 196 H368 M288 238 H368 M288 280 H352" stroke="#183d4b" stroke-width="14" stroke-linecap="round"/>
+  <path d="M312 126 L360 120 L360 226 L336 206 L312 226 Z" fill="#2f8c5b"/>
+  <circle cx="176" cy="332" r="24" fill="#b5643d"/>
+  <circle cx="336" cy="332" r="18" fill="#d49b35"/>
+</svg>
