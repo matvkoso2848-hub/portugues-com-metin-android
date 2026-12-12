@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-labelledby="title desc">
+<title>Porta entreaberta</title><desc>Uma porta de madeira aberta numa parede clara, com luz a entrar.</desc>
+<rect width="360" height="220" rx="22" fill="#f1eee3"/><rect x="62" y="18" width="236" height="184" rx="8" fill="#d9cdbb"/>
+<rect x="103" y="28" width="150" height="174" rx="3" fill="#8e684e"/><path d="M119 42h118v146H119z" fill="#b88762"/><path d="M119 42h118v146H119z" fill="none" stroke="#76553f" stroke-width="5"/><path d="M131 55h94v58h-94zM131 124h94v51h-94z" fill="none" stroke="#d9ad83" stroke-width="5"/>
+<path d="M237 28l67 19v155l-67-14z" fill="#d7a77e" stroke="#76553f" stroke-width="5"/><path d="M253 49l37 11v117l-37-8z" fill="#e9c59d"/><circle cx="269" cy="116" r="5" fill="#806044"/>
+<path d="M0 202h360v18H0z" fill="#d5c8b7"/><path d="M252 189l56 13H252z" fill="#f2d995" opacity=".8"/>
+</svg>

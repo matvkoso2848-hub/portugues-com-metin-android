@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d"><title id="t">Pequeno</title><desc id="d">Um pequeno vaso com uma planta ao lado de um vaso muito maior, mostrando a diferença de tamanho.</desc>
+<rect width="720" height="420" rx="28" fill="#f5eddb"/><path d="M0 340 Q180 315 360 340 T720 335 V420 H0Z" fill="#dce5cf"/>
+<ellipse cx="220" cy="345" rx="95" ry="18" fill="#c9b99c"/><path d="M150 245 H290 L270 340 H170Z" fill="#d88c75" stroke="#9f6f5e" stroke-width="6"/><ellipse cx="220" cy="245" rx="70" ry="17" fill="#e7a18a" stroke="#9f6f5e" stroke-width="6"/>
+<path d="M220 245 Q220 185 220 145" stroke="#6f966d" stroke-width="9" fill="none"/><path d="M220 195 Q170 150 150 180 Q170 215 220 205 M220 175 Q265 125 290 155 Q270 190 220 185" fill="#91ad7d"/>
+<ellipse cx="500" cy="345" rx="125" ry="20" fill="#c9b99c"/><path d="M400 190 H600 L570 340 H430Z" fill="#e2b978" stroke="#a47d56" stroke-width="7"/><ellipse cx="500" cy="190" rx="100" ry="22" fill="#edca91" stroke="#a47d56" stroke-width="7"/>
+<path d="M500 190 Q500 100 500 65" stroke="#6f966d" stroke-width="12" fill="none"/><path d="M500 130 Q425 60 390 100 Q420 160 500 145 M500 110 Q575 35 615 80 Q585 145 500 130" fill="#91ad7d"/></svg>

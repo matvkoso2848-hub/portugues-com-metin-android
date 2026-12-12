@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-labelledby="title desc">
+<title>Mesa de madeira</title><desc>Mesa de madeira com quatro pernas e um livro pousado no tampo.</desc>
+<rect width="360" height="220" rx="22" fill="#f1eee3"/><circle cx="278" cy="49" r="25" fill="#e8dfc9"/><path d="M45 166h270" stroke="#d2c7b7" stroke-width="8" stroke-linecap="round"/>
+<path d="M63 103q0-10 12-10h210q12 0 12 10v22H63z" fill="#b9835d"/><path d="M63 103h234v20H63z" fill="#d09b70"/><path d="M83 123l-12 79h20l17-79M263 123l17 79h20l-16-79" fill="#8d6549"/>
+<path d="M126 88q20-16 43-5l28 13q-22-8-42 6z" fill="#e8d7b9" stroke="#94795f" stroke-width="3"/><path d="M169 83q18-9 36 2l23 13q-21-7-39 7z" fill="#fff8e8" stroke="#94795f" stroke-width="3"/><path d="M170 84l1 27" stroke="#94795f" stroke-width="2"/>
+<path d="M95 95h170" stroke="#e6b78d" stroke-width="4" opacity=".7"/>
+</svg>

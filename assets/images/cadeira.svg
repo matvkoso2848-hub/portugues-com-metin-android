@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-labelledby="title desc">
+<title>Cadeira de madeira</title><desc>Cadeira de madeira com assento, quatro pernas e encosto.</desc>
+<rect width="360" height="220" rx="22" fill="#f1eee3"/><ellipse cx="180" cy="198" rx="105" ry="11" fill="#ddd5c7"/>
+<path d="M112 36q0-9 9-9h118q9 0 9 9v85H112z" fill="#c18c62" stroke="#865e43" stroke-width="6"/><path d="M128 43v67M180 42v68M232 43v67" stroke="#e0b18a" stroke-width="7" stroke-linecap="round"/>
+<path d="M96 116q0-9 11-9h146q11 0 11 9v24H96z" fill="#d6a174" stroke="#865e43" stroke-width="5"/><path d="M112 139l-12 61h18l17-61M238 139l17 61h18l-17-61" fill="#956b4c" stroke="#76543e" stroke-width="3"/><path d="M108 145l-3 42M252 145l4 42" stroke="#c18c62" stroke-width="5"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d"><title id="t">Bonito</title><desc id="d">Um jardim bonito e colorido, com flores, borboletas e um pequeno caminho.</desc>
+<rect width="720" height="420" rx="28" fill="#f5eddb"/><circle cx="585" cy="85" r="42" fill="#efc77f"/><path d="M0 290 Q180 250 360 290 T720 280 V420 H0Z" fill="#cbdcc2"/>
+<path d="M270 420 Q330 330 360 285 Q390 330 450 420Z" fill="#e7d5b6"/>
+<g stroke="#6f966d" stroke-width="8" stroke-linecap="round"><path d="M150 330 V230 M230 350 V245 M510 340 V220 M600 350 V250"/></g>
+<g fill="#d98c83"><circle cx="150" cy="220" r="22"/><circle cx="125" cy="240" r="18"/><circle cx="175" cy="240" r="18"/></g><circle cx="150" cy="240" r="12" fill="#efc77f"/>
+<g fill="#e8b66f"><circle cx="230" cy="235" r="22"/><circle cx="205" cy="255" r="18"/><circle cx="255" cy="255" r="18"/></g><circle cx="230" cy="255" r="12" fill="#fff3d5"/>
+<g fill="#91a9c2"><circle cx="510" cy="210" r="22"/><circle cx="485" cy="230" r="18"/><circle cx="535" cy="230" r="18"/></g><circle cx="510" cy="230" r="12" fill="#efc77f"/>
+<g fill="#d98c83"><circle cx="600" cy="240" r="22"/><circle cx="575" cy="260" r="18"/><circle cx="625" cy="260" r="18"/></g><circle cx="600" cy="260" r="12" fill="#fff3d5"/>
+<path d="M340 135 Q300 95 280 125 Q295 160 340 145 Q380 95 400 125 Q385 160 340 145Z" fill="#d98c83"/><path d="M340 140 V175" stroke="#6f7663" stroke-width="4"/></svg>

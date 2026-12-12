@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-labelledby="title desc">
+<title>Cozinha acolhedora</title><desc>Cozinha com armários, bancada, fogão e janela com luz natural.</desc>
+<rect width="360" height="220" rx="22" fill="#f1eee3"/><rect x="30" y="28" width="116" height="82" rx="7" fill="#d5e4df" stroke="#a4b9ae" stroke-width="5"/><path d="M88 31v76M33 69h110" stroke="#fffaf0" stroke-width="5"/><circle cx="116" cy="49" r="12" fill="#edc875"/>
+<rect x="177" y="30" width="145" height="74" rx="7" fill="#c99b77"/><path d="M249 30v74" stroke="#f0d4b3" stroke-width="5"/><circle cx="235" cy="68" r="3" fill="#795b45"/><circle cx="263" cy="68" r="3" fill="#795b45"/>
+<rect x="24" y="122" width="312" height="22" rx="5" fill="#b88967"/><rect x="37" y="144" width="286" height="60" fill="#e1d2be"/><rect x="49" y="151" width="103" height="53" rx="4" fill="#b6c4ae"/><rect x="166" y="151" width="145" height="53" rx="4" fill="#d0b69c"/>
+<rect x="178" y="111" width="104" height="12" rx="4" fill="#8b8f83"/><rect x="187" y="96" width="86" height="15" rx="4" fill="#aab3a5"/><circle cx="205" cy="104" r="7" fill="#5f6b61"/><circle cx="254" cy="104" r="7" fill="#5f6b61"/>
+<path d="M65 160h70M184 165h108" stroke="#f5ead8" stroke-width="4" stroke-linecap="round"/>
+</svg>

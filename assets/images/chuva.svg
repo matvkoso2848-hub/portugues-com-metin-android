@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d"><title id="t">Chuva</title><desc id="d">Nuvens no céu deixam cair gotas de chuva sobre um guarda-chuva e uma poça.</desc>
+<rect width="720" height="420" rx="28" fill="#e8eff0"/><path d="M0 335 Q180 305 360 338 T720 330 V420 H0Z" fill="#cbdccf"/>
+<g fill="#fffdf8" stroke="#9aaeb0" stroke-width="5"><circle cx="245" cy="125" r="52"/><circle cx="305" cy="105" r="67"/><circle cx="370" cy="132" r="50"/><rect x="215" y="130" width="205" height="52" rx="26"/></g>
+<g fill="#82a8bb"><path d="M245 205 Q220 245 245 255 Q270 245 245 205Z"/><path d="M330 205 Q305 245 330 255 Q355 245 330 205Z"/><path d="M410 220 Q385 260 410 270 Q435 260 410 220Z"/><path d="M500 165 Q475 205 500 215 Q525 205 500 165Z"/></g>
+<path d="M155 285 Q250 145 345 285 Q315 265 285 285 Q255 265 225 285 Q190 265 155 285Z" fill="#d88c75" stroke="#8b6f65" stroke-width="5"/><path d="M250 280 V345 Q250 370 275 360" fill="none" stroke="#8b6f65" stroke-width="10" stroke-linecap="round"/>
+<ellipse cx="500" cy="355" rx="115" ry="20" fill="#a8c8d1"/><ellipse cx="500" cy="350" rx="72" ry="9" fill="#d8e8e9"/></svg>

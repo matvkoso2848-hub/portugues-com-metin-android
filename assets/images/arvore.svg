@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-labelledby="t d"><title id="t">Árvore</title><desc id="d">Uma árvore verde com tronco castanho, raízes, folhas e pequenas flores à sua volta.</desc>
+<rect width="720" height="420" rx="28" fill="#f5eddb"/><path d="M0 350 Q180 320 360 350 T720 345 V420 H0Z" fill="#dce5cf"/>
+<path d="M320 355 Q350 275 340 190 Q335 155 365 130 Q395 160 385 205 Q380 280 420 355Z" fill="#a96f4d"/>
+<path d="M357 235 Q290 185 250 145 M370 205 Q435 155 470 115 M350 275 Q285 260 245 225" fill="none" stroke="#a96f4d" stroke-width="22" stroke-linecap="round"/>
+<path d="M360 355 Q320 375 285 390 M370 355 Q405 380 455 390 M355 355 Q350 385 340 400" fill="none" stroke="#8c6248" stroke-width="12" stroke-linecap="round"/>
+<g fill="#91ad7d"><circle cx="255" cy="145" r="78"/><circle cx="340" cy="95" r="92"/><circle cx="435" cy="135" r="82"/><circle cx="485" cy="205" r="65"/><circle cx="250" cy="225" r="65"/><circle cx="360" cy="190" r="94"/></g>
+<g fill="#b8c99c"><circle cx="295" cy="95" r="25"/><circle cx="405" cy="80" r="28"/><circle cx="470" cy="150" r="22"/><circle cx="285" cy="205" r="20"/></g>
+<g fill="#e8b66f"><circle cx="155" cy="350" r="9"/><circle cx="178" cy="365" r="7"/><circle cx="535" cy="350" r="9"/><circle cx="560" cy="365" r="7"/></g></svg>
