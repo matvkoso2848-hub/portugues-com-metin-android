@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-PT" data-variety="pt-PT">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#183d4b"><title>Português com Metin</title>
+  <meta name="description" content="Portuguese learning PWA with eleven games, localized vocabulary, swipe-enabled flashcards and local study music">
+  <meta property="og:title" content="Português com Metin">
+  <meta property="og:description" content="Portuguese learning PWA with eleven games, localized vocabulary, swipe-enabled flashcards and local study music">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Português com Metin">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div class="brand">Português <span>com Metin</span></div><div class="header-actions"><span id="connectionStatus" class="connection-status" role="status">A verificar ligação…</span><button id="installAppBtn" class="quiet install-app-btn" type="button" hidden>📲 Instalar App</button><button id="varietyBtn" class="quiet">Português europeu ▾</button></div></header>
+<main>
+<section class="welcome"><p class="eyebrow">O teu espaço de aprendizagem</p><h1>Aprende português, uma etapa de cada vez.</h1><p>Descobre palavras, compreende a gramática, pratica e acompanha o teu progresso.</p></section>
+<nav class="tabs" aria-label="Navegação"><button data-view="home" class="active">Início</button><button data-view="plan">Plano</button><button data-view="words">Vocabulário</button><button data-view="grammar">Gramática</button><button data-view="daily">Dia a dia</button><button data-view="lingua">Língua &amp; Cultura</button><button data-view="library">Biblioteca</button><button data-view="cards">Cartões</button><button data-view="games">Jogos</button><button data-view="music">Música</button><button data-view="progress">Progresso</button><button data-view="settings">Definições</button></nav>
+<section id="app" aria-live="polite"></section>
+</main>
+<div id="pcmAudioToast" class="audio-toast-bar" role="status" aria-live="polite" hidden></div>
+<aside id="musicDock" class="music-dock" hidden aria-label="Leitor de música"><audio id="musicAudio" preload="metadata"></audio><div class="music-dock-title"><span class="music-note">♫</span><span id="musicNowTitle">—</span></div><div class="music-dock-controls"><button id="musicPrev" type="button" aria-label="Faixa anterior">|◀</button><button id="musicPlayPause" type="button" aria-label="Reproduzir">▶</button><button id="musicNext" type="button" aria-label="Faixa seguinte">▶|</button><button id="musicShuffle" type="button" aria-label="Baralhar" aria-pressed="false">⤨</button><button id="musicRepeat" type="button" aria-label="Repetição: off" aria-pressed="false">↻</button><span id="musicTime">0:00 / 0:00</span><input id="musicSeek" type="range" min="0" max="100" value="0" aria-label="Posição da música"><button id="musicHide" type="button" aria-label="Fechar leitor">×</button></div></aside><footer>Português com Metin · Aprende ao teu ritmo</footer>
+<script src="assets/vendor/leaflet/leaflet.js"></script><script src="assets/vendor/leaflet/topojson-client.min.js"></script><script src="grammar-data.js"></script><script src="daily-data.js"></script><script src="conversation-data.js"></script><script src="lingua-data.js"></script><script src="vocab-extra-data.js"></script><script src="app.js"></script>
+</body></html>

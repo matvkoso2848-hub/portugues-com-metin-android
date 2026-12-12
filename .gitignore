@@ -1,0 +1,9 @@
+.env
+node_modules/
+data/word-cache.json
+data/word-cache.json.tmp
+data/user-vocabulary.json
+data/user-vocabulary.json.tmp
+www/
+android/
+*.apk

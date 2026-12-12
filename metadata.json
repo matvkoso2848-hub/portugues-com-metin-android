@@ -1,0 +1,6 @@
+{
+  "name": "Português com Metin",
+  "description": "Portuguese learning PWA with eleven games, localized vocabulary, swipe-enabled flashcards and local study music",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

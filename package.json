@@ -1,0 +1,17 @@
+{
+  "name": "portugues-com-metin",
+  "version": "2.26.0",
+  "private": true,
+  "description": "Portuguese learning PWA with eleven games, localized vocabulary, swipe-enabled flashcards and local study music",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "prepare:android": "node scripts/prepare-android-web.js",
+    "build:apk": "node scripts/build-local-apk.js",
+    "build": "node --check app.js && node --check server.js && node --check sw.js && node --check vocab-extra-data.js",
+    "lint": "node --check app.js && node --check server.js && node --check sw.js && node --check grammar-data.js && node --check daily-data.js && node --check conversation-data.js && node --check lingua-data.js && node --check vocab-extra-data.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
