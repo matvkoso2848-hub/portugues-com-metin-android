@@ -1,5 +1,5 @@
-const CACHE="pcm-v2336";
-const IMG_CACHE="pcm-img-v2336";
+const CACHE="pcm-v2341";
+const IMG_CACHE="pcm-img-v2341";
 const MAX_IMG_CACHE=90;
 const CORE=[
   "./",
@@ -17,13 +17,19 @@ const CORE=[
   "./conversation-data.js",
   "./lingua-data.js",
   "./vocab-extra-data.js",
+  "./vocab-pictures-static.js",
+  "./vocab-pictures-static.json",
   "./app.js",
   "./manifest.webmanifest"
 ];
 
 self.addEventListener("install",e=>{
   self.skipWaiting();
-  e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE)));
+  e.waitUntil(
+    caches.open(CACHE).then(c=>
+      Promise.allSettled(CORE.map(url=>c.add(url)))
+    )
+  );
 });
 
 self.addEventListener("activate",e=>{
@@ -44,6 +50,36 @@ async function putBoundedImage(request,response){
       for(let i=0;i<extra;i++)await c.delete(keys[i]);
     }
   }catch{}
+}
+
+async function matchCoreFallback(request){
+  const exact=await caches.match(request,{ignoreSearch:true});
+  if(exact)return exact;
+  if(request.mode==="navigate"){
+    return (await caches.match("./index.html"))||(await caches.match("./"));
+  }
+  return null;
+}
+
+async function networkFirstCore(request){
+  const ctrl=typeof AbortController!=="undefined"?new AbortController():null;
+  const timer=ctrl?setTimeout(()=>{try{ctrl.abort()}catch{}},3500):null;
+  try{
+    const res=await fetch(request,ctrl?{signal:ctrl.signal}:undefined);
+    if(timer)clearTimeout(timer);
+    if(res&&res.ok){
+      const copy=res.clone();
+      caches.open(CACHE).then(c=>c.put(request,copy)).catch(()=>{});
+      return res;
+    }
+    const cached=await matchCoreFallback(request);
+    return cached||res;
+  }catch{
+    if(timer)clearTimeout(timer);
+    const cached=await matchCoreFallback(request);
+    if(cached)return cached;
+    return fetch(request);
+  }
 }
 
 self.addEventListener("fetch",e=>{
@@ -77,19 +113,9 @@ self.addEventListener("fetch",e=>{
     return;
   }
 
-  const isCoreFile=u.origin===self.location.origin&&(u.pathname==="/"||/\.(?:html|js|css|webmanifest)$/i.test(u.pathname)||u.pathname.startsWith("/assets/icons/"));
+  const isCoreFile=u.origin===self.location.origin&&(u.pathname==="/"||/\.(?:html|js|css|json|webmanifest)$/i.test(u.pathname)||u.pathname.startsWith("/assets/icons/"));
   if(isCoreFile){
-    e.respondWith(
-      fetch(e.request)
-        .then(res=>{
-          if(res&&res.ok){
-            const copy=res.clone();
-            caches.open(CACHE).then(c=>c.put(e.request,copy));
-          }
-          return res;
-        })
-        .catch(()=>caches.match(e.request))
-    );
+    e.respondWith(networkFirstCore(e.request));
     return;
   }
 

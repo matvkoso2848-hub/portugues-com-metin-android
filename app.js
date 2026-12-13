@@ -1,51 +1,51 @@
 const catalog = {
 "pt-PT":[
-{id:"fome",word:"fome",pos:"nome feminino",level:"A1",meaning:"Sensação física que sentimos quando o corpo precisa de alimento. É comum dizer que temos fome quando queremos ou precisamos de comer.",syn:["apetite (em alguns contextos; não é sempre equivalente)"],ant:["saciedade"],related:["faminto/faminta","fomeca","alimentar","alimento"],expressions:["ter fome","estar cheio de fome","matar a fome","passar fome"],examples:["Tenho fome. Vou preparar o almoço.","As crianças ficaram com fome depois de brincar."],forms:"Plural: fomes (pouco usado no sentido físico; aparece em usos figurados ou contextos específicos).",theme:"Alimentação",image:"assets/images/fome.svg",alt:"Duas crianças imaginam uma mesa cheia de comida; a imagem mostra a sensação de fome."},
-{id:"agua",word:"água",pos:"nome feminino",level:"A1",meaning:"Líquido transparente, geralmente sem cheiro nem sabor, indispensável à vida e usado para beber, lavar e cozinhar.",syn:["— não há sinónimo comum que substitua água em todos os contextos"],ant:["— não tem antónimo direto"],related:["aquático","aguado","aguaceiro","beber"],expressions:["beber água","um copo de água","água potável","água da torneira"],examples:["Bebo água ao longo do dia.","Podes trazer-me um copo de água?"],forms:"Plural: águas. Ex.: As águas do rio estão frias.",theme:"Alimentação",image:"assets/images/agua.svg",alt:"Copo transparente e jarro com água fresca."},
-{id:"cansado",word:"cansado",pos:"adjetivo",level:"A1",meaning:"Que sente cansaço físico ou mental; que precisa de descansar. A forma feminina é cansada.",syn:["fatigado","exausto (mais intenso)"],ant:["descansado","repousado"],related:["cansaço","cansar","descanso","descansar"],expressions:["estar cansado","ficar cansado","muito cansado","cansado de esperar"],examples:["Estou cansado depois do trabalho.","Ela está cansada e quer dormir."],forms:"Masculino: cansado/cansados. Feminino: cansada/cansadas.",theme:"Sentimentos e estados",image:"assets/images/cansado.svg",alt:"Pessoa sentada num sofá, de olhos fechados, a descansar."},
-{id:"comer",word:"comer",pos:"verbo",level:"A1",meaning:"Mastigar e engolir alimentos; alimentar-se. Também pode significar consumir ou gastar algo, em certos contextos.",syn:["alimentar-se (verbo relacionado, não substitui sempre comer)"],ant:["jejuar (contraste contextual, não antónimo perfeito)"],related:["comida","comilão/comilona","refeição","comestível"],expressions:["comer fora","comer bem","comer qualquer coisa","comer à mesa"],examples:["Gosto de comer fruta ao pequeno-almoço.","Vamos comer juntos?"],forms:"Presente: eu como · tu comes · ele/ela come · nós comemos · vocês comem · eles/elas comem.",theme:"Alimentação",image:"assets/images/comer.svg",alt:"Duas pessoas partilham uma refeição com sopa e legumes."} 
-,{id:"casa",word:"casa",pos:"nome feminino",level:"A1",meaning:"Edifício ou lugar onde uma pessoa vive. Também pode referir-se ao lar e à vida familiar.",syn:["lar (em muitos contextos)"],ant:["— não tem antónimo direto"],related:["casinha","casal","caseiro","moradia"],expressions:["estar em casa","ir para casa","sentir-se em casa"],examples:["A minha casa fica perto do jardim.","Hoje vou ficar em casa."],forms:"Feminino: a casa. Plural: casas.",theme:"Casa e quotidiano",image:"assets/images/casa.svg",alt:"Pequena casa acolhedora com porta, janelas e jardim."}
-,{id:"feliz",word:"feliz",pos:"adjetivo",level:"A1",meaning:"Que sente alegria, satisfação ou contentamento.",syn:["contente","alegre"],ant:["triste","infeliz"],related:["felicidade","felizmente","infeliz"],expressions:["estar feliz","ficar feliz","muito feliz"],examples:["Estou feliz por te ver.","As crianças ficaram felizes com a surpresa."],forms:"Forma igual no masculino e no feminino: feliz. Plural: felizes.",theme:"Sentimentos e estados",image:"assets/images/feliz.svg",alt:"Criança sorridente a celebrar com os braços levantados."}
+{id:"fome",word:"fome",pos:"nome feminino",level:"A1",meaning:"Sensação física que sentimos quando o corpo precisa de alimento. É comum dizer que temos fome quando queremos ou precisamos de comer.",syn:["apetite (em alguns contextos; não é sempre equivalente)"],ant:["saciedade"],related:["faminto/faminta","fomeca","alimentar","alimento"],expressions:["ter fome","estar cheio de fome","matar a fome","passar fome"],examples:["Tenho fome. Vou preparar o almoço.","As crianças ficaram com fome depois de brincar."],forms:"Plural: fomes (pouco usado no sentido físico; aparece em usos figurados ou contextos específicos).",theme:"Alimentação",image:"assets/images/vocab/fome.png",imageFallback:"assets/images/fome.svg",alt:"Duas crianças imaginam uma mesa cheia de comida; a imagem mostra a sensação de fome."},
+{id:"agua",word:"água",pos:"nome feminino",level:"A1",meaning:"Líquido transparente, geralmente sem cheiro nem sabor, indispensável à vida e usado para beber, lavar e cozinhar.",syn:["— não há sinónimo comum que substitua água em todos os contextos"],ant:["— não tem antónimo direto"],related:["aquático","aguado","aguaceiro","beber"],expressions:["beber água","um copo de água","água potável","água da torneira"],examples:["Bebo água ao longo do dia.","Podes trazer-me um copo de água?"],forms:"Plural: águas. Ex.: As águas do rio estão frias.",theme:"Alimentação",image:"assets/images/vocab/agua.png",imageFallback:"assets/images/agua.svg",alt:"Copo transparente e jarro com água fresca."},
+{id:"cansado",word:"cansado",pos:"adjetivo",level:"A1",meaning:"Que sente cansaço físico ou mental; que precisa de descansar. A forma feminina é cansada.",syn:["fatigado","exausto (mais intenso)"],ant:["descansado","repousado"],related:["cansaço","cansar","descanso","descansar"],expressions:["estar cansado","ficar cansado","muito cansado","cansado de esperar"],examples:["Estou cansado depois do trabalho.","Ela está cansada e quer dormir."],forms:"Masculino: cansado/cansados. Feminino: cansada/cansadas.",theme:"Sentimentos e estados",image:"assets/images/vocab/cansado.png",imageFallback:"assets/images/cansado.svg",alt:"Pessoa sentada num sofá, de olhos fechados, a descansar."},
+{id:"comer",word:"comer",pos:"verbo",level:"A1",meaning:"Mastigar e engolir alimentos; alimentar-se. Também pode significar consumir ou gastar algo, em certos contextos.",syn:["alimentar-se (verbo relacionado, não substitui sempre comer)"],ant:["jejuar (contraste contextual, não antónimo perfeito)"],related:["comida","comilão/comilona","refeição","comestível"],expressions:["comer fora","comer bem","comer qualquer coisa","comer à mesa"],examples:["Gosto de comer fruta ao pequeno-almoço.","Vamos comer juntos?"],forms:"Presente: eu como · tu comes · ele/ela come · nós comemos · vocês comem · eles/elas comem.",theme:"Alimentação",image:"assets/images/vocab/comer.png",imageFallback:"assets/images/comer.svg",alt:"Duas pessoas partilham uma refeição com sopa e legumes."} 
+,{id:"casa",word:"casa",pos:"nome feminino",level:"A1",meaning:"Edifício ou lugar onde uma pessoa vive. Também pode referir-se ao lar e à vida familiar.",syn:["lar (em muitos contextos)"],ant:["— não tem antónimo direto"],related:["casinha","casal","caseiro","moradia"],expressions:["estar em casa","ir para casa","sentir-se em casa"],examples:["A minha casa fica perto do jardim.","Hoje vou ficar em casa."],forms:"Feminino: a casa. Plural: casas.",theme:"Casa e quotidiano",image:"assets/images/vocab/casa.png",imageFallback:"assets/images/casa.svg",alt:"Pequena casa acolhedora com porta, janelas e jardim."}
+,{id:"feliz",word:"feliz",pos:"adjetivo",level:"A1",meaning:"Que sente alegria, satisfação ou contentamento.",syn:["contente","alegre"],ant:["triste","infeliz"],related:["felicidade","felizmente","infeliz"],expressions:["estar feliz","ficar feliz","muito feliz"],examples:["Estou feliz por te ver.","As crianças ficaram felizes com a surpresa."],forms:"Forma igual no masculino e no feminino: feliz. Plural: felizes.",theme:"Sentimentos e estados",image:"assets/images/vocab/feliz.png",imageFallback:"assets/images/feliz.svg",alt:"Criança sorridente a celebrar com os braços levantados."}
 ,{id:"livro",word:"livro",pos:"nome masculino",level:"A1",meaning:"Conjunto de folhas escritas ou impressas, geralmente unidas numa capa, que se lê.",syn:["obra (em certos contextos)"],ant:["— não tem antónimo direto"],related:["livraria","livreiro","livrinho","leitura"],expressions:["ler um livro","livro de histórias","capa do livro"],examples:["Estou a ler um livro interessante.","O livro está em cima da mesa."],forms:"Masculino: o livro. Plural: livros.",theme:"Estudo e comunicação",image:"assets/images/livro.webp",imageFallback:"assets/images/livro.svg",alt:"Livro aberto com páginas ilustradas."}
-,{id:"dormir",word:"dormir",pos:"verbo",level:"A1",meaning:"Estar no estado de sono; descansar durante o sono.",syn:["— não há sinónimo direto de uso geral"],ant:["acordar (ação oposta em contexto)"],related:["sono","dormida","adormecer","dorminhoco"],expressions:["ir dormir","dormir bem","adormecer","dormir a noite toda"],examples:["Costumo dormir oito horas.","O bebé está a dormir."],forms:"Presente: eu durmo · tu dormes · ele/ela dorme · nós dormimos · vocês dormem · eles/elas dormem.",theme:"Corpo e saúde",image:"assets/images/dormir.svg",alt:"Criança a dormir tranquilamente na cama."}
+,{id:"dormir",word:"dormir",pos:"verbo",level:"A1",meaning:"Estar no estado de sono; descansar durante o sono.",syn:["— não há sinónimo direto de uso geral"],ant:["acordar (ação oposta em contexto)"],related:["sono","dormida","adormecer","dorminhoco"],expressions:["ir dormir","dormir bem","adormecer","dormir a noite toda"],examples:["Costumo dormir oito horas.","O bebé está a dormir."],forms:"Presente: eu durmo · tu dormes · ele/ela dorme · nós dormimos · vocês dormem · eles/elas dormem.",theme:"Corpo e saúde",image:"assets/images/vocab/dormir.png",imageFallback:"assets/images/dormir.svg",alt:"Criança a dormir tranquilamente na cama."}
 ,
-{"id":"arvore","word":"árvore","pos":"nome feminino","level":"A1","meaning":"Planta de grande porte, com um tronco lenhoso e ramos que normalmente têm folhas. As árvores dão sombra e fazem parte de muitos jardins, parques e florestas.","syn":["— não há um sinónimo geral que substitua árvore em todos os contextos"],"ant":["— não tem antónimo direto"],"related":["árvoredo","arvoredo","folha","tronco","ramo","raiz"],"expressions":["plantar uma árvore","à sombra de uma árvore","árvore de fruto","tronco da árvore"],"examples":["Há uma árvore grande no jardim.","No verão, sentamo-nos à sombra da árvore."],"forms":"Nome feminino: a árvore. Plural: árvores. Partes principais: raiz, tronco, ramos e folhas.","theme":"Natureza e ambiente","image":"assets/images/arvore.svg","alt":"Árvore verde com tronco castanho, raízes visíveis e pequenas flores."},
-{"id":"chuva","word":"chuva","pos":"nome feminino","level":"A1","meaning":"Água que cai das nuvens em gotas. A chuva pode ser fraca ou forte e é importante para as plantas, os rios e a vida.","syn":["precipitação (termo mais técnico)"],"ant":["seca (condição oposta, não antónimo direto)"],"related":["chover","chuvoso","chuvisco","nuvem","guarda-chuva"],"expressions":["estar a chover","chuva forte","apanhar chuva","guarda-chuva"],"examples":["Hoje há chuva e levo o guarda-chuva.","A chuva molhou as flores."],"forms":"Nome feminino: a chuva. Plural: chuvas. Verbo relacionado: chover. Presente: chove; pretérito perfeito: choveu.","theme":"Natureza e ambiente","image":"assets/images/chuva.svg","alt":"Nuvem cinzenta a deixar cair gotas de chuva sobre uma poça."},
-{"id":"escola","word":"escola","pos":"nome feminino","level":"A1","meaning":"Instituição ou lugar onde os alunos aprendem com professores. Também pode designar o conjunto de pessoas e atividades ligadas ao ensino.","syn":["estabelecimento de ensino (expressão mais formal)"],"ant":["— não tem antónimo direto"],"related":["escolar","escolaridade","aluno/aluna","professor/professora","aula"],"expressions":["ir à escola","estar na escola","horário da escola","ano escolar"],"examples":["A minha irmã vai à escola de manhã.","A escola fica perto de casa."],"forms":"Nome feminino: a escola. Plural: escolas. Adjetivo relacionado: escolar. Diz-se: o aluno e a aluna; os alunos e as alunas.","theme":"Estudo e comunicação","image":"assets/images/escola.svg","alt":"Pequeno edifício escolar com porta, janelas e mochila à entrada."},
-{"id":"amigo","word":"amigo","pos":"nome masculino e adjetivo","level":"A1","meaning":"Pessoa com quem temos uma relação de carinho, confiança e amizade. Como adjetivo, descreve alguém ou algo que demonstra amizade ou simpatia.","syn":["companheiro (consoante o contexto)","camarada (em alguns contextos)"],"ant":["inimigo"],"related":["amiga","amizade","amigável","amigavelmente"],"expressions":["melhor amigo","fazer amigos","amigo de infância","um amigo meu"],"examples":["O meu amigo ajuda-me sempre.","A Ana é minha amiga desde a escola."],"forms":"Masculino: amigo; feminino: amiga. Plural: amigos e amigas. Como adjetivo, concorda com o nome: um amigo simpático; uma amiga simpática.","theme":"Pessoas e relações","image":"assets/images/amigo.svg","alt":"Duas crianças amigas a sorrir e a cumprimentar-se com um abraço."},
-{"id":"pequeno","word":"pequeno","pos":"adjetivo","level":"A1","meaning":"Que tem tamanho inferior ao que é habitual ou ao de outra coisa. Também pode indicar pouca idade, quantidade ou importância, dependendo do contexto.","syn":["reduzido (mais formal)","minúsculo (muito mais pequeno)"],"ant":["grande","enorme (mais intenso)"],"related":["pequena","pequenez","pequenino","pequeno-almoço"],"expressions":["um quarto pequeno","uma criança pequena","um pequeno problema","muito pequeno"],"examples":["O meu gato é pequeno.","Vivemos numa casa pequena, mas confortável."],"forms":"Masculino: pequeno/pequenos. Feminino: pequena/pequenas. Pode usar-se o diminutivo pequenino/pequenina.","theme":"Descrição e características","image":"assets/images/pequeno.svg","alt":"Uma mão adulta ao lado de um pequeno vaso para mostrar a diferença de tamanho."},
-{"id":"bonito","word":"bonito","pos":"adjetivo","level":"A1","meaning":"Que tem beleza ou uma aparência agradável. Também pode descrever uma atitude, um gesto, uma ideia ou um momento positivo.","syn":["belo (mais formal)","lindo (muito comum)"],"ant":["feio"],"related":["bonita","beleza","embelezar","bonitamente"],"expressions":["um dia bonito","uma casa bonita","que bonito!","um gesto bonito"],"examples":["O jardim está muito bonito na primavera.","Foi um gesto bonito da tua parte."],"forms":"Masculino: bonito/bonitos. Feminino: bonita/bonitas. Advérbio: bonita/bonitamente (uso menos frequente); expressão comum: de forma bonita.","theme":"Descrição e características","image":"assets/images/bonito.svg","alt":"Vaso com flores coloridas e um pequeno laço, representando algo bonito."},
-{"id":"acordar","word":"acordar","pos":"verbo","level":"A1","meaning":"Deixar de dormir e começar a estar desperto. Também pode significar despertar outra pessoa ou, em certos contextos, chegar a um acordo.","syn":["despertar (em muitos contextos)"],"ant":["adormecer (ação oposta)"],"related":["acordado","acordar-se","acordador","despertador"],"expressions":["acordar cedo","acordar tarde","acordar alguém","acordar às sete"],"examples":["Acordo às sete durante a semana.","O despertador ajuda-me a acordar cedo."],"forms":"Presente: eu acordo · tu acordas · ele/ela acorda · nós acordamos · vocês acordam · eles/elas acordam. Particípio: acordado. Verbo regular da 1.ª conjugação (-ar).","theme":"Casa e quotidiano","image":"assets/images/acordar.svg","alt":"Pessoa sentada na cama ao amanhecer, a desligar o despertador."},
-{"id":"trabalhar","word":"trabalhar","pos":"verbo","level":"A1","meaning":"Fazer uma atividade física ou mental, geralmente com um objetivo, uma responsabilidade ou para receber pagamento. Também se usa para falar de máquinas e sistemas em funcionamento.","syn":["laborar (mais formal)","exercer uma atividade"],"ant":["descansar (contraste contextual)"],"related":["trabalho","trabalhador/trabalhadora","trabalhoso","local de trabalho"],"expressions":["trabalhar muito","trabalhar em casa","trabalhar como professor","começar a trabalhar"],"examples":["Trabalho num restaurante durante a semana.","O meu marido trabalha numa oficina."],"forms":"Presente: eu trabalho · tu trabalhas · ele/ela trabalha · nós trabalhamos · vocês trabalham · eles/elas trabalham. Particípio: trabalhado. Verbo regular da 1.ª conjugação (-ar).","theme":"Trabalho e profissões","image":"assets/images/trabalhar.svg","alt":"Pessoa a trabalhar numa bancada de oficina, com ferramentas organizadas."}
+{"id":"arvore","word":"árvore","pos":"nome feminino","level":"A1","meaning":"Planta de grande porte, com um tronco lenhoso e ramos que normalmente têm folhas. As árvores dão sombra e fazem parte de muitos jardins, parques e florestas.","syn":["— não há um sinónimo geral que substitua árvore em todos os contextos"],"ant":["— não tem antónimo direto"],"related":["árvoredo","arvoredo","folha","tronco","ramo","raiz"],"expressions":["plantar uma árvore","à sombra de uma árvore","árvore de fruto","tronco da árvore"],"examples":["Há uma árvore grande no jardim.","No verão, sentamo-nos à sombra da árvore."],"forms":"Nome feminino: a árvore. Plural: árvores. Partes principais: raiz, tronco, ramos e folhas.","theme":"Natureza e ambiente","image":"assets/images/vocab/arvore.png","imageFallback":"assets/images/arvore.svg","alt":"Árvore verde com tronco castanho, raízes visíveis e pequenas flores."},
+{"id":"chuva","word":"chuva","pos":"nome feminino","level":"A1","meaning":"Água que cai das nuvens em gotas. A chuva pode ser fraca ou forte e é importante para as plantas, os rios e a vida.","syn":["precipitação (termo mais técnico)"],"ant":["seca (condição oposta, não antónimo direto)"],"related":["chover","chuvoso","chuvisco","nuvem","guarda-chuva"],"expressions":["estar a chover","chuva forte","apanhar chuva","guarda-chuva"],"examples":["Hoje há chuva e levo o guarda-chuva.","A chuva molhou as flores."],"forms":"Nome feminino: a chuva. Plural: chuvas. Verbo relacionado: chover. Presente: chove; pretérito perfeito: choveu.","theme":"Natureza e ambiente","image":"assets/images/vocab/chuva.png","imageFallback":"assets/images/chuva.svg","alt":"Nuvem cinzenta a deixar cair gotas de chuva sobre uma poça."},
+{"id":"escola","word":"escola","pos":"nome feminino","level":"A1","meaning":"Instituição ou lugar onde os alunos aprendem com professores. Também pode designar o conjunto de pessoas e atividades ligadas ao ensino.","syn":["estabelecimento de ensino (expressão mais formal)"],"ant":["— não tem antónimo direto"],"related":["escolar","escolaridade","aluno/aluna","professor/professora","aula"],"expressions":["ir à escola","estar na escola","horário da escola","ano escolar"],"examples":["A minha irmã vai à escola de manhã.","A escola fica perto de casa."],"forms":"Nome feminino: a escola. Plural: escolas. Adjetivo relacionado: escolar. Diz-se: o aluno e a aluna; os alunos e as alunas.","theme":"Estudo e comunicação","image":"assets/images/vocab/escola.png","imageFallback":"assets/images/escola.svg","alt":"Pequeno edifício escolar com porta, janelas e mochila à entrada."},
+{"id":"amigo","word":"amigo","pos":"nome masculino e adjetivo","level":"A1","meaning":"Pessoa com quem temos uma relação de carinho, confiança e amizade. Como adjetivo, descreve alguém ou algo que demonstra amizade ou simpatia.","syn":["companheiro (consoante o contexto)","camarada (em alguns contextos)"],"ant":["inimigo"],"related":["amiga","amizade","amigável","amigavelmente"],"expressions":["melhor amigo","fazer amigos","amigo de infância","um amigo meu"],"examples":["O meu amigo ajuda-me sempre.","A Ana é minha amiga desde a escola."],"forms":"Masculino: amigo; feminino: amiga. Plural: amigos e amigas. Como adjetivo, concorda com o nome: um amigo simpático; uma amiga simpática.","theme":"Pessoas e relações","image":"assets/images/vocab/amigo.png","imageFallback":"assets/images/amigo.svg","alt":"Duas crianças amigas a sorrir e a cumprimentar-se com um abraço."},
+{"id":"pequeno","word":"pequeno","pos":"adjetivo","level":"A1","meaning":"Que tem tamanho inferior ao que é habitual ou ao de outra coisa. Também pode indicar pouca idade, quantidade ou importância, dependendo do contexto.","syn":["reduzido (mais formal)","minúsculo (muito mais pequeno)"],"ant":["grande","enorme (mais intenso)"],"related":["pequena","pequenez","pequenino","pequeno-almoço"],"expressions":["um quarto pequeno","uma criança pequena","um pequeno problema","muito pequeno"],"examples":["O meu gato é pequeno.","Vivemos numa casa pequena, mas confortável."],"forms":"Masculino: pequeno/pequenos. Feminino: pequena/pequenas. Pode usar-se o diminutivo pequenino/pequenina.","theme":"Descrição e características","image":"assets/images/vocab/pequeno.png","imageFallback":"assets/images/pequeno.svg","alt":"Uma mão adulta ao lado de um pequeno vaso para mostrar a diferença de tamanho."},
+{"id":"bonito","word":"bonito","pos":"adjetivo","level":"A1","meaning":"Que tem beleza ou uma aparência agradável. Também pode descrever uma atitude, um gesto, uma ideia ou um momento positivo.","syn":["belo (mais formal)","lindo (muito comum)"],"ant":["feio"],"related":["bonita","beleza","embelezar","bonitamente"],"expressions":["um dia bonito","uma casa bonita","que bonito!","um gesto bonito"],"examples":["O jardim está muito bonito na primavera.","Foi um gesto bonito da tua parte."],"forms":"Masculino: bonito/bonitos. Feminino: bonita/bonitas. Advérbio: bonita/bonitamente (uso menos frequente); expressão comum: de forma bonita.","theme":"Descrição e características","image":"assets/images/vocab/bonito.png","imageFallback":"assets/images/bonito.svg","alt":"Vaso com flores coloridas e um pequeno laço, representando algo bonito."},
+{"id":"acordar","word":"acordar","pos":"verbo","level":"A1","meaning":"Deixar de dormir e começar a estar desperto. Também pode significar despertar outra pessoa ou, em certos contextos, chegar a um acordo.","syn":["despertar (em muitos contextos)"],"ant":["adormecer (ação oposta)"],"related":["acordado","acordar-se","acordador","despertador"],"expressions":["acordar cedo","acordar tarde","acordar alguém","acordar às sete"],"examples":["Acordo às sete durante a semana.","O despertador ajuda-me a acordar cedo."],"forms":"Presente: eu acordo · tu acordas · ele/ela acorda · nós acordamos · vocês acordam · eles/elas acordam. Particípio: acordado. Verbo regular da 1.ª conjugação (-ar).","theme":"Casa e quotidiano","image":"assets/images/vocab/acordar.png","imageFallback":"assets/images/acordar.svg","alt":"Pessoa sentada na cama ao amanhecer, a desligar o despertador."},
+{"id":"trabalhar","word":"trabalhar","pos":"verbo","level":"A1","meaning":"Fazer uma atividade física ou mental, geralmente com um objetivo, uma responsabilidade ou para receber pagamento. Também se usa para falar de máquinas e sistemas em funcionamento.","syn":["laborar (mais formal)","exercer uma atividade"],"ant":["descansar (contraste contextual)"],"related":["trabalho","trabalhador/trabalhadora","trabalhoso","local de trabalho"],"expressions":["trabalhar muito","trabalhar em casa","trabalhar como professor","começar a trabalhar"],"examples":["Trabalho num restaurante durante a semana.","O meu marido trabalha numa oficina."],"forms":"Presente: eu trabalho · tu trabalhas · ele/ela trabalha · nós trabalhamos · vocês trabalham · eles/elas trabalham. Particípio: trabalhado. Verbo regular da 1.ª conjugação (-ar).","theme":"Trabalho e profissões","image":"assets/images/vocab/trabalhar.png","imageFallback":"assets/images/trabalhar.svg","alt":"Pessoa a trabalhar numa bancada de oficina, com ferramentas organizadas."}
 ],
 "pt-BR":[
-{id:"fome",word:"fome",pos:"substantivo feminino",level:"A1",meaning:"Sensação física que sentimos quando o corpo precisa de alimento. É comum dizer que estamos com fome quando queremos ou precisamos comer.",syn:["apetite (em alguns contextos; não é sempre equivalente)"],ant:["saciedade"],related:["faminto/faminta","alimentar","alimento"],expressions:["estar com fome","matar a fome","passar fome"],examples:["Estou com fome. Vou preparar o almoço.","As crianças ficaram com fome depois de brincar."],forms:"Plural: fomes (pouco usado no sentido físico).",theme:"Alimentação",image:"assets/images/fome.svg",alt:"Duas crianças imaginam uma mesa cheia de comida; a imagem mostra a sensação de fome."},
-{id:"agua",word:"água",pos:"substantivo feminino",level:"A1",meaning:"Líquido transparente, geralmente sem cheiro nem sabor, indispensável à vida e usado para beber, lavar e cozinhar.",syn:["— não há sinônimo comum que substitua água em todos os contextos"],ant:["— não tem antônimo direto"],related:["aquático","aguado","aguaceiro","beber"],expressions:["beber água","um copo de água","água potável","água da torneira"],examples:["Bebo água ao longo do dia.","Você pode me trazer um copo de água?"],forms:"Plural: águas. Ex.: As águas do rio estão frias.",theme:"Alimentação",image:"assets/images/agua.svg",alt:"Copo transparente e jarra com água fresca."},
-{id:"cansado",word:"cansado",pos:"adjetivo",level:"A1",meaning:"Que sente cansaço físico ou mental; que precisa descansar. A forma feminina é cansada.",syn:["fatigado","exausto (mais intenso)"],ant:["descansado","disposto"],related:["cansaço","cansar","descanso","descansar"],expressions:["estar cansado","ficar cansado","muito cansado","cansado de esperar"],examples:["Estou cansado depois do trabalho.","Ela está cansada e quer dormir."],forms:"Masculino: cansado/cansados. Feminino: cansada/cansadas.",theme:"Sentimentos e estados",image:"assets/images/cansado.svg",alt:"Pessoa sentada em um sofá, de olhos fechados, descansando."},
-{id:"comer",word:"comer",pos:"verbo",level:"A1",meaning:"Mastigar e engolir alimentos; alimentar-se. Também pode significar consumir ou gastar algo, em certos contextos.",syn:["alimentar-se (verbo relacionado, não substitui sempre comer)"],ant:["jejuar (contraste contextual, não antônimo perfeito)"],related:["comida","comilão/comilona","refeição","comestível"],expressions:["comer fora","comer bem","comer alguma coisa","comer à mesa"],examples:["Gosto de comer frutas no café da manhã.","Vamos comer juntos?"],forms:"Presente: eu como · você come · ele/ela come · nós comemos · vocês comem · eles/elas comem.",theme:"Alimentação",image:"assets/images/comer.svg",alt:"Duas pessoas compartilham uma refeição com sopa e legumes."} 
-,{id:"casa",word:"casa",pos:"nome feminino",level:"A1",meaning:"Construção ou lugar onde uma pessoa mora. Também pode se referir ao lar e à vida familiar.",syn:["lar (em muitos contextos)"],ant:["— não tem antónimo direto"],related:["casinha","casal","caseiro","moradia"],expressions:["estar em casa","ir para casa","sentir-se em casa"],examples:["Minha casa fica perto do jardim.","Hoje vou ficar em casa."],forms:"Feminino: a casa. Plural: casas.",theme:"Casa e quotidiano",image:"assets/images/casa.svg",alt:"Pequena casa acolhedora com porta, janelas e jardim."}
-,{id:"feliz",word:"feliz",pos:"adjetivo",level:"A1",meaning:"Que sente alegria, satisfação ou contentamento.",syn:["contente","alegre"],ant:["triste","infeliz"],related:["felicidade","felizmente","infeliz"],expressions:["estar feliz","ficar feliz","muito feliz"],examples:["Estou feliz em ver você.","As crianças ficaram felizes com a surpresa."],forms:"Forma igual no masculino e no feminino: feliz. Plural: felizes.",theme:"Sentimentos e estados",image:"assets/images/feliz.svg",alt:"Criança sorridente a celebrar com os braços levantados."}
+{id:"fome",word:"fome",pos:"substantivo feminino",level:"A1",meaning:"Sensação física que sentimos quando o corpo precisa de alimento. É comum dizer que estamos com fome quando queremos ou precisamos comer.",syn:["apetite (em alguns contextos; não é sempre equivalente)"],ant:["saciedade"],related:["faminto/faminta","alimentar","alimento"],expressions:["estar com fome","matar a fome","passar fome"],examples:["Estou com fome. Vou preparar o almoço.","As crianças ficaram com fome depois de brincar."],forms:"Plural: fomes (pouco usado no sentido físico).",theme:"Alimentação",image:"assets/images/vocab/fome.png",imageFallback:"assets/images/fome.svg",alt:"Duas crianças imaginam uma mesa cheia de comida; a imagem mostra a sensação de fome."},
+{id:"agua",word:"água",pos:"substantivo feminino",level:"A1",meaning:"Líquido transparente, geralmente sem cheiro nem sabor, indispensável à vida e usado para beber, lavar e cozinhar.",syn:["— não há sinônimo comum que substitua água em todos os contextos"],ant:["— não tem antônimo direto"],related:["aquático","aguado","aguaceiro","beber"],expressions:["beber água","um copo de água","água potável","água da torneira"],examples:["Bebo água ao longo do dia.","Você pode me trazer um copo de água?"],forms:"Plural: águas. Ex.: As águas do rio estão frias.",theme:"Alimentação",image:"assets/images/vocab/agua.png",imageFallback:"assets/images/agua.svg",alt:"Copo transparente e jarra com água fresca."},
+{id:"cansado",word:"cansado",pos:"adjetivo",level:"A1",meaning:"Que sente cansaço físico ou mental; que precisa descansar. A forma feminina é cansada.",syn:["fatigado","exausto (mais intenso)"],ant:["descansado","disposto"],related:["cansaço","cansar","descanso","descansar"],expressions:["estar cansado","ficar cansado","muito cansado","cansado de esperar"],examples:["Estou cansado depois do trabalho.","Ela está cansada e quer dormir."],forms:"Masculino: cansado/cansados. Feminino: cansada/cansadas.",theme:"Sentimentos e estados",image:"assets/images/vocab/cansado.png",imageFallback:"assets/images/cansado.svg",alt:"Pessoa sentada em um sofá, de olhos fechados, descansando."},
+{id:"comer",word:"comer",pos:"verbo",level:"A1",meaning:"Mastigar e engolir alimentos; alimentar-se. Também pode significar consumir ou gastar algo, em certos contextos.",syn:["alimentar-se (verbo relacionado, não substitui sempre comer)"],ant:["jejuar (contraste contextual, não antônimo perfeito)"],related:["comida","comilão/comilona","refeição","comestível"],expressions:["comer fora","comer bem","comer alguma coisa","comer à mesa"],examples:["Gosto de comer frutas no café da manhã.","Vamos comer juntos?"],forms:"Presente: eu como · você come · ele/ela come · nós comemos · vocês comem · eles/elas comem.",theme:"Alimentação",image:"assets/images/vocab/comer.png",imageFallback:"assets/images/comer.svg",alt:"Duas pessoas compartilham uma refeição com sopa e legumes."} 
+,{id:"casa",word:"casa",pos:"nome feminino",level:"A1",meaning:"Construção ou lugar onde uma pessoa mora. Também pode se referir ao lar e à vida familiar.",syn:["lar (em muitos contextos)"],ant:["— não tem antónimo direto"],related:["casinha","casal","caseiro","moradia"],expressions:["estar em casa","ir para casa","sentir-se em casa"],examples:["Minha casa fica perto do jardim.","Hoje vou ficar em casa."],forms:"Feminino: a casa. Plural: casas.",theme:"Casa e quotidiano",image:"assets/images/vocab/casa.png",imageFallback:"assets/images/casa.svg",alt:"Pequena casa acolhedora com porta, janelas e jardim."}
+,{id:"feliz",word:"feliz",pos:"adjetivo",level:"A1",meaning:"Que sente alegria, satisfação ou contentamento.",syn:["contente","alegre"],ant:["triste","infeliz"],related:["felicidade","felizmente","infeliz"],expressions:["estar feliz","ficar feliz","muito feliz"],examples:["Estou feliz em ver você.","As crianças ficaram felizes com a surpresa."],forms:"Forma igual no masculino e no feminino: feliz. Plural: felizes.",theme:"Sentimentos e estados",image:"assets/images/vocab/feliz.png",imageFallback:"assets/images/feliz.svg",alt:"Criança sorridente a celebrar com os braços levantados."}
 ,{id:"livro",word:"livro",pos:"nome masculino",level:"A1",meaning:"Conjunto de folhas escritas ou impressas, geralmente unidas numa capa, que se lê.",syn:["obra (em certos contextos)"],ant:["— não tem antónimo direto"],related:["livraria","livreiro","livrinho","leitura"],expressions:["ler um livro","livro de histórias","capa do livro"],examples:["Estou a ler um livro interessante.","O livro está em cima da mesa."],forms:"Masculino: o livro. Plural: livros.",theme:"Estudo e comunicação",image:"assets/images/livro.webp",imageFallback:"assets/images/livro.svg",alt:"Livro aberto com páginas ilustradas."}
-,{id:"dormir",word:"dormir",pos:"verbo",level:"A1",meaning:"Estar no estado de sono; descansar durante o sono.",syn:["— não há sinónimo direto de uso geral"],ant:["acordar (ação oposta em contexto)"],related:["sono","dormida","adormecer","dorminhoco"],expressions:["ir dormir","dormir bem","adormecer","dormir a noite toda"],examples:["Costumo dormir oito horas.","O bebê está dormindo."],forms:"Presente: eu durmo · você dorme · ele/ela dorme · nós dormimos · vocês dormem · eles/elas dormem.",theme:"Corpo e saúde",image:"assets/images/dormir.svg",alt:"Criança a dormir tranquilamente na cama."},
-{"id":"arvore","word":"árvore","pos":"substantivo feminino","level":"A1","meaning":"Planta de grande porte, com tronco lenhoso e galhos que normalmente têm folhas. As árvores dão sombra e fazem parte de jardins, parques e florestas.","syn":["— não há um sinônimo geral que substitua árvore em todos os contextos"],"ant":["— não tem antônimo direto"],"related":["árvoredo","folha","tronco","galho","raiz"],"expressions":["plantar uma árvore","à sombra de uma árvore","árvore frutífera","tronco da árvore"],"examples":["Há uma árvore grande no jardim.","No verão, sentamos à sombra da árvore."],"forms":"Substantivo feminino: a árvore. Plural: árvores. Partes principais: raiz, tronco, galhos e folhas.","theme":"Natureza e ambiente","image":"assets/images/arvore.svg","alt":"Árvore verde com tronco marrom, raízes visíveis e pequenas flores."},
-{"id":"chuva","word":"chuva","pos":"substantivo feminino","level":"A1","meaning":"Água que cai das nuvens em gotas. A chuva pode ser fraca ou forte e é importante para as plantas, os rios e a vida.","syn":["precipitação (termo mais técnico)"],"ant":["seca (condição oposta, não antônimo direto)"],"related":["chover","chuvoso","chuvisco","nuvem","guarda-chuva"],"expressions":["estar chovendo","chuva forte","pegar chuva","guarda-chuva"],"examples":["Hoje está chovendo e vou levar o guarda-chuva.","A chuva molhou as flores."],"forms":"Substantivo feminino: a chuva. Plural: chuvas. Verbo relacionado: chover. Presente: chove; passado: choveu.","theme":"Natureza e ambiente","image":"assets/images/chuva.svg","alt":"Nuvem cinza deixando cair gotas de chuva sobre uma poça."},
-{"id":"escola","word":"escola","pos":"substantivo feminino","level":"A1","meaning":"Instituição ou lugar onde os alunos aprendem com professores. Também pode designar o conjunto de pessoas e atividades ligadas ao ensino.","syn":["instituição de ensino (expressão mais formal)"],"ant":["— não tem antônimo direto"],"related":["escolar","escolaridade","aluno/aluna","professor/professora","aula"],"expressions":["ir à escola","estar na escola","horário da escola","ano letivo"],"examples":["Minha irmã vai à escola de manhã.","A escola fica perto de casa."],"forms":"Substantivo feminino: a escola. Plural: escolas. Adjetivo relacionado: escolar. Dizemos: o aluno e a aluna; os alunos e as alunas.","theme":"Estudo e comunicação","image":"assets/images/escola.svg","alt":"Pequeno prédio escolar com porta, janelas e mochila na entrada."},
-{"id":"amigo","word":"amigo","pos":"substantivo masculino e adjetivo","level":"A1","meaning":"Pessoa com quem temos uma relação de carinho, confiança e amizade. Como adjetivo, descreve alguém ou algo que demonstra amizade ou simpatia.","syn":["companheiro (dependendo do contexto)","parceiro (em alguns contextos)"],"ant":["inimigo"],"related":["amiga","amizade","amigável","amigavelmente"],"expressions":["melhor amigo","fazer amigos","amigo de infância","um amigo meu"],"examples":["Meu amigo sempre me ajuda.","A Ana é minha amiga desde a escola."],"forms":"Masculino: amigo; feminino: amiga. Plural: amigos e amigas. Como adjetivo, concorda com o substantivo: um amigo simpático; uma amiga simpática.","theme":"Pessoas e relações","image":"assets/images/amigo.svg","alt":"Duas crianças amigas sorrindo e se cumprimentando com um abraço."},
-{"id":"pequeno","word":"pequeno","pos":"adjetivo","level":"A1","meaning":"Que tem tamanho menor do que o habitual ou do que outra coisa. Também pode indicar pouca idade, quantidade ou importância, dependendo do contexto.","syn":["reduzido (mais formal)","minúsculo (muito menor)"],"ant":["grande","enorme (mais intenso)"],"related":["pequena","pequenez","pequenininho","café da manhã"],"expressions":["um quarto pequeno","uma criança pequena","um pequeno problema","muito pequeno"],"examples":["Meu gato é pequeno.","Moramos em uma casa pequena, mas confortável."],"forms":"Masculino: pequeno/pequenos. Feminino: pequena/pequenas. Também se usa o diminutivo pequenininho/pequenininha.","theme":"Descrição e características","image":"assets/images/pequeno.svg","alt":"Uma mão adulta ao lado de um pequeno vaso para mostrar a diferença de tamanho."},
-{"id":"bonito","word":"bonito","pos":"adjetivo","level":"A1","meaning":"Que tem beleza ou uma aparência agradável. Também pode descrever uma atitude, um gesto, uma ideia ou um momento positivo.","syn":["belo (mais formal)","lindo (muito comum)"],"ant":["feio"],"related":["bonita","beleza","embelezar","bonitamente"],"expressions":["um dia bonito","uma casa bonita","que bonito!","um gesto bonito"],"examples":["O jardim está muito bonito na primavera.","Foi um gesto bonito da sua parte."],"forms":"Masculino: bonito/bonitos. Feminino: bonita/bonitas. Advérbio: bonitamente (pouco frequente); expressão comum: de maneira bonita.","theme":"Descrição e características","image":"assets/images/bonito.svg","alt":"Vaso com flores coloridas e um pequeno laço, representando algo bonito."},
-{"id":"acordar","word":"acordar","pos":"verbo","level":"A1","meaning":"Deixar de dormir e começar a ficar desperto. Também pode significar despertar outra pessoa ou, em certos contextos, chegar a um acordo.","syn":["despertar (em muitos contextos)"],"ant":["adormecer (ação oposta)"],"related":["acordado","acordar alguém","despertador","despertar"],"expressions":["acordar cedo","acordar tarde","acordar alguém","acordar às sete"],"examples":["Acordo às sete durante a semana.","O despertador me ajuda a acordar cedo."],"forms":"Presente: eu acordo · você acorda · ele/ela acorda · nós acordamos · vocês acordam · eles/elas acordam. Particípio: acordado. Verbo regular da 1.ª conjugação (-ar).","theme":"Casa e quotidiano","image":"assets/images/acordar.svg","alt":"Pessoa sentada na cama ao amanhecer, desligando o despertador."},
-{"id":"trabalhar","word":"trabalhar","pos":"verbo","level":"A1","meaning":"Fazer uma atividade física ou mental, geralmente com um objetivo, uma responsabilidade ou para receber pagamento. Também se usa para falar de máquinas e sistemas em funcionamento.","syn":["laborar (mais formal)","exercer uma atividade"],"ant":["descansar (contraste contextual)"],"related":["trabalho","trabalhador/trabalhadora","trabalhoso","local de trabalho"],"expressions":["trabalhar muito","trabalhar em casa","trabalhar como professor","começar a trabalhar"],"examples":["Trabalho em um restaurante durante a semana.","Meu marido trabalha em uma oficina."],"forms":"Presente: eu trabalho · você trabalha · ele/ela trabalha · nós trabalhamos · vocês trabalham · eles/elas trabalham. Particípio: trabalhado. Verbo regular da 1.ª conjugação (-ar).","theme":"Trabalho e profissões","image":"assets/images/trabalhar.svg","alt":"Pessoa trabalhando em uma bancada de oficina, com ferramentas organizadas."}
+,{id:"dormir",word:"dormir",pos:"verbo",level:"A1",meaning:"Estar no estado de sono; descansar durante o sono.",syn:["— não há sinónimo direto de uso geral"],ant:["acordar (ação oposta em contexto)"],related:["sono","dormida","adormecer","dorminhoco"],expressions:["ir dormir","dormir bem","adormecer","dormir a noite toda"],examples:["Costumo dormir oito horas.","O bebê está dormindo."],forms:"Presente: eu durmo · você dorme · ele/ela dorme · nós dormimos · vocês dormem · eles/elas dormem.",theme:"Corpo e saúde",image:"assets/images/vocab/dormir.png",imageFallback:"assets/images/dormir.svg",alt:"Criança a dormir tranquilamente na cama."},
+{"id":"arvore","word":"árvore","pos":"substantivo feminino","level":"A1","meaning":"Planta de grande porte, com tronco lenhoso e galhos que normalmente têm folhas. As árvores dão sombra e fazem parte de jardins, parques e florestas.","syn":["— não há um sinônimo geral que substitua árvore em todos os contextos"],"ant":["— não tem antônimo direto"],"related":["árvoredo","folha","tronco","galho","raiz"],"expressions":["plantar uma árvore","à sombra de uma árvore","árvore frutífera","tronco da árvore"],"examples":["Há uma árvore grande no jardim.","No verão, sentamos à sombra da árvore."],"forms":"Substantivo feminino: a árvore. Plural: árvores. Partes principais: raiz, tronco, galhos e folhas.","theme":"Natureza e ambiente","image":"assets/images/vocab/arvore.png","imageFallback":"assets/images/arvore.svg","alt":"Árvore verde com tronco marrom, raízes visíveis e pequenas flores."},
+{"id":"chuva","word":"chuva","pos":"substantivo feminino","level":"A1","meaning":"Água que cai das nuvens em gotas. A chuva pode ser fraca ou forte e é importante para as plantas, os rios e a vida.","syn":["precipitação (termo mais técnico)"],"ant":["seca (condição oposta, não antônimo direto)"],"related":["chover","chuvoso","chuvisco","nuvem","guarda-chuva"],"expressions":["estar chovendo","chuva forte","pegar chuva","guarda-chuva"],"examples":["Hoje está chovendo e vou levar o guarda-chuva.","A chuva molhou as flores."],"forms":"Substantivo feminino: a chuva. Plural: chuvas. Verbo relacionado: chover. Presente: chove; passado: choveu.","theme":"Natureza e ambiente","image":"assets/images/vocab/chuva.png","imageFallback":"assets/images/chuva.svg","alt":"Nuvem cinza deixando cair gotas de chuva sobre uma poça."},
+{"id":"escola","word":"escola","pos":"substantivo feminino","level":"A1","meaning":"Instituição ou lugar onde os alunos aprendem com professores. Também pode designar o conjunto de pessoas e atividades ligadas ao ensino.","syn":["instituição de ensino (expressão mais formal)"],"ant":["— não tem antônimo direto"],"related":["escolar","escolaridade","aluno/aluna","professor/professora","aula"],"expressions":["ir à escola","estar na escola","horário da escola","ano letivo"],"examples":["Minha irmã vai à escola de manhã.","A escola fica perto de casa."],"forms":"Substantivo feminino: a escola. Plural: escolas. Adjetivo relacionado: escolar. Dizemos: o aluno e a aluna; os alunos e as alunas.","theme":"Estudo e comunicação","image":"assets/images/vocab/escola.png","imageFallback":"assets/images/escola.svg","alt":"Pequeno prédio escolar com porta, janelas e mochila na entrada."},
+{"id":"amigo","word":"amigo","pos":"substantivo masculino e adjetivo","level":"A1","meaning":"Pessoa com quem temos uma relação de carinho, confiança e amizade. Como adjetivo, descreve alguém ou algo que demonstra amizade ou simpatia.","syn":["companheiro (dependendo do contexto)","parceiro (em alguns contextos)"],"ant":["inimigo"],"related":["amiga","amizade","amigável","amigavelmente"],"expressions":["melhor amigo","fazer amigos","amigo de infância","um amigo meu"],"examples":["Meu amigo sempre me ajuda.","A Ana é minha amiga desde a escola."],"forms":"Masculino: amigo; feminino: amiga. Plural: amigos e amigas. Como adjetivo, concorda com o substantivo: um amigo simpático; uma amiga simpática.","theme":"Pessoas e relações","image":"assets/images/vocab/amigo.png","imageFallback":"assets/images/amigo.svg","alt":"Duas crianças amigas sorrindo e se cumprimentando com um abraço."},
+{"id":"pequeno","word":"pequeno","pos":"adjetivo","level":"A1","meaning":"Que tem tamanho menor do que o habitual ou do que outra coisa. Também pode indicar pouca idade, quantidade ou importância, dependendo do contexto.","syn":["reduzido (mais formal)","minúsculo (muito menor)"],"ant":["grande","enorme (mais intenso)"],"related":["pequena","pequenez","pequenininho","café da manhã"],"expressions":["um quarto pequeno","uma criança pequena","um pequeno problema","muito pequeno"],"examples":["Meu gato é pequeno.","Moramos em uma casa pequena, mas confortável."],"forms":"Masculino: pequeno/pequenos. Feminino: pequena/pequenas. Também se usa o diminutivo pequenininho/pequenininha.","theme":"Descrição e características","image":"assets/images/vocab/pequeno.png","imageFallback":"assets/images/pequeno.svg","alt":"Uma mão adulta ao lado de um pequeno vaso para mostrar a diferença de tamanho."},
+{"id":"bonito","word":"bonito","pos":"adjetivo","level":"A1","meaning":"Que tem beleza ou uma aparência agradável. Também pode descrever uma atitude, um gesto, uma ideia ou um momento positivo.","syn":["belo (mais formal)","lindo (muito comum)"],"ant":["feio"],"related":["bonita","beleza","embelezar","bonitamente"],"expressions":["um dia bonito","uma casa bonita","que bonito!","um gesto bonito"],"examples":["O jardim está muito bonito na primavera.","Foi um gesto bonito da sua parte."],"forms":"Masculino: bonito/bonitos. Feminino: bonita/bonitas. Advérbio: bonitamente (pouco frequente); expressão comum: de maneira bonita.","theme":"Descrição e características","image":"assets/images/vocab/bonito.png","imageFallback":"assets/images/bonito.svg","alt":"Vaso com flores coloridas e um pequeno laço, representando algo bonito."},
+{"id":"acordar","word":"acordar","pos":"verbo","level":"A1","meaning":"Deixar de dormir e começar a ficar desperto. Também pode significar despertar outra pessoa ou, em certos contextos, chegar a um acordo.","syn":["despertar (em muitos contextos)"],"ant":["adormecer (ação oposta)"],"related":["acordado","acordar alguém","despertador","despertar"],"expressions":["acordar cedo","acordar tarde","acordar alguém","acordar às sete"],"examples":["Acordo às sete durante a semana.","O despertador me ajuda a acordar cedo."],"forms":"Presente: eu acordo · você acorda · ele/ela acorda · nós acordamos · vocês acordam · eles/elas acordam. Particípio: acordado. Verbo regular da 1.ª conjugação (-ar).","theme":"Casa e quotidiano","image":"assets/images/vocab/acordar.png","imageFallback":"assets/images/acordar.svg","alt":"Pessoa sentada na cama ao amanhecer, desligando o despertador."},
+{"id":"trabalhar","word":"trabalhar","pos":"verbo","level":"A1","meaning":"Fazer uma atividade física ou mental, geralmente com um objetivo, uma responsabilidade ou para receber pagamento. Também se usa para falar de máquinas e sistemas em funcionamento.","syn":["laborar (mais formal)","exercer uma atividade"],"ant":["descansar (contraste contextual)"],"related":["trabalho","trabalhador/trabalhadora","trabalhoso","local de trabalho"],"expressions":["trabalhar muito","trabalhar em casa","trabalhar como professor","começar a trabalhar"],"examples":["Trabalho em um restaurante durante a semana.","Meu marido trabalha em uma oficina."],"forms":"Presente: eu trabalho · você trabalha · ele/ela trabalha · nós trabalhamos · vocês trabalham · eles/elas trabalham. Particípio: trabalhado. Verbo regular da 1.ª conjugação (-ar).","theme":"Trabalho e profissões","image":"assets/images/vocab/trabalhar.png","imageFallback":"assets/images/trabalhar.svg","alt":"Pessoa trabalhando em uma bancada de oficina, com ferramentas organizadas."}
 ]};
 
 // New curated beginner entries in both varieties (same IDs avoid duplicate learning records).
 const extraPT=[
-{id:"familia",word:"família",pos:"nome feminino",level:"A1",meaning:"Conjunto de pessoas ligadas por parentesco, casamento, adoção ou laços afetivos. Também pode referir-se às pessoas que vivem juntas e cuidam umas das outras.",syn:[],ant:[],related:["familiar","pais","filhos","parentes"],expressions:["a minha família","membro da família","almoço em família"],examples:["A minha família vive em Portugal.","Gosto de passar tempo com a minha família."],forms:"Nome feminino: a família. Plural: famílias.",theme:"Pessoas e relações",image:"assets/images/familia.svg",alt:"Três pessoas de diferentes idades abraçadas, representando uma família."},
-{id:"janela",word:"janela",pos:"nome feminino",level:"A1",meaning:"Abertura numa parede, geralmente com vidro e uma estrutura, que permite a entrada de luz e ar e permite olhar para o exterior.",syn:[],ant:[],related:["vidro","persiana","caixilho"],expressions:["abrir a janela","fechar a janela","janela da cozinha"],examples:["Abro a janela de manhã.","A janela dá para o jardim."],forms:"Nome feminino: a janela. Plural: janelas.",theme:"Casa e quotidiano",image:"assets/images/janela.svg",alt:"Janela aberta com cortinas e vista para uma árvore."},
-{id:"manha",word:"manhã",pos:"nome feminino",level:"A1",meaning:"Parte do dia entre o início do dia e o meio-dia. Em Portugal, é comum dizer de manhã para indicar esse período.",syn:[],ant:["noite (período diferente do dia)"],related:["amanhecer","manhãzinha","matinal"],expressions:["de manhã","esta manhã","amanhã de manhã"],examples:["Trabalho de manhã.","Amanhã de manhã vou ao mercado."],forms:"Nome feminino: a manhã. Plural: manhãs. Não confundir manhã com amanhã, que significa o dia seguinte.",theme:"Tempo e rotina",image:"assets/images/manha.svg",alt:"Sol a nascer por trás de casas, indicando o início da manhã."},
-{id:"cidade",word:"cidade",pos:"nome feminino",level:"A1",meaning:"Localidade de dimensão e população geralmente maiores do que uma vila, com bairros, ruas, serviços, comércio e outros espaços urbanos.",syn:[],ant:["campo (em contraste com a vida urbana)"],related:["citadino","cidadão","urbano","vila"],expressions:["centro da cidade","viver na cidade","cidade grande"],examples:["A cidade fica perto do mar.","Gosto de passear pelo centro da cidade."],forms:"Nome feminino: a cidade. Plural: cidades.",theme:"Lugares e comunidade",image:"assets/images/cidade.svg",alt:"Conjunto de edifícios de uma cidade com ruas e árvores."},
+{id:"familia",word:"família",pos:"nome feminino",level:"A1",meaning:"Conjunto de pessoas ligadas por parentesco, casamento, adoção ou laços afetivos. Também pode referir-se às pessoas que vivem juntas e cuidam umas das outras.",syn:[],ant:[],related:["familiar","pais","filhos","parentes"],expressions:["a minha família","membro da família","almoço em família"],examples:["A minha família vive em Portugal.","Gosto de passar tempo com a minha família."],forms:"Nome feminino: a família. Plural: famílias.",theme:"Pessoas e relações",image:"assets/images/vocab/familia.png",imageFallback:"assets/images/familia.svg",alt:"Três pessoas de diferentes idades abraçadas, representando uma família."},
+{id:"janela",word:"janela",pos:"nome feminino",level:"A1",meaning:"Abertura numa parede, geralmente com vidro e uma estrutura, que permite a entrada de luz e ar e permite olhar para o exterior.",syn:[],ant:[],related:["vidro","persiana","caixilho"],expressions:["abrir a janela","fechar a janela","janela da cozinha"],examples:["Abro a janela de manhã.","A janela dá para o jardim."],forms:"Nome feminino: a janela. Plural: janelas.",theme:"Casa e quotidiano",image:"assets/images/vocab/janela.png",imageFallback:"assets/images/janela.svg",alt:"Janela aberta com cortinas e vista para uma árvore."},
+{id:"manha",word:"manhã",pos:"nome feminino",level:"A1",meaning:"Parte do dia entre o início do dia e o meio-dia. Em Portugal, é comum dizer de manhã para indicar esse período.",syn:[],ant:["noite (período diferente do dia)"],related:["amanhecer","manhãzinha","matinal"],expressions:["de manhã","esta manhã","amanhã de manhã"],examples:["Trabalho de manhã.","Amanhã de manhã vou ao mercado."],forms:"Nome feminino: a manhã. Plural: manhãs. Não confundir manhã com amanhã, que significa o dia seguinte.",theme:"Tempo e rotina",image:"assets/images/vocab/manha.png",imageFallback:"assets/images/manha.svg",alt:"Sol a nascer por trás de casas, indicando o início da manhã."},
+{id:"cidade",word:"cidade",pos:"nome feminino",level:"A1",meaning:"Localidade de dimensão e população geralmente maiores do que uma vila, com bairros, ruas, serviços, comércio e outros espaços urbanos.",syn:[],ant:["campo (em contraste com a vida urbana)"],related:["citadino","cidadão","urbano","vila"],expressions:["centro da cidade","viver na cidade","cidade grande"],examples:["A cidade fica perto do mar.","Gosto de passear pelo centro da cidade."],forms:"Nome feminino: a cidade. Plural: cidades.",theme:"Lugares e comunidade",image:"assets/images/vocab/cidade.png",imageFallback:"assets/images/cidade.svg",alt:"Conjunto de edifícios de uma cidade com ruas e árvores."},
 {id:"porta",word:"porta",pos:"nome feminino",level:"A1",meaning:"Peça móvel que abre e fecha uma entrada ou passagem. Pode fazer parte de uma casa, de um quarto, de um armário ou de um veículo.",syn:[],ant:[],related:["portão","portal","entrada","porteiro"],expressions:["abrir a porta","fechar a porta","bater à porta","à porta de casa"],examples:["A porta da cozinha está aberta.","Bate à porta antes de entrar."],forms:"Nome feminino: a porta. Plural: portas. Usa-se abrir a porta e fechar a porta.",theme:"Casa e quotidiano",image:"assets/images/porta.webp",imageFallback:"assets/images/porta.svg",alt:"Porta de madeira entreaberta numa parede clara, com luz a entrar."},
-{id:"mesa",word:"mesa",pos:"nome feminino",level:"A1",meaning:"Móvel com uma superfície plana apoiada em pernas ou numa estrutura. Usa-se para comer, estudar, trabalhar ou colocar objetos.",syn:[],ant:[],related:["mesinha","tampo","cadeira","refeição"],expressions:["pôr a mesa","à mesa","mesa de jantar","em cima da mesa"],examples:["O livro está em cima da mesa.","Pomos a mesa antes do jantar."],forms:"Nome feminino: a mesa. Plural: mesas. Mesa de jantar é a mesa usada normalmente para as refeições.",theme:"Casa e quotidiano",image:"assets/images/mesa.svg",alt:"Mesa de madeira com quatro pernas e um livro pousado no tampo."},
-{id:"cadeira",word:"cadeira",pos:"nome feminino",level:"A1",meaning:"Móvel feito para uma pessoa se sentar. Normalmente tem um assento, pernas e um encosto para apoiar as costas.",syn:["assento (termo mais geral; não designa sempre uma cadeira)"],ant:[],related:["cadeirão","cadeirinha","encosto","sentar"],expressions:["sentar-se numa cadeira","puxar uma cadeira","cadeira de madeira","cadeira confortável"],examples:["Esta cadeira é muito confortável.","Puxa uma cadeira e senta-te."],forms:"Nome feminino: a cadeira. Plural: cadeiras. O diminutivo comum é cadeirinha.",theme:"Casa e quotidiano",image:"assets/images/cadeira.svg",alt:"Cadeira simples de madeira com assento e encosto bem visíveis."},
+{id:"mesa",word:"mesa",pos:"nome feminino",level:"A1",meaning:"Móvel com uma superfície plana apoiada em pernas ou numa estrutura. Usa-se para comer, estudar, trabalhar ou colocar objetos.",syn:[],ant:[],related:["mesinha","tampo","cadeira","refeição"],expressions:["pôr a mesa","à mesa","mesa de jantar","em cima da mesa"],examples:["O livro está em cima da mesa.","Pomos a mesa antes do jantar."],forms:"Nome feminino: a mesa. Plural: mesas. Mesa de jantar é a mesa usada normalmente para as refeições.",theme:"Casa e quotidiano",image:"assets/images/vocab/mesa.png",imageFallback:"assets/images/mesa.svg",alt:"Mesa de madeira com quatro pernas e um livro pousado no tampo."},
+{id:"cadeira",word:"cadeira",pos:"nome feminino",level:"A1",meaning:"Móvel feito para uma pessoa se sentar. Normalmente tem um assento, pernas e um encosto para apoiar as costas.",syn:["assento (termo mais geral; não designa sempre uma cadeira)"],ant:[],related:["cadeirão","cadeirinha","encosto","sentar"],expressions:["sentar-se numa cadeira","puxar uma cadeira","cadeira de madeira","cadeira confortável"],examples:["Esta cadeira é muito confortável.","Puxa uma cadeira e senta-te."],forms:"Nome feminino: a cadeira. Plural: cadeiras. O diminutivo comum é cadeirinha.",theme:"Casa e quotidiano",image:"assets/images/vocab/cadeira.png",imageFallback:"assets/images/cadeira.svg",alt:"Cadeira simples de madeira com assento e encosto bem visíveis."},
 {id:"cozinha",word:"cozinha",pos:"nome feminino",level:"A1",meaning:"Divisão ou espaço da casa onde se preparam e, muitas vezes, se cozinham os alimentos. A palavra também pode designar a arte de preparar comida ou o estilo culinário de uma região.",syn:[],ant:[],related:["cozinhar","cozinheiro","cozinheira","fogão","frigorífico"],expressions:["estar na cozinha","cozinha equipada","cozinha tradicional","preparar comida na cozinha"],examples:["A minha mãe está na cozinha.","A cozinha tem uma janela grande."],forms:"Nome feminino: a cozinha. Plural: cozinhas. Verbo relacionado: cozinhar.",theme:"Casa e quotidiano",image:"assets/images/cozinha.webp",imageFallback:"assets/images/cozinha.svg",alt:"Imagem de uma cozinha acolhedora com armários verde-sálvia, bancada de madeira, fogão, mesa e janela iluminada."}
 
 ,{id:"perguntar",word:"perguntar",pos:"verbo transitivo (e outras construções)" ,level:"A1",meaning:"Fazer uma pergunta a alguém para obter uma informação, esclarecer uma dúvida ou saber alguma coisa. Também pode significar pedir a alguém que faça algo. É um verbo muito frequente nas conversas do dia a dia.",meanings:[{label:"Pedir informação",explanation:"Usa-se quando queremos saber alguma coisa. A informação pode aparecer diretamente depois do verbo ou numa oração introduzida por se, quando ou onde.",examples:["Quero perguntar onde fica a estação.","Posso perguntar-te uma coisa?"]},{label:"Dirigir uma pergunta a alguém",explanation:"A pessoa a quem fazemos a pergunta é normalmente introduzida por a (perguntar algo a alguém). Em Portugal, também é muito natural usar o pronome: perguntar-te, perguntar-lhe.",examples:["Perguntei ao professor a resposta.","A Ana perguntou-me as horas."]},{label:"Pedir que alguém faça algo",explanation:"Pode usar-se perguntar a alguém se pode fazer alguma coisa ou pedir-lhe que a faça. Não confundir perguntar com pedir: perguntar procura informação; pedir solicita uma ação ou coisa.",examples:["Perguntei-lhe se podia abrir a janela.","Perguntei ao João para me ligar mais tarde."]}],syn:["interrogar (mais formal e, por vezes, mais intenso)","questionar (pode significar fazer perguntas ou pôr algo em causa)"],ant:[],related:["pergunta","perguntador/perguntadora","perguntinha","responder","resposta"],expressions:["perguntar a alguém","perguntar por alguém","perguntar se…","perguntar onde fica…","perguntar as horas","posso perguntar uma coisa?"],examples:["Quero perguntar-te uma coisa.","A senhora perguntou onde fica a farmácia.","Não tenhas medo de perguntar quando não percebes.","Perguntei ao meu colega se vinha connosco."],forms:"Verbo regular da 1.ª conjugação (-ar). Presente: eu pergunt-o, tu pergunt-as, ele/ela pergunt-a, nós pergunt-amos, vós pergunt-ais, eles/elas pergunt-am. Particípio: perguntado. Construção frequente: perguntar algo a alguém. Em perguntas indiretas, mantém-se a ordem de uma frase declarativa: Não sei onde fica a estação (não: onde é que fica… dentro da oração indireta).",grammarNotes:["Perguntar algo a alguém: Perguntei a morada ao funcionário.","Perguntar por alguém significa querer saber notícias dessa pessoa ou pedir para falar com ela: A tua mãe perguntou por ti.","Perguntar se… introduz uma pergunta indireta de resposta sim/não: Perguntei se tinhas tempo.","Perguntar onde/como/quando… introduz uma pergunta indireta: Não sei onde mora.","Diferença importante: perguntar = procurar informação; pedir = solicitar alguma coisa ou uma ação."],conjugations:[{tense:"Presente do indicativo",forms:[{person:"eu",form:"pergunto"},{person:"tu",form:"perguntas"},{person:"ele/ela",form:"pergunta"},{person:"nós",form:"perguntamos"},{person:"vós",form:"perguntais"},{person:"eles/elas",form:"perguntam"}]}],theme:"Comunicação e perguntas",image:"assets/images/perguntar.webp",alt:"Uma mulher faz uma pergunta a um jovem, que escuta e pensa antes de responder."}
@@ -256,13 +256,19 @@ const pronunciationGuide={
 "construir":["cons","tru","ir"],"reparar":["re","pa","rar"],"profissão":["pro","fis","são"],"ferramenta":["fer","ra","men","ta"],"oficina":["o","fi","ci","na"],"escritório":["es","cri","tó","ri","o"],"construção":["cons","tru","ção"],"documento":["do","cu","men","to"],"fome": ["fo","me"],"água":["á","gua"],"cansado":["can","sa","do"],"comer":["co","mer"],"casa":["ca","sa"],"feliz":["fe","liz"],"livro":["li","vro"],"dormir":["dor","mir"],"árvore":["ár","vo","re"],"chuva":["chu","va"],"escola":["es","co","la"],"amigo":["a","mi","go"],"pequeno":["pe","que","no"],"bonito":["bo","ni","to"],"acordar":["a","cor","dar"],"trabalhar":["tra","ba","lhar"],"família":["fa","mí","lia"],"perguntar":["per","gun","tar"],"pergunta":["per","gun","ta"],"responder":["res","pon","der"],"resposta":["res","pos","ta"],"janela":["ja","ne","la"],"manhã":["ma","nhã"],"cidade":["ci","da","de"],porta:["por","ta"],mesa:["me","sa"],cadeira:["ca","dei","ra"],cozinha:["co","zi","nha"]
 };
 const stressedSyllable={construir:2,reparar:2,"profissão":2,ferramenta:2,oficina:2,"escritório":2,"construção":2,documento:2,fome:0,"água":0,cansado:1,comer:1,casa:0,feliz:1,livro:0,dormir:1,"árvore":0,chuva:0,escola:1,amigo:1,pequeno:1,bonito:1,acordar:1,trabalhar:2,"família":1,perguntar:2,pergunta:1,responder:2,resposta:1,janela:1,"manhã":1,cidade:1,porta:0,mesa:0,cadeira:1,cozinha:1,"falar":1,"dizer":1,"ouvir":0,"escutar":2,"aprender":2,"aprendizagem":2,"aluno":1,"professor":2,"trabalhador":3};
-Object.assign(pronunciationGuide,{comprar:["com","prar"],compra:["com","pra"],vender:["ven","der"],venda:["ven","da"],abrir:["a","brir"],aberto:["a","ber","to"],fechar:["fe","char"],fechado:["fe","cha","do"]});
-Object.assign(stressedSyllable,{comprar:1,compra:0,vender:1,venda:0,abrir:1,aberto:1,fechar:1,fechado:1});
+Object.assign(pronunciationGuide,{comprar:["com","prar"],compra:["com","pra"],vender:["ven","der"],venda:["ven","da"],abrir:["a","brir"],aberto:["a","ber","to"],fechar:["fe","char"],fechado:["fe","cha","do"],"aí":["a","í"],antes:["an","tes"],bom:["bom"],"cá":["cá"],com:["com"],depois:["de","pois"],"há":["há"],mau:["mau"],novo:["no","vo"],quente:["quen","te"],sem:["sem"],velho:["ve","lho"]});
+Object.assign(stressedSyllable,{comprar:1,compra:0,vender:1,venda:0,abrir:1,aberto:1,fechar:1,fechado:1,"aí":1,antes:0,bom:0,"cá":0,com:0,depois:1,"há":0,mau:0,novo:0,quente:0,sem:0,velho:0});
 
-const store={get(k,d){try{return JSON.parse(localStorage.getItem("pcm_"+k))??d}catch{return d}},set(k,v){try{localStorage.setItem("pcm_"+k,JSON.stringify(v))}catch(err){try{localStorage.removeItem("pcm_localVocabPictures");localStorage.setItem("pcm_"+k,JSON.stringify(v));}catch{}}}};
-let variety=store.get("variety","pt-PT"),learned=store.get("learned",[]),reviews=store.get("reviews",{}),reviewMeta=store.get("reviewMeta",{}),
+const ensureArr=(v,d=[])=>Array.isArray(v)?v:d;
+const ensureObj=(v,d={})=>(v&&typeof v==="object"&&!Array.isArray(v))?v:d;
+const memoryStoreFallback=new Map();
+const store={get(k,d){try{const raw=localStorage.getItem("pcm_"+k);const val=raw===null?(memoryStoreFallback.has(k)?memoryStoreFallback.get(k):d):(JSON.parse(raw)??d);if(Array.isArray(d))return ensureArr(val,d);if(d&&typeof d==="object")return ensureObj(val,d);return val}catch{return memoryStoreFallback.has(k)?memoryStoreFallback.get(k):d}},set(k,v){memoryStoreFallback.set(k,v);try{localStorage.setItem("pcm_"+k,JSON.stringify(v))}catch(err){try{localStorage.removeItem("pcm_localVocabPictures");localStorage.setItem("pcm_"+k,JSON.stringify(v));}catch{}}}};
+let serverApiAvailable=/^https?:$/i.test(location.protocol)&&!(typeof window.Capacitor!=="undefined"&&location.hostname==="localhost"&&!location.port);
+let variety=store.get("variety","pt-PT");
+if(variety!=="pt-PT"&&variety!=="pt-BR")variety="pt-PT";
+let learned=ensureArr(store.get("learned",[])),reviews=ensureObj(store.get("reviews",{})),reviewMeta=ensureObj(store.get("reviewMeta",{})),
 currentView="home",cardIndex=0,flipped=false,gameIndex=0;
-let customEntries=store.get("customEntries",[]), draftEntries=store.get("draftEntries",[]), lookupBusy=false;
+let customEntries=ensureArr(store.get("customEntries",[])), draftEntries=ensureArr(store.get("draftEntries",[])), lookupBusy=false;
 const upgradingEntryIds=new Set();
 function normalizeCustomList(list){
  if(!Array.isArray(list)||!list.length)return {items:[],changed:false};
@@ -274,8 +280,8 @@ function normalizeCustomList(list){
   const lowW=cleanW&&!/\s/.test(cleanW)?cleanW.toLocaleLowerCase("pt-PT"):cleanW;
   if(lowW&&lowW!==e.word){next={...next,word:lowW};changed=true;}
   if(!next.image||String(next.image).startsWith("https://thumb.wikimedia.org")||String(next.image).startsWith("/api/word-illustration")){
-   const fb=`/api/word-illustration?word=${encodeURIComponent(next.word||"")}&pos=${encodeURIComponent(next.pos||"")}&theme=${encodeURIComponent(next.theme||"")}`;
-   const im=`/api/word-image?word=${encodeURIComponent(next.word||"")}&pos=${encodeURIComponent(next.pos||"")}&theme=${encodeURIComponent(next.theme||"")}`;
+   const fb=serverApiAvailable?`/api/word-illustration?word=${encodeURIComponent(next.word||"")}&pos=${encodeURIComponent(next.pos||"")}&theme=${encodeURIComponent(next.theme||"")}`:offlineSvgUrl(next.word||"",next.pos||"");
+   const im=serverApiAvailable?`/api/word-image?word=${encodeURIComponent(next.word||"")}&pos=${encodeURIComponent(next.pos||"")}&theme=${encodeURIComponent(next.theme||"")}`:fb;
    next={...next,image:im,imageFallback:fb,alt:next.alt||`Ilustração de ${next.word}`};
    changed=true;
   }
@@ -294,9 +300,24 @@ function compactVocabPictures(list){
   filename:it.filename,
   folder:it.folder||"vocab",
   url:it.url,
-  labels:Array.isArray(it.labels)?it.labels.slice(0,8):[],
-  isRaster:it.isRaster!==false
+  labels:Array.isArray(it.labels)?it.labels.slice(0,8):(Array.isArray(it.words)?it.words.slice(0,8):[]),
+  isRaster:it.isRaster!==false&&!String(it.url||"").toLowerCase().endsWith(".svg")
  }));
+}
+function mergeVocabPictures(primaryList,extraList){
+ const byUrl=new Map();
+ const put=(raw)=>{
+  const list=compactVocabPictures([raw]);
+  if(!list.length)return;
+  const item=list[0];
+  const prev=byUrl.get(item.url);
+  if(!prev){byUrl.set(item.url,item);return;}
+  const labels=[...new Set([...(item.labels||[]),...(prev.labels||[])])].slice(0,8);
+  byUrl.set(item.url,{...prev,...item,labels:labels.length?labels:prev.labels});
+ };
+ for(const it of (Array.isArray(extraList)?extraList:[]))put(it);
+ for(const it of (Array.isArray(primaryList)?primaryList:[]))put(it);
+ return [...byUrl.values()];
 }
 let vocabPicExactMap=new Map();
 let vocabPicTokenMap=new Map();
@@ -339,8 +360,11 @@ function saveLocalVocabPictures(items){
  rebuildVocabPictureIndex();
  store.set("localVocabPictures",localVocabPictures);
 }
-let localVocabPictures=compactVocabPictures(store.get("localVocabPictures",[]));
-let vocabPicturesSyncedOnce=false;
+let localVocabPictures=mergeVocabPictures(
+ Array.isArray(window.PCM_VOCAB_PICTURES?.items)?window.PCM_VOCAB_PICTURES.items:[],
+ store.get("localVocabPictures",[])
+);
+let vocabPicturesSyncedOnce=Boolean(window.PCM_VOCAB_PICTURES?.items?.length);
 let wordImageOverrides=store.get("wordImageOverrides",{});
 let replacedAssetTimestamps={};
 rebuildVocabPictureIndex();
@@ -424,7 +448,7 @@ function resolveEntryMedia(e){
    images=vocabMatches.map(m=>({url:m.url,source:"vocab-folder",sourceUrl:"",alt:`Ilustração de ${e.word}`}));
   }
  }else{
-  if(vocabMatches.length&&(!image||image.startsWith("/api/")||cleanAssetUrl(image).endsWith(".svg"))){
+  if(vocabMatches.length&&(!image||image.startsWith("/api/")||cleanAssetUrl(image).endsWith(".svg")||String(image).startsWith("data:image/svg+xml"))){
    image=vocabMatches[0].url;
    if(!images.length)images=vocabMatches.map(m=>({url:m.url,source:"vocab-folder",sourceUrl:"",alt:`Ilustração de ${e.word}`}));
   }
@@ -455,16 +479,30 @@ function resolveEntryMedia(e){
 }
 async function syncVocabPictures(){
  try{
-  let res=await fetch("/api/vocab-pictures").catch(()=>null);
+  const prevLen=localVocabPictures.length;
+  if(Array.isArray(window.PCM_VOCAB_PICTURES?.items)&&window.PCM_VOCAB_PICTURES.items.length){
+   const merged=mergeVocabPictures(window.PCM_VOCAB_PICTURES.items,localVocabPictures);
+   vocabPicturesSyncedOnce=true;
+   if(merged.length!==prevLen)saveLocalVocabPictures(merged);
+  }
+  if(!/^https?:$/i.test(location.protocol))return;
+  let res=serverApiAvailable?await fetch("/api/vocab-pictures").catch(()=>null):null;
+  if(res&&res.status===404){serverApiAvailable=false;res=null;}
   if(!res||!res.ok)res=await fetch("vocab-pictures-static.json").catch(()=>null);
   if(!res||!res.ok)return;
   const data=await res.json();
   if(Array.isArray(data.items)){
    vocabPicturesSyncedOnce=true;
-   saveLocalVocabPictures(data.items);
-   if(currentView==="words"){
-    if(typeof window.__drawVocabPicturesFolder==="function")window.__drawVocabPicturesFolder();
-    if(document.querySelector("#wordlist")&&typeof window.__drawWordList==="function")window.__drawWordList();
+   const nextItems=mergeVocabPictures(data.items,window.PCM_VOCAB_PICTURES?.items||[]);
+   const changed=nextItems.length!==localVocabPictures.length;
+   saveLocalVocabPictures(nextItems);
+   if(changed){
+    if(currentView==="words"){
+     if(typeof window.__drawVocabPicturesFolder==="function")window.__drawVocabPicturesFolder();
+     if(document.querySelector("#wordlist")&&typeof window.__drawWordList==="function")window.__drawWordList();
+    }else if(currentView==="home"||currentView==="cards"||currentView==="plan"){
+     render();
+    }
    }
   }
  }catch{}
@@ -681,8 +719,10 @@ function mergeEntriesById(primary,secondary){
  return [...map.values()];
 }
 async function syncUserVocabulary(){
+ if(!serverApiAvailable||!/^https?:$/i.test(location.protocol))return;
  try{
   const res=await fetch("/api/user-vocabulary");
+  if(res.status===404||res.status===405){serverApiAvailable=false;return;}
   if(!res.ok)return;
   const data=await res.json();
   const pendingDrafts=draftEntries.filter(d=>d&&d.pendingSync);
@@ -846,10 +886,10 @@ function applyVarietyTheme(){
  const button=document.querySelector("#varietyBtn");
  if(button){button.textContent=variety==="pt-PT"?"🇵🇹 Português europeu ▾":"🇧🇷 Português brasileiro ▾";button.setAttribute("aria-label",`Variedade atual: ${variety}. Alterar variedade`);button.setAttribute("aria-pressed",variety==="pt-BR"?"true":"false")}
 }
-function shell(){applyVarietyTheme();document.querySelectorAll(".tabs button").forEach(b=>b.classList.toggle("active",b.dataset.view===currentView));const mainEl=document.querySelector("main");if(mainEl)mainEl.classList.toggle("lingua-wide",currentView==="lingua")}
+function shell(){applyVarietyTheme();document.querySelectorAll(".tabs button").forEach(b=>{const active=b.dataset.view===currentView;b.classList.toggle("active",active);if(active&&typeof b.scrollIntoView==="function"){try{b.scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"});}catch{}}});const mainEl=document.querySelector("main");if(mainEl)mainEl.classList.toggle("lingua-wide",currentView==="lingua")}
 // Local Voice Journal (IndexedDB blobs + metadata synced to voiceRecordingsMeta)
 const VOICE_DB="pcm-voice-journal",VOICE_STORE="recordings";
-function openVoiceDB(){return new Promise((resolve,reject)=>{if(!("indexedDB"in window)){reject(new Error("Gravação local indisponível neste navegador."));return}const req=indexedDB.open(VOICE_DB,1);req.onupgradeneeded=()=>{const db=req.result;if(!db.objectStoreNames.contains(VOICE_STORE))db.createObjectStore(VOICE_STORE,{keyPath:"id"})};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
+function openVoiceDB(){return new Promise((resolve,reject)=>{if(!("indexedDB"in window)||!window.indexedDB){reject(new Error("Gravação local indisponível neste navegador."));return}const req=window.indexedDB.open(VOICE_DB,1);req.onupgradeneeded=()=>{const db=req.result;if(!db.objectStoreNames.contains(VOICE_STORE))db.createObjectStore(VOICE_STORE,{keyPath:"id"})};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
 async function putVoiceRecording(rec){
  const db=await openVoiceDB();
  return new Promise((resolve,reject)=>{const tx=db.transaction(VOICE_STORE,"readwrite");tx.objectStore(VOICE_STORE).put(rec);tx.oncomplete=()=>{db.close();resolve()};tx.onerror=()=>{db.close();reject(tx.error)}});
@@ -958,87 +998,267 @@ async function toggleVoiceCapture({unitId,unitCode,phrase,stage,buttonEl,statusE
 const STUDY_PLAN=[
  {
   id:"etapa-0-ver",code:"0.1",stageId:"etapa-0",stageLabel:"Etapa 0 · Zero absoluto (A0)",level:"A0",
-  shortTitle:"Ver, ouvir e apontar",
-  title:"Unidade 0.1 — Primeiras palavras por imagem",
-  objective:"Olha para as imagens simples, ouve o som e liga cada figura à palavra sem texto difícil.",
-  seeAndNamePrompt:"Nível muito simples: olha para a imagem e ouve a palavra.",
-  wordIds:["pessoa","andar","casa","sol","agua","pao","gato","cao"],
-  grammarIds:["alfabeto-sons","acentos-leitura","o-que-e-nome-verbo","apontar-isto-aqui","eu-tu-nos","sim-nao-pedir"],
+  shortTitle:"Só fotos e sons",
+  title:"Unidade 0.1 — Primeiras 8 fotos",
+  objective:"Olha para a foto. Toca para ouvir.",
+  seeAndNamePrompt:"Sem texto difícil: vê a foto e ouve o som.",
+  wordIds:["pessoa","casa","agua","pao","sol","lua","gato","cao"],
+  grammarIds:["o-que-e-nome-verbo","alfabeto-sons","acentos-leitura"],
   dailyGroup:"",conversationIds:[],
+  visualRule:{
+   title:"o · a",
+   hint:"o (masculino) · a (feminino)",
+   rows:[
+    {left:["sol"],eq:"o sol",speak:"o sol"},
+    {left:["pao"],eq:"o pão",speak:"o pão"},
+    {left:["gato"],eq:"o gato",speak:"o gato"},
+    {left:["cao"],eq:"o cão",speak:"o cão"},
+    {left:["lua"],eq:"a lua",speak:"a lua"},
+    {left:["casa"],eq:"a casa",speak:"a casa"},
+    {left:["agua"],eq:"a água",speak:"a água"},
+    {left:["pessoa"],eq:"a pessoa",speak:"a pessoa"}
+   ]
+  },
+  ruleQuiz:{
+   promptWordIds:["casa"],
+   question:"Escolhe para esta foto:",
+   options:["a casa","o casa","o pão"],
+   correct:0,
+   why:"casa → a casa"
+  },
   gameMode:0,gameLabel:"Correspondência por imagem",
-  speakTarget:"A pessoa anda para casa.",
-  reading:{text:"De dia há sol. A pessoa anda para casa. O gato dorme na casa e há pão e água.",question:"Para onde anda a pessoa?",options:["Para casa","Para o mar","Para a lua"],correct:0,why:"A frase diz: «A pessoa anda para casa.»"},
-  writing:{word:"casa",cue:"Escreve o lugar onde vivemos (4 letras)."}
+  speakTokens:["casa","pao","agua"],
+  speakTarget:"A casa. O pão. A água.",
+  reading:{
+   visualTokenIds:["sol","lua","casa","pao","agua","gato"],
+   promptWordId:"gato",
+   text:"O sol. A lua. A casa. O pão. A água. O gato.",
+   question:"Qual frase mostra esta foto?",
+   options:["O gato","A casa","O pão"],
+   correct:0,
+   why:"Foto = O gato."
+  },
+  writing:{word:"casa",cue:"4 letras: c _ _ _"}
  },
  {
-  id:"etapa-0-pessoas",code:"0.2",stageId:"etapa-0",stageLabel:"Etapa 0 · Zero absoluto (A0)",level:"A0–A1",
-  shortTitle:"Pessoas, corpo e cumprimentos",
-  title:"Unidade 0.2 — Família, corpo e primeiras saudações",
-  objective:"Nomeia pessoas próximas e partes do corpo com imagens claras e cumprimenta consoante a hora.",
-  seeAndNamePrompt:"Ouve cada palavra e repara na imagem antes de abrir o texto.",
-  wordIds:["mae","pai","amigo","familia","mao","pe","olho","boca"],
-  grammarIds:["cumprimentos-cortesia","genero"],
-  dailyGroup:"Cumprimentos",conversationIds:["apresentacoes"],
+  id:"etapa-0-pessoas",code:"0.2",stageId:"etapa-0",stageLabel:"Etapa 0 · Zero absoluto (A0)",level:"A0",
+  shortTitle:"Pessoas, ir, ver e comer",
+  title:"Unidade 0.2 — Pessoas e primeiras ações",
+  objective:"Junta quem (eu, tu, ele, ela, você, nós) + ação (ir, ver, comer, beber).",
+  seeAndNamePrompt:"Cada foto mostra uma pessoa ou uma ação simples.",
+  wordIds:["eu","tu","ele","ela","voce","nos","ir","ver","comer","beber"],
+  grammarIds:["eu-tu-nos","apontar-isto-aqui"],
+  dailyGroup:"",conversationIds:[],
+  visualRule:{
+   title:"Quem + ação",
+   hint:"+ ",
+   rows:[
+    {left:["eu","ir","casa"],eq:"Eu vou para casa.",speak:"Eu vou para casa."},
+    {left:["tu","comer","pao"],eq:"Tu comes pão.",speak:"Tu comes pão."},
+    {left:["ele","ver","sol"],eq:"Ele vê o sol.",speak:"Ele vê o sol."},
+    {left:["ela","beber","agua"],eq:"Ela bebe água.",speak:"Ela bebe água."},
+    {left:["voce","ir"],eq:"Você vai.",speak:"Você vai."},
+    {left:["nos","ver","casa"],eq:"Nós vemos a casa.",speak:"Nós vemos a casa."}
+   ]
+  },
+  ruleQuiz:{
+   promptWordIds:["ele","ir","casa"],
+   question:"Fotos = ?",
+   options:["Ele vai para casa.","Eu como pão.","Ela bebe água."],
+   correct:0,
+   why:"ele + ir + casa = Ele vai para casa."
+  },
   gameMode:3,gameLabel:"Ouvir e reconhecer",
-  speakTarget:"Bom dia! Esta é a minha família.",
-  reading:{text:"Bom dia! A minha mãe e o meu pai estão felizes. O meu amigo chegou agora.",question:"Quem chegou agora?",options:["O meu amigo","O gato","Ninguém"],correct:0,why:"A segunda frase diz: «O meu amigo chegou agora»."},
-  writing:{word:"mão",cue:"Escreve a parte do corpo no fim do braço (com til: ã)."}
+  speakTokens:["eu","ir","casa","ele","ver","sol"],
+  speakTarget:"Eu vou para casa. Ele vê o sol. Tu comes pão.",
+  reading:{
+   visualTokenIds:["eu","ir","casa","tu","comer","pao","ele","ver","sol","ela","beber","agua"],
+   promptWordId:"ir",
+   text:"Eu vou para casa. Tu comes pão. Ele vê o sol. Ela bebe água. Nós vemos a casa.",
+   question:"Quem vai para casa?",
+   options:["Eu","Tu","O gato"],
+   correct:0,
+   why:"Eu + ir + casa = Eu vou para casa."
+  },
+  writing:{word:"ir",cue:"2 letras: _ _"}
  },
  {
-  id:"etapa-1-casa",code:"1.1",stageId:"etapa-1",stageLabel:"Etapa 1 · A1 Inicial",level:"A1",
-  shortTitle:"Em casa e à mesa",
-  title:"Unidade 1.1 — Objetos da casa, singular/plural e posições",
-  objective:"Usa as palavras que já conheces (casa, pão, água) para aprender objetos novos da casa.",
-  seeAndNamePrompt:"Liga cada objeto novo às imagens de casa e comida que já viste.",
-  wordIds:["porta","janela","mesa","cadeira","cama","copo","ovo","fome"],
-  grammarIds:["artigos","numero","aqui-ali-lugares"],
-  dailyGroup:"Cortesia",conversationIds:[],
+  id:"etapa-1-casa",code:"1.1",stageId:"etapa-1",stageLabel:"Etapa 1 · A1 Inicial",level:"A0–A1",
+  shortTitle:"Olá, sim, não e casa",
+  title:"Unidade 1.1 — Olá, sim, não e coisas da casa",
+  objective:"Usa olá, sim, não, obrigado, dormir e coisas da casa com fotos.",
+  seeAndNamePrompt:"Fotos novas combinadas com as palavras de 0.1 e 0.2.",
+  wordIds:["ola","sim","nao","obrigado","dormir","porta","janela","mesa","cama"],
+  grammarIds:["sim-nao-pedir","cumprimentos-cortesia","artigos"],
+  dailyGroup:"Cumprimentos",conversationIds:["apresentacoes"],
+  visualRule:{
+   title:"Pedir, responder e dormir",
+   hint:"✓ / ✕",
+   rows:[
+    {left:["ola","voce"],eq:"Olá!",speak:"Olá!"},
+    {left:["agua","sim","obrigado"],eq:"Água? Sim, obrigado!",speak:"Água? Sim, obrigado!"},
+    {left:["pao","nao","obrigado"],eq:"Pão? Não, obrigado.",speak:"Pão? Não, obrigado."},
+    {left:["ela","dormir","cama"],eq:"Ela dorme na cama.",speak:"Ela dorme na cama."},
+    {left:["porta","janela","mesa","cama"],eq:"a porta · a janela · a mesa · a cama",speak:"a porta, a janela, a mesa, a cama"}
+   ]
+  },
+  ruleQuiz:{
+   promptWordIds:["agua","sim","obrigado"],
+   question:"Queres água. Como respondes?",
+   options:["Sim, obrigado!","Não.","Ele vê o sol."],
+   correct:0,
+   why:"sim + obrigado = Sim, obrigado!"
+  },
   gameMode:6,gameLabel:"Memória de pares",
-  speakTarget:"O copo está em cima da mesa, perto da janela.",
-  reading:{text:"A porta está aberta e a janela está limpa. Em cima da mesa há um copo e dois ovos.",question:"Quantos ovos há em cima da mesa?",options:["Um ovo","Dois ovos","Nenhum ovo"],correct:1,why:"O texto indica exatamente: «há um copo e dois ovos»."},
-  writing:{word:"mesa",cue:"Escreve o nome do móvel onde comemos (4 letras)."}
+  speakTokens:["ola","agua","sim","obrigado"],
+  speakTarget:"Olá! Água? Sim, obrigado!",
+  reading:{
+   visualTokenIds:["ola","pao","sim","obrigado","gato","dormir","cama"],
+   promptWordId:"cama",
+   text:"Olá! Pão? Sim, obrigado! A água e o pão na mesa. O gato dorme na cama.",
+   question:"Onde dorme o gato?",
+   options:["Na cama","Na porta","Na janela"],
+   correct:0,
+   why:"O gato dorme na cama."
+  },
+  writing:{word:"mesa",cue:"4 letras: m _ _ _"}
  },
  {
   id:"etapa-1-acoes",code:"1.2",stageId:"etapa-1",stageLabel:"Etapa 1 · A1 Inicial",level:"A1",
-  shortTitle:"Primeiras ações (voltar, entrar, sair)",
-  title:"Unidade 1.2 — Combinar palavras conhecidas para formar ações",
-  objective:"Aprende verbos novos como voltar, entrar e sair usando pessoa, andar e casa que já estudaste.",
-  seeAndNamePrompt:"Vê como as palavras simples (pessoa + andar + casa) explicam verbos novos como voltar.",
-  wordIds:["voltar","entrar","sair","comer","dormir","abrir","fechar","ter"],
-  grammarIds:["ser-estar","ter-haver","gostar-querer-precisar","participios-aberto-fechado","estar-a-fazer-ou-fazendo"],
-  dailyGroup:"Aprender e compreender",conversationIds:["cafe","nao-compreendi"],
+  shortTitle:"Voltar, vir, entrar, sair",
+  title:"Unidade 1.2 — Palavras novas com fotos que conheces",
+  objective:"Aprende voltar, vir, andar, entrar, sair, abrir e fechar usando pessoa, ir, porta e casa.",
+  seeAndNamePrompt:"Vê a fórmula: pessoa + ir + casa → voltar.",
+  wordIds:["voltar","vir","andar","entrar","sair","abrir","fechar","mae","pai","familia"],
+  grammarIds:["genero","numero","aqui-ali-lugares"],
+  dailyGroup:"Cortesia",conversationIds:["cafe","nao-compreendi"],
+  visualRule:{
+   title:"Combinar fotos conhecidas",
+   hint:"A + B → C",
+   rows:[
+    {left:["pessoa","ir","casa"],eq:"voltar",speak:"voltar para casa"},
+    {left:["ele","vir","casa"],eq:"Ele vem a casa.",speak:"Ele vem a casa."},
+    {left:["pessoa","porta","casa"],eq:"entrar",speak:"entrar em casa"},
+    {left:["pessoa","casa","ir"],eq:"sair",speak:"sair de casa"},
+    {left:["mao","porta"],eq:"abrir",speak:"abrir a porta"},
+    {left:["mao","janela"],eq:"fechar",speak:"fechar a janela"}
+   ]
+  },
+  ruleQuiz:{
+   promptWordIds:["pessoa","ir","casa"],
+   question:"pessoa + ir + casa → ?",
+   options:["voltar","dormir","beber"],
+   correct:0,
+   why:"pessoa + ir + casa = voltar"
+  },
   gameMode:2,gameLabel:"Escrever a palavra",
-  speakTarget:"A pessoa volta para casa, entra pela porta e vai comer.",
-  reading:{text:"Estou em casa e tenho fome. Quero comer pão e depois vou dormir cedo.",question:"Porque é que a pessoa quer comer pão?",options:["Porque tem fome","Porque está frio","Porque vai abrir a porta"],correct:0,why:"A frase liga claramente os factos: «tenho fome. Quero comer pão»."},
-  writing:{word:"voltar",cue:"Escreve o verbo que significa andar de regresso a casa (6 letras)."}
+  speakTokens:["mae","abrir","porta","familia","voltar"],
+  speakTarget:"A mãe abre a porta. O pai vem. A família volta para casa.",
+  reading:{
+   visualTokenIds:["mae","abrir","janela","pai","vir","entrar","familia","voltar"],
+   promptWordId:"janela",
+   text:"A mãe abre a janela. O pai vem e entra pela porta. O gato sai. A família volta para casa.",
+   question:"O que faz a mãe?",
+   options:["Abre a janela","Sai de casa","Dorme na cama"],
+   correct:0,
+   why:"A mãe abre a janela."
+  },
+  writing:{word:"voltar",cue:"pessoa + ir + casa → _ _ _ _ _ _ (6 letras)"}
+ },
+ {
+  id:"etapa-1-opostos",code:"1.3",stageId:"etapa-1",stageLabel:"Etapa 1 · A1 Inicial",level:"A1",
+  shortTitle:"Bom, mau, novo, velho, com e sem",
+  title:"Unidade 1.3 — Opostos, qualidades e lugares simples",
+  objective:"Compara coisas com fotos diretas: novo ↔ velho, com ↔ sem, quente ↔ frio, bom ↔ mau, aqui ↔ ali.",
+  seeAndNamePrompt:"Olha os pares de fotos opostas e ouve cada frase curta.",
+  wordIds:["bom","mau","novo","velho","quente","frio","com","sem","aqui","ali"],
+  grammarIds:["aqui-ali-lugares","genero"],
+  dailyGroup:"Cortesia",conversationIds:["cafe"],
+  visualRule:{
+   title:"Pares claros com fotos",
+   hint:"↔",
+   rows:[
+    {left:["novo","velho"],eq:"novo ↔ velho",speak:"novo e velho"},
+    {left:["com","sem"],eq:"com ↔ sem",speak:"com e sem"},
+    {left:["quente","frio"],eq:"quente ↔ frio",speak:"quente e frio"},
+    {left:["bom","mau"],eq:"bom ↔ mau",speak:"bom e mau"},
+    {left:["aqui","ali"],eq:"aqui ↔ ali",speak:"aqui e ali"}
+   ]
+  },
+  ruleQuiz:{
+   promptWordIds:["cafe","quente"],
+   question:"Café acabado de fazer = ?",
+   options:["café quente","café sem água","livro velho"],
+   correct:0,
+   why:"café + quente = café quente"
+  },
+  gameMode:0,gameLabel:"Correspondência por imagem",
+  speakTokens:["pao","quente","com","agua","frio"],
+  speakTarget:"Pão quente com água fria. O livro novo está aqui.",
+  reading:{
+   visualTokenIds:["pao","quente","novo","livro","aqui","cafe","sem"],
+   promptWordId:"quente",
+   text:"O pão está quente. O livro novo está aqui na mesa. Bebo café sem açúcar. A casa ali é bonita.",
+   question:"Como está o pão?",
+   options:["Quente","Velho","Sem"],
+   correct:0,
+   why:"O texto diz: «O pão está quente.»"
+  },
+  writing:{word:"novo",cue:"Oposto de velho (4 letras: n _ _ _)"}
  },
  {
   id:"etapa-2-tempo",code:"2.1",stageId:"etapa-2",stageLabel:"Etapa 2 · A1 Consolidado",level:"A1",
-  shortTitle:"Números, horas e lugares",
-  title:"Unidade 2.1 — Contar, dizer as horas e orientar-te na rua",
-  objective:"Usa números de 0 a 100, horas, dias da semana e possessivos no teu dia a dia.",
-  seeAndNamePrompt:"Observa as imagens de lugares e tempo e pratica dizer em voz alta.",
-  wordIds:["dia","manha","rua","cidade","arvore","chuva","mar","frio"],
-  grammarIds:["numeros-zero-cem","horas-dias-tempo","pronomes-sujeito","meu-teu-seu"],
+  shortTitle:"Dia, fome, sede e comida",
+  title:"Unidade 2.1 — Manhã, noite, fome, sede e mesa",
+  objective:"Fala do dia (manhã, noite) e de sensações simples (ter fome, ter sede).",
+  seeAndNamePrompt:"Liga o sol e a lua aos momentos do dia e comida simples.",
+  wordIds:["dia","manha","noite","fome","sede","copo","ovo","cafe"],
+  grammarIds:["ser-estar","ter-haver","gostar-querer-precisar","numeros-zero-cem","horas-dias-tempo"],
   dailyGroup:"Quotidiano",conversationIds:["direcoes","marcar-hora"],
+  visualRule:{
+   title:"Dia, fome e sede",
+   hint:"A + B → frase",
+   rows:[
+    {left:["sol","dia"],eq:"bom dia",speak:"bom dia"},
+    {left:["lua","noite"],eq:"boa noite",speak:"boa noite"},
+    {left:["fome","comer","pao"],eq:"Tenho fome, como pão.",speak:"Tenho fome, como pão."},
+    {left:["sede","beber","copo","agua"],eq:"Tenho sede, bebo um copo de água.",speak:"Tenho sede, bebo um copo de água."}
+   ]
+  },
+  ruleQuiz:{
+   promptWordIds:["sede","copo","agua"],
+   question:"Quando tens sede, o que fazes?",
+   options:["Bebo um copo de água.","Fecho a janela.","Vou dormir na cama."],
+   correct:0,
+   why:"sede + copo + água → Bebo um copo de água."
+  },
   gameMode:5,gameLabel:"Palavras cruzadas",
-  speakTarget:"De manhã está frio na nossa rua, mas gosto da cidade.",
-  reading:{text:"Na segunda-feira acordo às oito da manhã. Hoje há chuva e frio na cidade, mas amanhã há sol.",question:"A que horas acorda na segunda-feira?",options:["Às sete","Às oito","Às nove"],correct:1,why:"O texto diz: «acordo às oito da manhã»."},
-  writing:{word:"chuva",cue:"Escreve o nome da água que cai das nuvens (5 letras)."}
+  speakTokens:["manha","fome","pao","copo","agua"],
+  speakTarget:"De manhã tenho fome e como pão.",
+  reading:{
+   visualTokenIds:["sol","manha","fome","pao","ovo","sede","copo","agua"],
+   promptWordId:"copo",
+   text:"De manhã o sol brilha. Eu tenho fome e como pão com um ovo. Eu tenho sede e bebo um copo de água.",
+   question:"O que bebe quando tem sede?",
+   options:["Um copo de água","Um ovo","Um pão"],
+   correct:0,
+   why:"O texto diz: «bebo um copo de água»."
+  },
+  writing:{word:"manha",cue:"Começo do dia com sol (5 letras: m _ _ _ _)"}
  },
  {
   id:"etapa-2-frases",code:"2.2",stageId:"etapa-2",stageLabel:"Etapa 2 · A1 Consolidado",level:"A1–A2",
-  shortTitle:"Perguntar, negar e ligar frases",
-  title:"Unidade 2.2 — Construir frases completas no presente",
-  objective:"Conjuga verbos no presente, faz perguntas claras e liga frases com e, mas e porque.",
-  seeAndNamePrompt:"Repara nos verbos de comunicação: falar, perguntar, responder, ouvir.",
+  shortTitle:"Falar, perguntar e cidade",
+  title:"Unidade 2.2 — Comunicar no dia a dia",
+  objective:"Usa verbos de conversa (falar, dizer, ouvir, perguntar, responder) e compras.",
+  seeAndNamePrompt:"Repara nos verbos de comunicação e liga cada um às palavras anteriores.",
   wordIds:["falar","dizer","ouvir","perguntar","responder","trabalhar","comprar","vender"],
   grammarIds:["presente-regular","ordem-frase","negacao","perguntas","muito-pouco-tambem","frequencia-sempre-nunca","ir-e-vir-movimento"],
   dailyGroup:"Perguntas úteis",conversationIds:[],
   gameMode:4,gameLabel:"Construir frases",
   speakTarget:"Trabalho de manhã, mas à tarde estudo e ouço música.",
   reading:{text:"Nós falamos português todos os dias. O aluno pergunta e a professora responde com calma, porque todos querem aprender.",question:"Quem responde com calma?",options:["O aluno","A professora","O vizinho"],correct:1,why:"A segunda frase diz: «a professora responde com calma»."},
-  writing:{word:"falar",cue:"Escreve o verbo que significa comunicar com palavras (5 letras)."}
+  writing:{word:"falar",cue:"Escreve o verbo de comunicar com a boca (5 letras)."}
  },
  {
   id:"etapa-3-passado",code:"3.1",stageId:"etapa-3",stageLabel:"Etapa 3 · A2 Autonomia",level:"A2",
@@ -1126,73 +1346,122 @@ const STUDY_PLAN=[
  }
 ];
 const PLAN_STAGES=[
- {id:"etapa-0",title:"Etapa 0 · Zero absoluto",level:"A0",summary:"Ver imagens muito simples, ouvir os sons e apontar."},
- {id:"etapa-1",title:"Etapa 1 · A1 Inicial",level:"A1",summary:"Casa e ações novas explicadas por palavras já vistas."},
- {id:"etapa-2",title:"Etapa 2 · A1 Consolidado",level:"A1–A2",summary:"Tempo, números, perguntas e frases ligadas."},
+ {id:"etapa-0",title:"Etapa 0 · Zero absoluto",level:"A0",summary:"Só fotos simples, sons, pessoas e ações básicas."},
+ {id:"etapa-1",title:"Etapa 1 · A1 Inicial",level:"A1",summary:"Sim, não, casa e ações novas com palavras vistas."},
+ {id:"etapa-2",title:"Etapa 2 · A1 Consolidado",level:"A1–A2",summary:"Dia, fome, sede, conversa e frases simples."},
  {id:"etapa-3",title:"Etapa 3 · A2 Autonomia",level:"A2",summary:"Passado, futuro próximo, trabalho e comparações."},
  {id:"etapa-4",title:"Etapa 4 · B1 Independência",level:"B1",summary:"Planos, hipóteses, vida social e conjuntivo presente."},
  {id:"etapa-5",title:"Etapa 5 · B2 Domínio",level:"B2",summary:"Voz passiva, conjuntivo imperfeito/futuro e abstração."}
 ];
 
-// Progressive Vocabulary Explanation Engine (Picture-First A0 -> Known-Word Spiral A1 -> Clear A2 -> Full B1-B2)
+// Progressive Vocabulary Explanation Engine (Photo-Only A0 -> Known-Word Spiral A1 -> Clear A2 -> Full B1-B2)
 let explanationLevel=store.get("explanationLevel","auto");
 const PROGRESSIVE_WORD_BRIDGES={
- pessoa:{a0:"Um ser humano",a0Visual:["pessoa","olho","mao"],blocks:["mao","olho","boca"],bridge:"Homem, mulher ou criança como eu e tu."},
- andar:{a0:"Mover os pés",a0Visual:["andar","pe","rua"],blocks:["pessoa","pe","rua"],bridge:"A pessoa mexe um pé depois do outro na rua."},
- casa:{a0:"Lugar para viver",a0Visual:["casa","porta","janela"],blocks:["porta","janela","cama"],bridge:"Lugar com porta, janelas e cama onde vivemos."},
- sol:{a0:"Luz do dia",a0Visual:["sol","dia"],blocks:["dia","arvore"],bridge:"Bola amarela no céu que dá luz e calor de dia."},
- lua:{a0:"Luz da noite",a0Visual:["lua","casa"],blocks:["sol","dormir"],bridge:"Vemos a lua no céu escuro quando vamos dormir."},
- agua:{a0:"Para beber",a0Visual:["agua","copo"],blocks:["copo","chuva"],bridge:"Líquido claro num copo que bebemos quando temos sede."},
- pao:{a0:"Para comer",a0Visual:["pao","comer"],blocks:["comer","fome"],bridge:"Comida simples que comemos quando temos fome."},
- gato:{a0:"Animal pequeno: miau",a0Visual:["gato","casa"],blocks:["casa","dormir"],bridge:"Animal pequeno que vive em casa e faz «miau»."},
- cao:{a0:"Animal amigo: au-au",a0Visual:["cao","amigo"],blocks:["amigo","andar"],bridge:"Animal de quatro patas que gosta de andar connosco."},
- mae:{a0:"A mãe da família",a0Visual:["mae","familia","casa"],blocks:["familia","casa"],bridge:"Mulher da família que cuida dos filhos."},
- pai:{a0:"O pai da família",a0Visual:["pai","familia","casa"],blocks:["familia","casa"],bridge:"Homem da família que cuida dos filhos."},
- amigo:{a0:"Pessoa querida",a0Visual:["amigo","sorrir"],blocks:["pessoa","feliz"],bridge:"Pessoa com quem gostas de falar e rir."},
- familia:{a0:"Pais, filhos e casa",a0Visual:["familia","mae","pai"],blocks:["mae","pai","casa"],bridge:"A mãe, o pai e as pessoas que vivem juntas."},
- mao:{a0:"Parte do corpo (5 dedos)",a0Visual:["mao","dar"],blocks:["pessoa","dar"],bridge:"Usamos a mão para pegar, abrir e dar coisas."},
- pe:{a0:"Para andar",a0Visual:["pe","andar"],blocks:["pessoa","andar"],bridge:"Parte de baixo do corpo usada para ficar de pé e andar."},
- olho:{a0:"Para ver",a0Visual:["olho","sol"],blocks:["pessoa","ler"],bridge:"Parte do rosto com que vemos o sol, as cores e os livros."},
- boca:{a0:"Para falar e comer",a0Visual:["boca","pao","falar"],blocks:["falar","comer"],bridge:"Usamos a boca para comer pão e dizer palavras."},
- voltar:{a0:"Ir outra vez para casa",a0Visual:["pessoa","andar","casa","voltar"],blocks:["pessoa","andar","casa"],bridge:"A pessoa anda para casa outra vez (regressar ao lugar onde já estava)."},
- entrar:{a0:"Ir para dentro",a0Visual:["pessoa","porta","casa","entrar"],blocks:["pessoa","andar","porta","casa"],bridge:"A pessoa passa pela porta e vai para dentro da casa."},
- sair:{a0:"Ir para fora",a0Visual:["pessoa","casa","rua","sair"],blocks:["pessoa","andar","casa","rua"],bridge:"A pessoa sai de casa e vai para a rua."},
- comer:{a0:"Pôr comida na boca",a0Visual:["comer","pao","boca"],blocks:["boca","pao","fome"],bridge:"Quando temos fome, pomos pão ou comida na boca."},
- dormir:{a0:"Fechar os olhos na cama",a0Visual:["dormir","cama","lua"],blocks:["cama","olho","lua"],bridge:"Deitar na cama de noite e fechar os olhos para descansar."},
- abrir:{a0:"Deixar passar ar ou luz",a0Visual:["abrir","porta","janela"],blocks:["mao","porta","janela"],bridge:"Usar a mão para empurrar a porta ou a janela para ficar aberta."},
- fechar:{a0:"Tapar porta ou olho",a0Visual:["fechar","porta","olho"],blocks:["mao","porta","dormir"],bridge:"Juntar a porta ou os olhos para nada entrar."},
- ter:{a0:"Guardar na mão ou em casa",a0Visual:["ter","mao","casa"],blocks:["pessoa","mao"],bridge:"Algo que é teu ou que seguras na mão (ex.: ter fome, ter um livro)."},
- cozinha:{a0:"Onde fazemos comida",a0Visual:["cozinha","casa","comer"],blocks:["casa","comer","agua","pao"],bridge:"Divisão da casa onde fazemos pão, água quente e comida."},
- copo:{a0:"Para beber água",a0Visual:["copo","agua"],blocks:["agua","mao"],bridge:"Objeto que seguramos na mão para beber água."},
- fome:{a0:"Querer comer",a0Visual:["fome","pao","comer"],blocks:["pao","comer"],bridge:"Sensação quando o corpo precisa de comer pão."},
- sede:{a0:"Querer beber água",a0Visual:["sede","agua","copo"],blocks:["agua","copo"],bridge:"Sensação quando o corpo precisa de beber um copo de água."},
- chuva:{a0:"Água que cai do céu",a0Visual:["chuva","agua"],blocks:["agua","dia","frio"],bridge:"Gotas de água fria que caem das nuvens durante o dia."},
- frio:{a0:"Precisar de casaco",a0Visual:["frio","chuva"],blocks:["agua","sol","chuva"],bridge:"Quando não há sol quente e sentimos frio nas mãos."},
- ler:{a0:"Ver palavras num livro",a0Visual:["ler","olho","livro"],blocks:["olho","livro","pessoa"],bridge:"Olhar para as letras de um livro para perceber a história."},
- escrever:{a0:"Pôr letras no papel",a0Visual:["escrever","mao","livro"],blocks:["mao","livro","escola"],bridge:"Usar a mão para fazer letras e palavras no livro."},
- falar:{a0:"Dizer palavras com a boca",a0Visual:["falar","boca","amigo"],blocks:["boca","amigo","ouvir"],bridge:"Usar a boca para comunicar ideias com um amigo."},
- escola:{a0:"Casa para aprender",a0Visual:["escola","livro","aluno"],blocks:["casa","aluno","professor","aprender"],bridge:"Edifício onde alunos e professores se juntam para aprender."},
- biblioteca:{a0:"Casa de muitos livros",a0Visual:["biblioteca","livro","ler"],blocks:["casa","livro","ler"],bridge:"Espaço silencioso cheio de livros onde vamos ler e estudar."},
- padaria:{a0:"Loja de pão",a0Visual:["padaria","pao","comprar"],blocks:["casa","pao","comprar"],bridge:"Loja onde compramos pão fresco todos os dias."},
- mercado:{a0:"Loja grande de comida",a0Visual:["mercado","pao","ovo"],blocks:["casa","comprar","pao","ovo"],bridge:"Lugar onde compramos pão, ovos, fruta e coisas para casa."},
- trabalhador:{a0:"Pessoa que trabalha",a0Visual:["trabalhador","trabalhar"],blocks:["pessoa","trabalhar","dia"],bridge:"Pessoa que trabalha todos os dias numa profissão."},
- "escritório":{a0:"Sala de trabalho",a0Visual:["escritório","mesa","trabalhar"],blocks:["casa","mesa","cadeira","trabalhar"],bridge:"Sala com mesa, cadeira e documentos onde as pessoas trabalham."},
- amizade:{a0:"Gostar muito de um amigo",a0Visual:["amizade","amigo","feliz"],blocks:["amigo","feliz"],bridge:"Relação boa e feliz entre amigos que se ajudam."},
- desconto:{a0:"Pagar menos dinheiro",a0Visual:["desconto","comprar","mercado"],blocks:["comprar","mercado","menor-que"],bridge:"Quando o preço na loja fica mais pequeno e pagas menos."},
- recibo:{a0:"Papel do que compraste",a0Visual:["recibo","comprar","documento"],blocks:["comprar","documento","mao"],bridge:"Pequeno documento dado na mão depois de comprar algo."},
- embalagem:{a0:"Caixa ou saco do produto",a0Visual:["embalagem","comprar"],blocks:["comprar","casa"],bridge:"Caixa ou saco que protege um produto que compramos."},
- pensar:{a0:"Ter ideias na cabeça",a0Visual:["pensar","pessoa","pergunta"],blocks:["pessoa","olho","perguntar"],bridge:"Parar com calma e fazer perguntas ou ideias na cabeça."},
- explicar:{a0:"Ajudar outro a entender",a0Visual:["explicar","professor","falar"],blocks:["professor","falar","aprender"],bridge:"Falar devagar e dar exemplos para outra pessoa aprender."},
- conseguir:{a0:"Fazer e ter sucesso",a0Visual:["conseguir","feliz"],blocks:["tentar","mao","feliz"],bridge:"Tentar fazer uma coisa difícil e chegar ao fim com sucesso."},
- prometer:{a0:"Dizer que vais fazer mesmo",a0Visual:["prometer","falar","amigo"],blocks:["pessoa","falar","amigo"],bridge:"Dizer a um amigo com certeza que vais cumprir algo depois."},
- "atrasar-se":{a0:"Chegar tarde",a0Visual:["atrasar-se","andar","dia"],blocks:["andar","dia","escola"],bridge:"Andar devagar ou ter um problema e chegar depois da hora."},
- "dar-se-conta":{a0:"Perceber de repente",a0Visual:["dar-se-conta","olho","pensar"],blocks:["olho","pensar","lembrar-se"],bridge:"Olhar ou pensar por um momento e perceber algo que antes não vias."},
- acontecer:{a0:"Algo que se passa agora",a0Visual:["acontecer","dia","chuva"],blocks:["dia","olho","falar"],bridge:"Algo que passa ou começa a existir num momento (ex.: aconteceu hoje)."},
- experimentar:{a0:"Testar para ver como é",a0Visual:["experimentar","mao","comer"],blocks:["tentar","mao","olho"],bridge:"Provar comida ou tentar usar algo novo para ver se gostas."},
- ensino:{a0:"Ato de ensinar",a0Visual:["ensino","professor","escola"],blocks:["professor","ensinar","escola"],bridge:"Todo o trabalho de ensinar alunos numa escola."},
- aprendizagem:{a0:"Ato de aprender",a0Visual:["aprendizagem","aluno","livro"],blocks:["aluno","aprender","livro"],bridge:"O caminho de ler, ouvir e aprender coisas novas."},
- "construção":{a0:"Fazer uma casa",a0Visual:["construção","casa","trabalhador"],blocks:["construir","casa","trabalhador"],bridge:"Trabalho de fazer uma casa ou edifício novo."},
- "inteligência":{a0:"Capacidade de pensar bem",a0Visual:["inteligência","pensar","aprender"],blocks:["pensar","aprender","explicar"],bridge:"Força para pensar, aprender depressa e resolver problemas."}
+ pessoa:{a0:"👤",a0Visual:["pessoa","homem","mulher"],blocks:["homem","mulher","crianca"],bridge:"Homem, mulher ou criança."},
+ andar:{a0:"🚶",a0Visual:["andar","pe","casa"],blocks:["pessoa","pe"],bridge:"Mover os pés: pessoa + pé."},
+ casa:{a0:"🏠",a0Visual:["casa","porta","janela"],blocks:["porta","janela","cama"],bridge:"Lugar com porta, janela e cama."},
+ sol:{a0:"☀️",a0Visual:["sol","dia"],blocks:["dia","manha"],bridge:"Luz amarela no céu de dia."},
+ lua:{a0:"🌙",a0Visual:["lua","noite"],blocks:["noite","dormir"],bridge:"Luz branca no céu de noite."},
+ agua:{a0:"💧",a0Visual:["agua","copo"],blocks:["copo","beber"],bridge:"Líquido para beber no copo."},
+ pao:{a0:"🍞",a0Visual:["pao","comer"],blocks:["comer","fome"],bridge:"Comida simples para comer."},
+ gato:{a0:"🐱",a0Visual:["gato","casa"],blocks:["casa","dormir"],bridge:"Animal pequeno de casa (miau)."},
+ cao:{a0:"🐶",a0Visual:["cao","amigo"],blocks:["casa","andar"],bridge:"Animal amigo de casa (au-au)."},
+ eu:{a0:"🙋",a0Visual:["eu","pessoa"],blocks:["pessoa"],bridge:"A pessoa que fala: eu."},
+ tu:{a0:"👉",a0Visual:["tu","pessoa"],blocks:["pessoa","eu"],bridge:"A pessoa com quem falas: tu."},
+ ele:{a0:"👦➡️👨",a0Visual:["ele","homem"],blocks:["homem","pessoa"],bridge:"Outro homem ou rapaz: ele."},
+ ela:{a0:"👩",a0Visual:["ela","mulher"],blocks:["mulher","pessoa"],bridge:"Outra mulher ou menina: ela."},
+ voce:{a0:"👉",a0Visual:["voce","pessoa"],blocks:["pessoa","tu"],bridge:"A pessoa com quem falas: você."},
+ nos:{a0:"👥",a0Visual:["nos","familia"],blocks:["eu","tu","amigo"],bridge:"Eu + tu + amigos = nós."},
+ ir:{a0:"pessoa → casa",a0Visual:["pessoa","casa","ir"],blocks:["pessoa","casa"],bridge:"Ir para um lugar (ex.: ir para casa)."},
+ vir:{a0:"casa ⬅️ pessoa",a0Visual:["pessoa","casa","vir"],blocks:["pessoa","casa","ir"],bridge:"Vir para aqui onde estamos."},
+ ver:{a0:"👀",a0Visual:["olho","sol","ver"],blocks:["olho","sol"],bridge:"Olhar com os olhos e ver."},
+ comer:{a0:"🍽️",a0Visual:["comer","pao","boca"],blocks:["boca","pao"],bridge:"Pôr pão na boca: comer."},
+ beber:{a0:"🥤",a0Visual:["beber","agua","copo"],blocks:["boca","agua","copo"],bridge:"Tomar água num copo: beber."},
+ dormir:{a0:"😴",a0Visual:["dormir","cama","lua"],blocks:["cama","lua"],bridge:"Fechar os olhos na cama de noite."},
+ ola:{a0:"👋",a0Visual:["ola","pessoa"],blocks:["pessoa","sorrir"],bridge:"Saudação ao ver alguém: olá!"},
+ sim:{a0:"✅",a0Visual:["sim","agua"],blocks:["pessoa","sorrir"],bridge:"Dizer que queres: sim."},
+ nao:{a0:"❌",a0Visual:["nao"],blocks:["pessoa"],bridge:"Dizer que não queres: não."},
+ obrigado:{a0:"🙏",a0Visual:["obrigado","dar"],blocks:["dar","amigo"],bridge:"Agradecer a uma pessoa."},
+ porta:{a0:"🚪",a0Visual:["porta","casa"],blocks:["casa","entrar","abrir"],bridge:"Entrada da casa para abrir e entrar."},
+ janela:{a0:"🪟",a0Visual:["janela","casa","sol"],blocks:["casa","sol","abrir"],bridge:"Abertura na casa por onde entra sol."},
+ mesa:{a0:"🪵",a0Visual:["mesa","pao","agua"],blocks:["casa","pao","copo"],bridge:"Onde pomos o pão e a água em casa."},
+ cama:{a0:"🛏️",a0Visual:["cama","dormir"],blocks:["casa","dormir"],bridge:"Móvel em casa onde vamos dormir."},
+ mae:{a0:"👩",a0Visual:["mae","familia","casa"],blocks:["mulher","familia","casa"],bridge:"Mulher da família."},
+ pai:{a0:"👨",a0Visual:["pai","familia","casa"],blocks:["homem","familia","casa"],bridge:"Homem da família."},
+ amigo:{a0:"🤝",a0Visual:["amigo","sorrir"],blocks:["pessoa","sorrir"],bridge:"Pessoa com quem gostas de estar."},
+ familia:{a0:"👨‍👩‍👧",a0Visual:["familia","mae","pai"],blocks:["mae","pai","casa"],bridge:"A mãe, o pai e os filhos em casa."},
+ mao:{a0:"✋",a0Visual:["mao","abrir"],blocks:["pessoa","dar"],bridge:"Parte do corpo para pegar e abrir."},
+ pe:{a0:"🦶",a0Visual:["pe","andar"],blocks:["pessoa","andar"],bridge:"Parte do corpo usada para andar."},
+ olho:{a0:"👁️",a0Visual:["olho","sol"],blocks:["pessoa","sol"],bridge:"Com o olho vemos o sol e a casa."},
+ boca:{a0:"👄",a0Visual:["boca","pao","comer"],blocks:["comer","beber"],bridge:"Usamos a boca para comer e falar."},
+ voltar:{a0:"pessoa + ir + casa",a0Visual:["pessoa","ir","casa","voltar"],blocks:["pessoa","ir","casa"],bridge:"pessoa + ir + casa → voltar."},
+ entrar:{a0:"porta → dentro",a0Visual:["pessoa","porta","casa","entrar"],blocks:["pessoa","porta","casa"],bridge:"Passar a porta para dentro da casa."},
+ sair:{a0:"casa + ir → fora",a0Visual:["pessoa","casa","ir","sair"],blocks:["pessoa","casa","ir"],bridge:"Ir para fora da casa pela porta."},
+ abrir:{a0:"mão + porta",a0Visual:["mao","porta","abrir"],blocks:["mao","porta","janela"],bridge:"Usar a mão na porta ou janela para abrir."},
+ fechar:{a0:"mão + janela",a0Visual:["mao","janela","fechar"],blocks:["mao","porta","janela"],bridge:"Usar a mão para fechar a porta ou janela."},
+ cozinha:{a0:"casa + comer",a0Visual:["cozinha","casa","comer"],blocks:["casa","comer","agua","pao"],bridge:"Divisão da casa onde fazemos pão e comida."},
+ copo:{a0:"agua + mão",a0Visual:["copo","agua"],blocks:["agua","beber"],bridge:"Objeto pequeno para beber água."},
+ ovo:{a0:"🥚",a0Visual:["ovo","comer"],blocks:["comer","pao"],bridge:"Alimento branco para comer ao pequeno-almoço."},
+ cafe:{a0:"☕",a0Visual:["cafe","copo","beber"],blocks:["beber","manha"],bridge:"Bebida quente escura de manhã."},
+ dia:{a0:"☀️",a0Visual:["dia","sol"],blocks:["sol","manha"],bridge:"Tempo com luz do sol."},
+ noite:{a0:"🌙",a0Visual:["noite","lua","dormir"],blocks:["lua","dormir"],bridge:"Tempo escuro com lua para dormir."},
+ manha:{a0:"🌅",a0Visual:["manha","sol","acordar"],blocks:["sol","dia","acordar"],bridge:"Início do dia quando o sol sobe."},
+ fome:{a0:"querer comer",a0Visual:["fome","pao","comer"],blocks:["comer","pao"],bridge:"Quando queres comer pão."},
+ sede:{a0:"querer beber",a0Visual:["sede","agua","copo"],blocks:["beber","agua","copo"],bridge:"Quando queres beber água."},
+ chuva:{a0:"água do céu",a0Visual:["chuva","agua"],blocks:["agua","dia","frio"],bridge:"Gotas de água que caem do céu."},
+ frio:{a0:"❄️",a0Visual:["frio","chuva"],blocks:["agua","sol","chuva"],bridge:"Sem sol quente; sentimos frio."},
+ ler:{a0:"olho + livro",a0Visual:["ler","olho","livro"],blocks:["olho","livro"],bridge:"Olhar para as letras de um livro."},
+ escrever:{a0:"mão + livro",a0Visual:["escrever","mao","livro"],blocks:["mao","livro"],bridge:"Usar a mão para fazer letras."},
+ falar:{a0:"boca + pessoa",a0Visual:["falar","boca","amigo"],blocks:["boca","amigo","ouvir"],bridge:"Dizer palavras com a boca."},
+ dizer:{a0:"boca + palavra",a0Visual:["dizer","boca","falar"],blocks:["falar","boca"],bridge:"Comunicar uma frase com a boca."},
+ ouvir:{a0:"orelha + som",a0Visual:["ouvir","orelha","falar"],blocks:["orelha","falar"],bridge:"Receber sons e palavras com a orelha."},
+ perguntar:{a0:"❓",a0Visual:["perguntar","falar","pergunta"],blocks:["falar","pessoa"],bridge:"Fazer uma pergunta para saber algo."},
+ responder:{a0:"💬",a0Visual:["responder","falar","resposta"],blocks:["falar","perguntar"],bridge:"Dar resposta a uma pergunta."},
+ trabalhar:{a0:"🛠️",a0Visual:["trabalhar","pessoa","dia"],blocks:["pessoa","dia","casa"],bridge:"Fazer um trabalho durante o dia."},
+ comprar:{a0:"dinheiro → coisa",a0Visual:["comprar","dinheiro","pao"],blocks:["dinheiro","pao"],bridge:"Dar dinheiro na loja e levar pão."},
+ vender:{a0:"coisa → dinheiro",a0Visual:["vender","dinheiro","loja"],blocks:["dinheiro","loja"],bridge:"Dar produto e receber dinheiro."},
+ escola:{a0:"casa + livro",a0Visual:["escola","livro","aluno"],blocks:["casa","livro","aprender"],bridge:"Casa onde alunos vão aprender."},
+ biblioteca:{a0:"casa + livros",a0Visual:["biblioteca","livro","ler"],blocks:["casa","livro","ler"],bridge:"Casa cheia de livros para ler."},
+ padaria:{a0:"loja + pão",a0Visual:["padaria","pao","comprar"],blocks:["loja","pao","comprar"],bridge:"Loja onde compramos pão."},
+ mercado:{a0:"loja + comida",a0Visual:["mercado","pao","ovo"],blocks:["loja","comprar","pao","ovo"],bridge:"Lugar para comprar pão, ovos e fruta."},
+ trabalhador:{a0:"pessoa + trabalhar",a0Visual:["trabalhador","trabalhar"],blocks:["pessoa","trabalhar","dia"],bridge:"Pessoa que trabalha."},
+ "escritório":{a0:"mesa + trabalhar",a0Visual:["escritório","mesa","trabalhar"],blocks:["casa","mesa","cadeira","trabalhar"],bridge:"Sala com mesa e cadeira de trabalho."},
+ amizade:{a0:"amigo + feliz",a0Visual:["amizade","amigo","feliz"],blocks:["amigo","feliz"],bridge:"Gostar muito de um amigo."},
+ desconto:{a0:"pagar menos",a0Visual:["desconto","comprar","mercado"],blocks:["comprar","mercado","menor-que"],bridge:"Preço mais pequeno na loja."},
+ recibo:{a0:"papel da compra",a0Visual:["recibo","comprar","documento"],blocks:["comprar","mao"],bridge:"Papel pequeno depois de pagar."},
+ embalagem:{a0:"caixa do produto",a0Visual:["embalagem","comprar"],blocks:["comprar","casa"],bridge:"Caixa ou saco do produto."},
+ pensar:{a0:"ideias na cabeça",a0Visual:["pensar","pessoa","pergunta"],blocks:["pessoa","olho","perguntar"],bridge:"Ter ideias e perguntas na cabeça."},
+ explicar:{a0:"ajudar a entender",a0Visual:["explicar","professor","falar"],blocks:["professor","falar","aprender"],bridge:"Falar devagar para outra pessoa aprender."},
+ conseguir:{a0:"fazer com sucesso",a0Visual:["conseguir","feliz"],blocks:["tentar","mao","feliz"],bridge:"Tentar algo difícil e conseguir."},
+ prometer:{a0:"palavra firme",a0Visual:["prometer","falar","amigo"],blocks:["pessoa","falar","amigo"],bridge:"Dizer a um amigo que vais cumprir."},
+ "atrasar-se":{a0:"chegar tarde",a0Visual:["atrasar-se","andar","dia"],blocks:["andar","dia","escola"],bridge:"Andar devagar e chegar depois da hora."},
+ "dar-se-conta":{a0:"perceber",a0Visual:["dar-se-conta","olho","pensar"],blocks:["olho","pensar","lembrar-se"],bridge:"Olhar ou pensar e perceber algo."},
+ acontecer:{a0:"passar-se agora",a0Visual:["acontecer","dia","chuva"],blocks:["dia","olho","falar"],bridge:"Algo que se passa num momento."},
+ experimentar:{a0:"testar",a0Visual:["experimentar","mao","comer"],blocks:["tentar","mao","olho"],bridge:"Provar ou testar algo novo."},
+ ensino:{a0:"ensinar",a0Visual:["ensino","professor","escola"],blocks:["professor","ensinar","escola"],bridge:"Trabalho de ensinar numa escola."},
+ aprendizagem:{a0:"aprender",a0Visual:["aprendizagem","aluno","livro"],blocks:["aluno","aprender","livro"],bridge:"Caminho de ler, ouvir e aprender."},
+ "construção":{a0:"fazer casa",a0Visual:["construção","casa","trabalhador"],blocks:["construir","casa","trabalhador"],bridge:"Trabalho de fazer uma casa nova."},
+ "inteligência":{a0:"pensar bem",a0Visual:["inteligência","pensar","aprender"],blocks:["pensar","aprender","explicar"],bridge:"Força para pensar e aprender."},
+ bom:{a0:"👍",a0Visual:["bom","sol","feliz"],blocks:["feliz","amigo"],bridge:"Algo positivo, bom de ver ou comer."},
+ mau:{a0:"👎",a0Visual:["mau","chuva"],blocks:["chuva","frio"],bridge:"Oposto de bom; algo desagradável."},
+ novo:{a0:"✨🧸",a0Visual:["novo","livro"],blocks:["livro","casa"],bridge:"Acabado de fazer ou jovem."},
+ velho:{a0:"🩹🧸",a0Visual:["velho","novo"],blocks:["novo","casa"],bridge:"Com muito uso ou muitos anos."},
+ quente:{a0:"🌡️🔥",a0Visual:["quente","sol","cafe"],blocks:["sol","cafe","frio"],bridge:"Com calor (como o sol ou café quente)."},
+ com:{a0:"🧸 + 🎈",a0Visual:["com","amigo","pao"],blocks:["amigo","pao"],bridge:"Junto de outra coisa ou pessoa."},
+ sem:{a0:"🧸 (sem 🎈)",a0Visual:["sem","com"],blocks:["com","nao"],bridge:"Sem alguma coisa; falta algo."},
+ aqui:{a0:"📍👇",a0Visual:["aqui","casa"],blocks:["casa","eu"],bridge:"Neste lugar onde eu estou."},
+ ca:{a0:"👋👇",a0Visual:["ca","vir","aqui"],blocks:["aqui","vir"],bridge:"Para este lugar onde eu estou (vem cá)."},
+ ai:{a0:"👉👤",a0Visual:["ai","tu"],blocks:["tu","aqui"],bridge:"Nesse lugar perto de ti."},
+ ali:{a0:"👉🏠",a0Visual:["ali","aqui"],blocks:["aqui","ver"],bridge:"Um pouco mais longe, mas dá para ver."},
+ la:{a0:"🗺️➡️",a0Visual:["la","ali"],blocks:["ali","ir"],bridge:"Longe daqui onde estamos."},
+ agora:{a0:"⏱️👇",a0Visual:["agora","hoje"],blocks:["hoje","dia"],bridge:"Neste preciso momento."},
+ antes:{a0:"⏪🕒",a0Visual:["antes","depois"],blocks:["manha","comer"],bridge:"Mais cedo, primeiro no tempo."},
+ depois:{a0:"🕒⏩",a0Visual:["depois","antes"],blocks:["antes","tarde"],bridge:"Mais tarde, em seguida no tempo."},
+ ha:{a0:"🍎🍎🍎",a0Visual:["ha","mesa"],blocks:["mesa","agua"],bridge:"Existe ou está ali (ex.: há água na mesa)."},
+ ja:{a0:"✅🧩",a0Visual:["ja","agora"],blocks:["agora","sim"],bridge:"Acabado agora ou muito rápido."},
+ ainda:{a0:"🕯️🕒",a0Visual:["ainda","agora"],blocks:["agora","esperar"],bridge:"Continua até este momento."},
+ so:{a0:"1️⃣",a0Visual:["so","um-uma"],blocks:["um-uma","eu"],bridge:"Apenas um ou sem ninguém."},
+ tambem:{a0:"➕👥",a0Visual:["tambem","amigo","nos"],blocks:["eu","amigo","sim"],bridge:"Igual a outro; eu + tu também."}
 };
 
 function resolveEffectiveExplanationLevel(entry,overrideMode=null){
@@ -1230,7 +1499,7 @@ function buildProgressiveExplanation(entry,pool,effectiveLevel){
   return byFolded.get(f)||null;
  };
 
- // Collect 2-4 building-block words (prioritizing bridge -> related/syn -> same theme learned -> A0/A1 concrete anchors)
+ // Collect 2-4 building-block words (prioritizing bridge -> related/syn -> same theme -> A0 concrete anchors)
  let blockEntries=[];
  const seenBlock=new Set([entry.id]);
  const pushBlock=item=>{
@@ -1251,14 +1520,14 @@ function buildProgressiveExplanation(entry,pool,effectiveLevel){
   }
  }
  if(blockEntries.length<2){
-  for(const fallbackId of ["pessoa","casa","dia","falar"]){
+  for(const fallbackId of ["pessoa","casa","agua","pao"]){
    if(blockEntries.length>=3)break;
    pushBlock(resolveRef(fallbackId));
   }
  }
  blockEntries=blockEntries.slice(0,4);
 
- // Visual strip for A0 (includes target word + 1-2 simple picture companions)
+ // Visual strip for A0 (includes target word or photo equation components)
  let a0VisualEntries=[];
  const seenA0=new Set();
  const pushA0=item=>{if(item&&!seenA0.has(item.id)){seenA0.add(item.id);a0VisualEntries.push(item);}};
@@ -1269,15 +1538,15 @@ function buildProgressiveExplanation(entry,pool,effectiveLevel){
  blockEntries.slice(0,2).forEach(pushA0);
  a0VisualEntries=a0VisualEntries.slice(0,4);
 
- // Short A0 cue (1-4 words)
  const rawMeaningFirst=String(entry.meaning||"").split(/[.!?]/)[0].trim();
- const shortCue=bridge?.a0||(rawMeaningFirst.length>34?rawMeaningFirst.split(/[,;]/)[0].slice(0,32)+"…":rawMeaningFirst)||entry.word;
+ const isCompoundVisual=Boolean(bridge&&Array.isArray(bridge.blocks)&&bridge.blocks.length>=2&&a0VisualEntries.length>=3&&a0VisualEntries[a0VisualEntries.length-1]?.id===entry.id);
+ const shortCue=bridge?.a0||resolveWordIconClient(entry);
 
- // A1 Known-word bridge sentence
+ // A1 simple word bridge (never uses hard jargon like "já" or "há")
  const knownNames=blockEntries.map(b=>b.word);
- const bridgeText=bridge?.bridge||(knownNames.length?`Usa o que já sabes (${knownNames.join(" + ")}) para lembrar «${entry.word}»: ${rawMeaningFirst}.`:`${rawMeaningFirst}.`);
+ const bridgeText=bridge?.bridge||(knownNames.length?`${knownNames.join(" + ")} → ${entry.word}`:entry.word);
 
- return {effectiveLevel,shortCue,a0VisualEntries,blockEntries,bridgeText,knownSet,rawMeaningFirst};
+ return {effectiveLevel,shortCue,a0VisualEntries,blockEntries,bridgeText,knownSet,rawMeaningFirst,isCompoundVisual};
 }
 
 function renderProgressiveExplanationBox(entry,pool,contextLevel=null){
@@ -1286,38 +1555,49 @@ function renderProgressiveExplanationBox(entry,pool,contextLevel=null){
  const info=buildProgressiveExplanation(entry,pool,eff);
  const modes=[
   {id:"auto",label:"Auto"},
-  {id:"A0",label:"A0 · Imagens"},
-  {id:"A1",label:"A1 · Palavras conhecidas"},
+  {id:"A0",label:"A0 · Só fotos"},
+  {id:"A1",label:"A1 · Simples"},
   {id:"A2",label:"A2 · Frases"},
   {id:"B1",label:"B1–B2 · Completo"}
  ];
- const switcher=`<div class="prog-level-switch" role="group" aria-label="Nível da explicação">${modes.map(m=>`<button type="button" class="prog-level-btn ${curMode===m.id?"active":""}" data-exp-level="${m.id}">${esc(m.label)}</button>`).join("")}</div>`;
+ const switcher=`<div class="prog-level-switch" role="group" aria-label="Nível">${modes.map(m=>`<button type="button" class="prog-level-btn ${curMode===m.id?"active":""}" data-exp-level="${m.id}">${esc(m.label)}</button>`).join("")}</div>`;
 
  let body="";
  if(eff==="A0"){
+  const eqItems=info.isCompoundVisual?info.a0VisualEntries:null;
   body=`<div class="prog-a0-card">
-   <p class="prog-a0-cue">${esc(info.shortCue)}</p>
-   <div class="prog-a0-visual-strip">
-    ${info.a0VisualEntries.map(v=>{
+   ${info.shortCue?`<p class="prog-a0-cue">${esc(info.shortCue)}</p>`:""}
+   ${eqItems?`<div class="prog-spiral-formula prog-a0-eq">
+    ${eqItems.map((v,idx)=>{
      const ic=resolveWordIconClient(v);
-     const isTarget=v.id===entry.id;
-     return `<button type="button" class="prog-a0-mini ${isTarget?"is-target":""}" ${isTarget?`data-prog-speak="${esc(v.word)}"`:`data-prog-jump="${esc(v.id)}"`} title="${isTarget?`Ouvir ${v.word}`:`Ver ${v.word}`}">
+     const isLast=idx===eqItems.length-1;
+     const sep=idx===0?"":(isLast?`<span class="prog-op" aria-hidden="true">→</span>`:`<span class="prog-op" aria-hidden="true">+</span>`);
+     return `${sep}<button type="button" class="prog-a0-mini ${isLast?"is-target":""}" data-prog-speak="${esc(v.word)}" title="${esc(v.word)}">
       ${v.image?`<img src="${esc(v.image)}" data-fallback="${esc(v.imageFallback||"")}" alt="${esc(v.word)}" loading="lazy" decoding="async">`:`<span class="prog-block-emoji">${esc(ic)}</span>`}
       <strong>${esc(v.word)}</strong>
      </button>`;
     }).join("")}
-   </div>
-   <p class="prog-a0-hint">Olha para as imagens e toca em qualquer cartão para ouvir ou abrir.</p>
+   </div>`:`<div class="prog-a0-visual-strip">
+    ${info.a0VisualEntries.map(v=>{
+     const ic=resolveWordIconClient(v);
+     const isTarget=v.id===entry.id;
+     return `<button type="button" class="prog-a0-mini ${isTarget?"is-target":""}" ${isTarget?`data-prog-speak="${esc(v.word)}"`:`data-prog-jump="${esc(v.id)}"`} title="${esc(v.word)}">
+      ${v.image?`<img src="${esc(v.image)}" data-fallback="${esc(v.imageFallback||"")}" alt="${esc(v.word)}" loading="lazy" decoding="async">`:`<span class="prog-block-emoji">${esc(ic)}</span>`}
+      <strong>${esc(v.word)}</strong>
+     </button>`;
+    }).join("")}
+   </div>`}
+   <p class="prog-a0-hint">🔊 Toca na foto</p>
   </div>`;
  }else if(eff==="A1"){
   body=`<div class="prog-spiral-box">
-   ${info.blockEntries.length?`<div class="prog-spiral-formula" aria-label="Construir significado com palavras conhecidas">
+   ${info.blockEntries.length?`<div class="prog-spiral-formula" aria-label="Palavras base">
     ${info.blockEntries.map((b,idx)=>{
      const isKnown=info.knownSet.has(b.id);
      const ic=resolveWordIconClient(b);
-     return `${idx>0?`<span class="prog-op" aria-hidden="true">+</span>`:""}<button type="button" class="prog-block-btn ${isKnown?"is-known":""}" data-prog-jump="${esc(b.id)}" title="Abrir palavra conhecida: ${esc(b.word)}">
+     return `${idx>0?`<span class="prog-op" aria-hidden="true">+</span>`:""}<button type="button" class="prog-block-btn ${isKnown?"is-known":""}" data-prog-jump="${esc(b.id)}" title="${esc(b.word)}">
       ${b.image?`<img src="${esc(b.image)}" data-fallback="${esc(b.imageFallback||"")}" alt="" loading="lazy" decoding="async">`:`<span class="prog-block-emoji">${esc(ic)}</span>`}
-      <span class="prog-block-text"><strong>${esc(b.word)}</strong><small>${isKnown?"✓ já estudada":"palavra base"}</small></span>
+      <span class="prog-block-text"><strong>${esc(b.word)}</strong><small>${isKnown?"✓ vista":"foto"}</small></span>
      </button>`;
     }).join("")}
     <span class="prog-op" aria-hidden="true">→</span>
@@ -1327,9 +1607,9 @@ function renderProgressiveExplanationBox(entry,pool,contextLevel=null){
     </span>
    </div>`:""}
    <p class="prog-bridge-sentence">${esc(info.bridgeText)}</p>
-   ${entry.examples?.[0]?`<p class="prog-bridge-sub">Exemplo: “${esc(entry.examples[0])}”</p>`:""}
+   ${entry.examples?.[0]?`<p class="prog-bridge-sub">“${esc(entry.examples[0])}”</p>`:""}
    <div class="prog-bridge-actions">
-    <button type="button" class="secondary" data-prog-speak="${esc(info.bridgeText)}">▶ Ouvir explicação simples</button>
+    <button type="button" class="secondary" data-prog-speak="${esc(info.bridgeText)}">▶ Ouvir</button>
    </div>
   </div>`;
  }else if(eff==="A2"){
@@ -1341,7 +1621,7 @@ function renderProgressiveExplanationBox(entry,pool,contextLevel=null){
     const ic=resolveWordIconClient(b);
     return `<button type="button" class="prog-block-btn ${isKnown?"is-known":""}" data-prog-jump="${esc(b.id)}">
      ${b.image?`<img src="${esc(b.image)}" data-fallback="${esc(b.imageFallback||"")}" alt="" loading="lazy" decoding="async">`:`<span class="prog-block-emoji">${esc(ic)}</span>`}
-     <span class="prog-block-text"><strong>${esc(b.word)}</strong><small>${isKnown?"✓ estudada":"ligada"}</small></span>
+     <span class="prog-block-text"><strong>${esc(b.word)}</strong><small>${isKnown?"✓ vista":"ligada"}</small></span>
     </button>`;
    }).join("")}</div>`:""}
   </div>`;
@@ -1359,9 +1639,9 @@ function renderProgressiveExplanationBox(entry,pool,contextLevel=null){
   </div>`;
  }
 
- return `<section class="prog-explain-box" aria-label="Explicação progressiva da palavra">
+ return `<section class="prog-explain-box" aria-label="Explicação da palavra">
   <div class="prog-explain-head">
-   <h3>Como compreender «${esc(entry.word)}»</h3>
+   <h3>${eff==="A0"?`📷 ${esc(entry.word)}`:`Como compreender «${esc(entry.word)}»`}</h3>
    ${switcher}
   </div>
   ${body}
@@ -1638,7 +1918,18 @@ async function plan(){
  planRuleCursor=((planRuleCursor%Math.max(1,uRules.length))+Math.max(1,uRules.length))%Math.max(1,uRules.length);
 
  const unitAutoCtx=unit.stageId==="etapa-0"?"A0":(unit.stageId==="etapa-1"||unit.stageId==="etapa-2")?"A1":unit.stageId==="etapa-3"?"A2":"B1";
- const stepLabels=["1. Ver e ouvir","2. Regra simples","3. Ler e escrever","4. Gravar voz","5. Teste final"];
+ const isZeroStage=unit.stageId==="etapa-0";
+ const poolById=new Map(pool.map(x=>[x.id,x]));
+ const renderVisualChip=(wid,sepHtml="")=>{
+  const item=poolById.get(wid);
+  if(!item)return "";
+  const ic=resolveWordIconClient(item);
+  return `${sepHtml}<button type="button" class="plan-photo-chip" data-plan-speak="${esc(item.word)}" title="${esc(item.word)}">
+   ${item.image?`<img src="${esc(item.image)}" data-fallback="${esc(item.imageFallback||"")}" alt="${esc(item.word)}" loading="lazy" decoding="async">`:`<span class="prog-block-emoji">${esc(ic)}</span>`}
+   <span>${esc(item.word)}</span>
+  </button>`;
+ };
+ const stepLabels=isZeroStage?["1. Fotos e som","2. Juntar fotos","3. Ler e escrever","4. Gravar voz","5. Teste"]:["1. Ver e ouvir","2. Regra simples","3. Ler e escrever","4. Gravar voz","5. Teste final"];
  let stepBody="";
 
  if(planStep===1){
@@ -1646,32 +1937,33 @@ async function plan(){
   const isSeen=learned.includes(curW.id);
   const wIcon=resolveWordIconClient(curW);
   if(planShowAllWords){
-   stepBody=`<div class="plan-step-head"><div><h3>Ver e ouvir todas as palavras (${st.wordsDone}/${st.wordsTotal})</h3><p class="muted">${esc(unit.seeAndNamePrompt)}</p></div><button type="button" class="secondary" id="toggleAllWordsBtn">Mostrar 1 de cada vez</button></div>
-   <div class="plan-word-grid">${uWords.map(w=>{const seen=learned.includes(w.id);const ic=resolveWordIconClient(w);return `<div class="plan-word-card ${seen?"is-seen":""}"><div class="plan-word-media">${w.image?`<img src="${esc(w.image)}" data-fallback="${esc(w.imageFallback||"")}" referrerpolicy="no-referrer" alt="${esc(w.alt||w.word)}" decoding="async">`:`<span class="word-thumb-emoji">${esc(ic)}</span>`}</div><div class="plan-word-info"><div class="plan-word-title-row"><strong>${esc(w.word)}</strong><span class="word-inline-icon" aria-hidden="true">${esc(ic)}</span></div><div class="plan-word-btns"><button type="button" class="quiet" data-plan-speak="${esc(w.word)}">▶ Ouvir</button><button type="button" class="quiet" data-open="${esc(w.id)}">Detalhes</button><button type="button" class="${seen?"secondary":"primary"}" data-plan-learn="${esc(w.id)}">${seen?"✓ Na pasta":"+ Pasta"}</button></div></div></div>`;}).join("")}</div>
-   <div class="plan-step-nav"><button type="button" class="secondary" id="planPracticeCards">Praticar nos Cartões</button><button type="button" class="primary" id="planNextStepBtn">Continuar para Passo 2: Regra →</button></div>`;
+   stepBody=`<div class="plan-step-head"><div><h3>${isZeroStage?"Todas as fotos":"Ver e ouvir todas as palavras"} (${st.wordsDone}/${st.wordsTotal})</h3><p class="muted">${esc(unit.seeAndNamePrompt)}</p></div><button type="button" class="secondary" id="toggleAllWordsBtn">Mostrar 1 de cada vez</button></div>
+   <div class="plan-word-grid">${uWords.map(w=>{const seen=learned.includes(w.id);const ic=resolveWordIconClient(w);return `<div class="plan-word-card ${seen?"is-seen":""}"><div class="plan-word-media">${w.image?`<img src="${esc(w.image)}" data-fallback="${esc(w.imageFallback||"")}" referrerpolicy="no-referrer" alt="${esc(w.alt||w.word)}" decoding="async">`:`<span class="word-thumb-emoji">${esc(ic)}</span>`}</div><div class="plan-word-info"><div class="plan-word-title-row"><strong>${esc(w.word)}</strong><span class="word-inline-icon" aria-hidden="true">${esc(ic)}</span></div><div class="plan-word-btns"><button type="button" class="quiet" data-plan-speak="${esc(w.word)}">▶ Ouvir</button>${isZeroStage?"":`<button type="button" class="quiet" data-open="${esc(w.id)}">Detalhes</button>`}<button type="button" class="${seen?"secondary":"primary"}" data-plan-learn="${esc(w.id)}">${seen?"✓ Na pasta":"+ Pasta"}</button></div></div></div>`;}).join("")}</div>
+   <div class="plan-step-nav"><button type="button" class="secondary" id="planPracticeCards">Praticar nos Cartões</button><button type="button" class="primary" id="planNextStepBtn">Continuar para Passo 2 →</button></div>`;
   }else{
-   stepBody=`<div class="plan-step-head"><div><h3>Palavra ${planWordCursor+1} de ${uWords.length} · Ver e dar nome</h3><p class="muted">${esc(unit.seeAndNamePrompt)}</p></div><button type="button" class="quiet" id="toggleAllWordsBtn">Ver todas as ${uWords.length}</button></div>
+   stepBody=`<div class="plan-step-head"><div><h3>Foto ${planWordCursor+1} de ${uWords.length}</h3><p class="muted">${esc(unit.seeAndNamePrompt)}</p></div><button type="button" class="quiet" id="toggleAllWordsBtn">Ver todas as ${uWords.length}</button></div>
    <div class="plan-focus-word">
     <div class="plan-focus-media">${curW.image?`<img src="${esc(curW.image)}" data-fallback="${esc(curW.imageFallback||"")}" referrerpolicy="no-referrer" alt="${esc(curW.alt||curW.word)}">`:`<span class="word-thumb-emoji" aria-hidden="true">${esc(wIcon)}</span>`}</div>
     <div class="plan-focus-main">
      <div class="plan-focus-word-row"><h2>${esc(curW.word)}</h2><span class="word-meaning-icon" aria-hidden="true">${esc(wIcon)}</span></div>
      <div class="plan-focus-actions">
-      <button type="button" class="primary" data-plan-speak="${esc(curW.word)}">▶ Ouvir pronúncia</button>
-      <button type="button" class="${isSeen?"secondary":"primary"}" data-plan-learn="${esc(curW.id)}">${isSeen?"✓ Guardada na pasta":"+ Guardar na pasta"}</button>
+      <button type="button" class="primary" data-plan-speak="${esc(curW.word)}">▶ Ouvir</button>
+      <button type="button" class="secondary" data-plan-speak-slow="${esc(curW.word)}">▶ Devagar</button>
+      <button type="button" class="${isSeen?"secondary":"primary"}" data-plan-learn="${esc(curW.id)}">${isSeen?"✓ Na pasta":"+ Pasta"}</button>
      </div>
     </div>
    </div>
    ${renderProgressiveExplanationBox(curW,pool,unitAutoCtx)}
-   <details class="plan-more-details">
+   ${isZeroStage?"":`<details class="plan-more-details">
     <summary>Ver ficha completa de dicionário</summary>
     <p><strong>${esc(curW.pos)}</strong> · ${esc(curW.meaning)}</p>
     ${curW.examples?.[0]?`<p class="muted">Exemplo: “${esc(curW.examples[0])}”</p>`:""}
     <button type="button" class="quiet" data-open="${esc(curW.id)}">Abrir ficha completa →</button>
-   </details>
+   </details>`}
    <div class="plan-step-nav">
-    <button type="button" class="secondary" id="planPrevWord" ${planWordCursor===0?"disabled":""}>← Palavra anterior</button>
+    <button type="button" class="secondary" id="planPrevWord" ${planWordCursor===0?"disabled":""}>← Anterior</button>
     <div class="plan-step-nav-right">
-     ${planWordCursor<uWords.length-1?`<button type="button" class="primary" id="planNextWord">Próxima palavra (${planWordCursor+2}/${uWords.length}) →</button>`:`<button type="button" class="primary" id="planNextStepBtn">Avançar para Passo 2: Regra →</button>`}
+     ${planWordCursor<uWords.length-1?`<button type="button" class="primary" id="planNextWord">Próxima (${planWordCursor+2}/${uWords.length}) →</button>`:`<button type="button" class="primary" id="planNextStepBtn">Avançar para Passo 2 →</button>`}
     </div>
    </div>`;
   }
@@ -1680,8 +1972,37 @@ async function plan(){
  if(planStep===2){
   const curR=uRules[planRuleCursor]||uRules[0];
   const rDone=curR&&completedGrammar.includes(curR.id);
-  stepBody=`<div class="plan-step-head"><div><h3>Regra ${planRuleCursor+1} de ${uRules.length} · Como funciona</h3><p class="muted">Lê uma regra simples de cada vez. Toca nos exemplos para ouvir.</p></div><span class="muted">${st.rulesDone}/${st.rulesTotal} praticadas</span></div>
-  ${curR?`<div class="plan-focus-rule ${rDone?"is-done":""}">
+  const vr=unit.visualRule;
+  const visualRuleHtml=vr?`<div class="plan-visual-rule-card">
+   <div class="plan-visual-rule-head">
+    <h4>${esc(vr.title)}</h4>
+    ${vr.hint?`<span class="muted">${esc(vr.hint)}</span>`:""}
+   </div>
+   <div class="plan-visual-rule-rows">
+    ${vr.rows.map(row=>`<div class="plan-visual-rule-row">
+     <div class="plan-visual-rule-left">${row.left.map((wid,idx)=>renderVisualChip(wid,idx>0?`<span class="prog-op" aria-hidden="true">+</span>`:"")).join("")}</div>
+     <span class="prog-op" aria-hidden="true">→</span>
+     <div class="plan-visual-rule-right">
+      <strong>${esc(row.eq)}</strong>
+      <button type="button" class="quiet" data-plan-speak="${esc(row.speak||row.eq)}">▶ Ouvir</button>
+     </div>
+    </div>`).join("")}
+   </div>
+  </div>`:"";
+
+  stepBody=`<div class="plan-step-head"><div><h3>${vr?esc(vr.title):`Regra ${planRuleCursor+1} de ${uRules.length} · Como funciona`}</h3><p class="muted">${vr?"Toca em cada foto para ouvir e vê como se juntam.":"Lê uma regra simples de cada vez. Toca nos exemplos para ouvir."}</p></div><span class="muted">${st.rulesDone}/${st.rulesTotal} praticadas</span></div>
+  ${visualRuleHtml}
+  ${curR?(vr?`<details class="plan-more-details">
+   <summary>Explicação em português (opcional) · ${esc(curR.title)}</summary>
+   <div class="plan-focus-rule ${rDone?"is-done":""}">
+    <div class="plan-rule-meta">${esc(curR.group)} · ${esc(curR.level)} · ${rDone?"✓ Praticada":"Por praticar"}</div>
+    <p>${esc(curR.explanation)}</p>
+    ${(curR.examples||[]).slice(0,3).length?`<ul class="grammar-examples-list">${curR.examples.slice(0,3).map(ex=>`<li><span>${esc(ex)}</span><button type="button" class="quiet grammar-say-btn" data-plan-speak="${esc(ex)}">▶ Ouvir</button></li>`).join("")}</ul>`:""}
+    <div class="plan-focus-actions">
+     <button type="button" class="secondary" data-plan-rule="${esc(curR.id)}">Abrir lição completa e exercício →</button>
+    </div>
+   </div>
+  </details>`:`<div class="plan-focus-rule ${rDone?"is-done":""}">
    <div class="plan-rule-meta">${esc(curR.group)} · ${esc(curR.level)} · ${rDone?"✓ Praticada":"Por praticar"}</div>
    <h4>${esc(curR.title)}</h4>
    <p>${esc(curR.explanation)}</p>
@@ -1693,12 +2014,12 @@ async function plan(){
    <div class="plan-focus-actions">
     <button type="button" class="secondary" data-plan-rule="${esc(curR.id)}">Abrir lição completa e exercício →</button>
    </div>
-  </div>`:""}
+  </div>`):""}
   <div class="plan-step-nav">
    <button type="button" class="secondary" id="planPrevStepBtn">← Passo 1</button>
    <div class="plan-step-nav-right">
-    ${uRules.length>1?`<button type="button" class="secondary" id="planNextRuleBtn">Outra regra (${((planRuleCursor+1)%uRules.length)+1}/${uRules.length})</button>`:""}
-    <button type="button" class="primary" id="planNextStepBtn">Avançar para Passo 3: Ler &amp; Escrever →</button>
+    ${!vr&&uRules.length>1?`<button type="button" class="secondary" id="planNextRuleBtn">Outra regra (${((planRuleCursor+1)%uRules.length)+1}/${uRules.length})</button>`:""}
+    <button type="button" class="primary" id="planNextStepBtn">Avançar para Passo 3 →</button>
    </div>
   </div>`;
  }
@@ -1708,14 +2029,18 @@ async function plan(){
   const rData=unit.reading||{text:"",question:"",options:[],correct:0,why:""};
   const wData=unit.writing||{word:"casa",cue:""};
   const wImg=pool.find(x=>x.id===wData.word||x.word.toLocaleLowerCase("pt-PT")===wData.word.toLocaleLowerCase("pt-PT"))||uWords[0];
-  stepBody=`<div class="plan-step-head"><div><h3>Leitura e Escrita desta unidade</h3><p class="muted">Lê o pequeno texto real e escreve a palavra em português. Os exercícios concluídos ficam guardados.</p></div></div>
+  const rPromptImg=rData.promptWordId?poolById.get(rData.promptWordId):null;
+  const rTokensHtml=Array.isArray(rData.visualTokenIds)&&rData.visualTokenIds.length?`<div class="plan-photo-strip">${rData.visualTokenIds.map(id=>renderVisualChip(id)).join("")}</div>`:"";
+  stepBody=`<div class="plan-step-head"><div><h3>Leitura e Escrita</h3><p class="muted">${isZeroStage?"Toca nas fotos para ouvir, responde e escreve a palavra.":"Lê o pequeno texto real e escreve a palavra em português. Os exercícios concluídos ficam guardados."}</p></div></div>
   <div class="plan-rw-grid">
    <section class="plan-rw-card">
     <p class="tag">Parte A · Leitura</p>
+    ${rTokensHtml}
     <div class="plan-reading-box">
      <p class="plan-reading-text">${esc(rData.text)}</p>
      <button type="button" class="quiet" data-plan-speak="${esc(rData.text)}">▶ Ouvir texto</button>
     </div>
+    ${rPromptImg?.image?`<div class="plan-quiz-media"><img src="${esc(rPromptImg.image)}" data-fallback="${esc(rPromptImg.imageFallback||"")}" alt="${esc(rPromptImg.alt||rPromptImg.word)}"></div>`:""}
     <p class="plan-quiz-q">${esc(rData.question)}</p>
     <div class="plan-quiz-opts">${rData.options.map((o,i)=>`<button type="button" class="secondary" data-read-opt="${i}">${esc(o)}</button>`).join("")}</div>
     <p class="muted plan-quiz-fb" id="planReadFb" role="status"></p>
@@ -1723,11 +2048,12 @@ async function plan(){
    <section class="plan-rw-card">
     <p class="tag">Parte B · Escrita</p>
     ${wImg?.image?`<div class="plan-quiz-media"><img src="${esc(wImg.image)}" data-fallback="${esc(wImg.imageFallback||"")}" alt="${esc(wImg.alt||wData.word)}"></div>`:""}
+    <div class="plan-focus-actions"><button type="button" class="quiet" data-plan-speak="${esc(wData.word)}">▶ Ouvir palavra</button></div>
     <p class="plan-quiz-q">${esc(wData.cue)}</p>
     <form id="planWriteForm" class="plan-write-form">
      <input id="planWriteInput" type="text" autocomplete="off" autocapitalize="none" placeholder="Escreve aqui em português…" aria-label="Resposta escrita">
      <div class="diacritic-row">${diacritics.map(ch=>`<button type="button" class="quiet diacritic-btn" data-insert-ch="${ch}">${ch}</button>`).join("")}</div>
-     <button type="submit" class="primary">Verificar e guardar escrita</button>
+     <button type="submit" class="primary">Verificar e guardar</button>
     </form>
     <p class="muted plan-quiz-fb" id="planWriteFb" role="status"></p>
    </section>
@@ -1735,7 +2061,7 @@ async function plan(){
   ${uDaily.length?`<details class="plan-more-details"><summary>Ver frases úteis desta etapa (${uDaily.length})</summary><div class="plan-phrase-list">${uDaily.map(d=>{const ph=variety==="pt-PT"?d.ptPT:d.ptBR;return `<div class="plan-phrase-row"><div><strong>${esc(ph)}</strong><small>${esc(d.meaning)}</small></div><button type="button" class="quiet" data-plan-speak="${esc(ph)}">▶ Ouvir</button></div>`;}).join("")}</div></details>`:""}
   <div class="plan-step-nav">
    <button type="button" class="secondary" id="planPrevStepBtn">← Passo 2</button>
-   <button type="button" class="primary" id="planNextStepBtn">Avançar para Passo 4: Gravar voz →</button>
+   <button type="button" class="primary" id="planNextStepBtn">Avançar para Passo 4 →</button>
   </div>`;
  }
 
@@ -1748,16 +2074,18 @@ async function plan(){
   const firstBefore=beforeRecs[0]||recs[0]||null;
   const latestAfter=afterRecs[afterRecs.length-1]||(recs.length>1?recs[recs.length-1]:null);
   const renderRecCard=(label,r)=>{if(!r)return `<div class="plan-voice-empty muted">${esc(label)}: ainda sem gravação.</div>`;const u=URL.createObjectURL(r.blob);voiceObjectUrls.push(u);return `<div class="plan-voice-item"><div class="plan-voice-head"><strong>${esc(label)}</strong><small>${esc(r.date||"")}</small><button type="button" class="quiet" data-del-voice="${esc(r.id)}" aria-label="Apagar gravação">×</button></div><audio controls src="${u}"></audio></div>`;};
+  const speakTokensHtml=Array.isArray(unit.speakTokens)&&unit.speakTokens.length?`<div class="plan-photo-strip">${unit.speakTokens.map(id=>renderVisualChip(id)).join("")}</div>`:"";
 
-  stepBody=`<div class="plan-step-head"><div><h3>Gravar a tua voz · Antes e Depois</h3><p class="muted">Lê a frase em voz alta antes de praticar e volta a gravar depois para ouvires a tua evolução. Tudo fica só no teu dispositivo.</p></div></div>
+  stepBody=`<div class="plan-step-head"><div><h3>Gravar a tua voz · Antes e Depois</h3><p class="muted">Ouve o modelo e grava a tua voz para comparar antes e depois.</p></div></div>
   <div class="plan-voice-stage">
    <p class="tag">Frase para ler em voz alta</p>
+   ${speakTokensHtml}
    <p class="plan-voice-phrase">“${esc(unit.speakTarget)}”</p>
    <div class="plan-focus-actions">
     <button type="button" class="secondary" data-plan-speak="${esc(unit.speakTarget)}">▶ Ouvir modelo nativo</button>
     <div class="plan-voice-mode-group" role="radiogroup" aria-label="Momento da gravação">
-     <label><input type="radio" name="voiceStage" value="antes" ${beforeRecs.length===0?"checked":""}> Antes de estudar</label>
-     <label><input type="radio" name="voiceStage" value="depois" ${beforeRecs.length>0?"checked":""}> Depois de estudar</label>
+     <label><input type="radio" name="voiceStage" value="antes" ${beforeRecs.length===0?"checked":""}> Antes</label>
+     <label><input type="radio" name="voiceStage" value="depois" ${beforeRecs.length>0?"checked":""}> Depois</label>
     </div>
     <button type="button" class="primary" id="voiceRecordBtn">● Gravar voz</button>
    </div>
@@ -1769,42 +2097,47 @@ async function plan(){
   </div>
   <div class="plan-step-nav">
    <button type="button" class="secondary" id="planPrevStepBtn">← Passo 3</button>
-   <button type="button" class="primary" id="planNextStepBtn">Avançar para Passo 5: Teste final →</button>
+   <button type="button" class="primary" id="planNextStepBtn">Avançar para Passo 5 →</button>
   </div>`;
  }
 
  if(planStep===5){
   const visualQWord=uWords[0]||pool[0];
   const visualOpts=gameOptions(visualQWord,uWords.length>=3?uWords:pool);
-  const ruleQ=uRules[0]||grammarAll[0];
+  const activeRuleQ=unit.ruleQuiz||uRules[0]||grammarAll[0];
+  const rulePromptHtml=Array.isArray(activeRuleQ.promptWordIds)&&activeRuleQ.promptWordIds.length?`<div class="plan-photo-strip">${activeRuleQ.promptWordIds.map((id,idx)=>renderVisualChip(id,idx>0?`<span class="prog-op" aria-hidden="true">+</span>`:"")).join("")}</div>`:"";
   const readQ=unit.reading;
-  const writeQWord=uWords[Math.min(1,uWords.length-1)]||uWords[0];
+  const readPromptImg=readQ.promptWordId?poolById.get(readQ.promptWordId):null;
+  const writeTargetKey=unit.writing?.word||"";
+  const writeQWord=pool.find(x=>x.id===writeTargetKey||foldVocabPicKey(x.word)===foldVocabPicKey(writeTargetKey))||uWords[Math.min(1,uWords.length-1)]||uWords[0];
   const unitPastTests=savedTests.filter(t=>t.unitId===unit.id).slice(0,3);
 
-  stepBody=`<div class="plan-step-head"><div><h3>Teste final da Unidade ${esc(unit.code)}</h3><p class="muted">Responde às 4 questões (imagem, regra, leitura e escrita). O resultado fica guardado na tua pasta de conhecimento.</p></div></div>
+  stepBody=`<div class="plan-step-head"><div><h3>Teste final da Unidade ${esc(unit.code)}</h3><p class="muted">Responde às 4 questões para guardar na pasta de conhecimento.</p></div></div>
   <form id="planFinalTestForm" class="plan-test-form">
    <div class="plan-quiz-item">
-    <p class="plan-quiz-q">1. Que palavra corresponde a esta imagem?</p>
+    <p class="plan-quiz-q">1. Que palavra corresponde a esta foto?</p>
     <div class="plan-quiz-media">${visualQWord.image?`<img src="${esc(visualQWord.image)}" data-fallback="${esc(visualQWord.imageFallback||"")}" alt="${esc(visualQWord.alt||visualQWord.word)}">`:`<span>${esc(resolveWordIconClient(visualQWord))}</span>`}</div>
     <div class="plan-test-radios">${visualOpts.map(o=>`<label class="plan-test-opt"><input type="radio" name="tq1" value="${esc(o.id)}"><span>${esc(o.word)}</span></label>`).join("")}</div>
    </div>
    <div class="plan-quiz-item">
-    <p class="plan-quiz-q">2. Regra: ${esc(ruleQ.question)}</p>
-    <div class="plan-test-radios">${ruleQ.options.map((o,i)=>`<label class="plan-test-opt"><input type="radio" name="tq2" value="${i}"><span>${esc(o)}</span></label>`).join("")}</div>
+    <p class="plan-quiz-q">2. ${esc(activeRuleQ.question)}</p>
+    ${rulePromptHtml}
+    <div class="plan-test-radios">${activeRuleQ.options.map((o,i)=>`<label class="plan-test-opt"><input type="radio" name="tq2" value="${i}"><span>${esc(o)}</span></label>`).join("")}</div>
    </div>
    <div class="plan-quiz-item">
     <p class="plan-quiz-q">3. Leitura: “${esc(readQ.text)}”</p>
+    ${readPromptImg?.image?`<div class="plan-quiz-media"><img src="${esc(readPromptImg.image)}" data-fallback="${esc(readPromptImg.imageFallback||"")}" alt="${esc(readPromptImg.alt||readPromptImg.word)}"></div>`:""}
     <p class="plan-quiz-sub">${esc(readQ.question)}</p>
     <div class="plan-test-radios">${readQ.options.map((o,i)=>`<label class="plan-test-opt"><input type="radio" name="tq3" value="${i}"><span>${esc(o)}</span></label>`).join("")}</div>
    </div>
    <div class="plan-quiz-item">
-    <p class="plan-quiz-q">4. Escrita: Escreve em português o nome desta imagem:</p>
+    <p class="plan-quiz-q">4. Escrita: Escreve o nome desta foto:</p>
     <div class="plan-quiz-media">${writeQWord.image?`<img src="${esc(writeQWord.image)}" data-fallback="${esc(writeQWord.imageFallback||"")}" alt="${esc(writeQWord.alt||writeQWord.word)}">`:`<span>${esc(resolveWordIconClient(writeQWord))}</span>`}</div>
     <input id="testWriteQ4" type="text" autocomplete="off" autocapitalize="none" placeholder="Escreve a palavra…" aria-label="Escrever palavra do teste">
    </div>
    <div class="plan-test-submit-row">
-    <button type="submit" class="primary">Submeter teste e guardar na pasta</button>
-    <button type="button" class="secondary" id="planPracticeGame">Praticar no jogo (${esc(unit.gameLabel)})</button>
+    <button type="submit" class="primary">Submeter teste e guardar</button>
+    <button type="button" class="secondary" id="planPracticeGame">Jogar (${esc(unit.gameLabel)})</button>
    </div>
   </form>
   <div id="planTestResult" class="plan-test-result" role="status" aria-live="polite"></div>
@@ -1863,6 +2196,10 @@ async function plan(){
  app.querySelectorAll("[data-plan-speak]").forEach(btn=>btn.onclick=()=>{
   const clean=String(btn.dataset.planSpeak||"").replace(/→.*$/,"").replace(/\([^)]*\)/g,"").trim();
   speakWord(clean||btn.dataset.planSpeak,1);
+ });
+ app.querySelectorAll("[data-plan-speak-slow]").forEach(btn=>btn.onclick=()=>{
+  const clean=String(btn.dataset.planSpeakSlow||"").trim();
+  if(clean)speakWord(clean,0.72);
  });
  app.querySelectorAll("[data-plan-learn]").forEach(btn=>btn.onclick=()=>{
   const id=btn.dataset.planLearn;
@@ -1952,9 +2289,10 @@ async function plan(){
  // Step 5 Final Test handler
  if(document.querySelector("#planFinalTestForm")){
   const visualQWord=uWords[0]||pool[0];
-  const ruleQ=uRules[0]||grammarAll[0];
+  const ruleQ=unit.ruleQuiz||uRules[0]||grammarAll[0];
   const readQ=unit.reading;
-  const writeQWord=uWords[Math.min(1,uWords.length-1)]||uWords[0];
+  const writeTargetKey=unit.writing?.word||"";
+  const writeQWord=pool.find(x=>x.id===writeTargetKey||foldVocabPicKey(x.word)===foldVocabPicKey(writeTargetKey))||uWords[Math.min(1,uWords.length-1)]||uWords[0];
   document.querySelector("#planFinalTestForm").onsubmit=ev=>{
    ev.preventDefault();
    const a1=document.querySelector('input[name="tq1"]:checked')?.value||"";
@@ -1969,7 +2307,7 @@ async function plan(){
    const ok4=normTxt(a4)===normTxt(writeQWord.word);
    const score=[ok1,ok2,ok3,ok4].filter(Boolean).length;
    const passed=score>=3;
-   if(ok2)markGrammarCompleted(ruleQ.id);
+   if(ok2&&ruleQ.id)markGrammarCompleted(ruleQ.id);
    if(passed)togglePlanUnitComplete(unit.id,true);
    saveTestRecord({unitId:unit.id,unitCode:unit.code,unitTitle:unit.shortTitle,score,total:4,passed,writtenAnswer:a4,expectedWrite:writeQWord.word});
    recordStudy();
@@ -2071,6 +2409,12 @@ function regularVerbForms(entry){
 function findVocabularyMatch(raw){
  const q=lexicalKey(raw),pool=entries();if(!q)return null;
  const exact=pool.find(e=>lexicalKey(e.word)===q);if(exact){const homographs=pool.filter(e=>e.id!==exact.id&&(e.wordForms||[]).some(f=>lexicalKey(f)===q));return {entry:exact,kind:"exact",relations:homographs.map(entry=>({entry,label:"também é uma forma verbal",matched:raw}))};}
+ // Common Portuguese plural/gender surface variants mapped back to base dictionary entries.
+ for(const v of buildClientLookupVariants(raw)){
+  if(v===q)continue;
+  const vHit=pool.find(e=>lexicalKey(e.word)===v);
+  if(vHit)return {entry:vHit,kind:"form",relations:[]};
+ }
  // Search explicitly stored conjugations first, then productive regular patterns.
  for(const e of pool){const forms=(e.conjugations||[]).flatMap(t=>(t.forms||[]).map(f=>f.form));if(forms.some(f=>lexicalKey(f)===q)||regularVerbForms(e).includes(q))return {entry:e,kind:"form",relations:[]};}
  // Explicit noun gender/number forms map to the dictionary lemma (e.g. aluna → aluno; professora → professor).
@@ -2565,7 +2909,7 @@ app.innerHTML=`<div class="panel"><h2>Descobrir uma palavra</h2><p>Escreve qualq
   </div>
  </details>
 </div>
-<div class="panel"><h2>O meu vocabulário</h2><div class="searchrow"><input id="search" placeholder="Procurar uma palavra…" aria-label="Procurar uma palavra"><select id="theme"><option value="">Todos os temas</option>${[...new Set(entries().map(e=>e.theme))].sort().map(t=>`<option>${esc(t)}</option>`).join("")}</select><select id="wordStatus" aria-label="Filtrar por estado"><option value="all">Todos os estados</option><option value="learned">Na minha coleção</option><option value="new">Ainda não estudadas</option></select></div><p class="muted" id="wordCount"></p><div id="wordlist" class="wordlist"></div><div id="wordlistPager" class="list-pagination-bar" hidden></div></div>
+<div class="panel"><h2>O meu vocabulário</h2><div class="searchrow"><div class="word-search-wrap"><input id="search" type="search" enterkeyhint="search" placeholder="Procurar uma palavra (com ou sem acentos)…" aria-label="Procurar uma palavra"><button type="button" id="clearWordSearch" class="word-search-clear" hidden aria-label="Limpar pesquisa">✕</button></div><select id="theme"><option value="">Todos os temas</option>${[...new Set(entries().map(e=>e.theme))].sort().map(t=>`<option>${esc(t)}</option>`).join("")}</select><select id="wordStatus" aria-label="Filtrar por estado"><option value="all">Todos os estados</option><option value="learned">Na minha coleção</option><option value="new">Ainda não estudadas</option></select></div><p class="muted" id="wordCount"></p><div id="wordlist" class="wordlist"></div><div id="wordlistPager" class="list-pagination-bar" hidden></div></div>
 <div class="panel"><h2>Pratica as famílias de palavras</h2><p class="muted">Escolhe a palavra adequada. Repara na diferença entre a pessoa, a ação e o processo.</p><div class="family-practice"><p><strong>1.</strong> A pessoa que ensina é o…</p><div class="searchrow"><button class="secondary" data-family-q="1" data-answer="aluno">aluno</button><button class="secondary" data-family-q="1" data-answer="professor">professor</button><button class="secondary" data-family-q="1" data-answer="aprendizagem">aprendizagem</button></div><p class="family-feedback muted" data-feedback="1" aria-live="polite"></p><p><strong>2.</strong> O processo de adquirir conhecimentos é a…</p><div class="searchrow"><button class="secondary" data-family-q="2" data-answer="ensino">ensino</button><button class="secondary" data-family-q="2" data-answer="aprendizagem">aprendizagem</button><button class="secondary" data-family-q="2" data-answer="professor">professor</button></div><p class="family-feedback muted" data-feedback="2" aria-live="polite"></p><p><strong>3.</strong> A pessoa que frequenta uma escola é o/a…</p><div class="searchrow"><button class="secondary" data-family-q="3" data-answer="aluno">aluno</button><button class="secondary" data-family-q="3" data-answer="aprender">aprender</button><button class="secondary" data-family-q="3" data-answer="aprendizagem">aprendizagem</button></div><p class="family-feedback muted" data-feedback="3" aria-live="polite"></p><p><strong>4.</strong> Qual é o verbo que significa adquirir conhecimentos?</p><div class="searchrow"><button class="secondary" data-family-q="4" data-answer="ensinar">ensinar</button><button class="secondary" data-family-q="4" data-answer="aprender">aprender</button><button class="secondary" data-family-q="4" data-answer="professor">professor</button></div><p class="family-feedback muted" data-feedback="4" aria-live="polite"></p><p><strong>5.</strong> A atividade profissional ou tarefa que fazemos é o…</p><div class="searchrow"><button class="secondary" data-family-q="5" data-answer="trabalho">trabalho</button><button class="secondary" data-family-q="5" data-answer="trabalhador">trabalhador</button><button class="secondary" data-family-q="5" data-answer="trabalhar">trabalhar</button></div><p class="family-feedback muted" data-feedback="5" aria-live="polite"></p><p><strong>6.</strong> A pessoa que trabalha é o/a…</p><div class="searchrow"><button class="secondary" data-family-q="6" data-answer="trabalho">trabalho</button><button class="secondary" data-family-q="6" data-answer="trabalhador">trabalhador</button><button class="secondary" data-family-q="6" data-answer="trabalhar">trabalhar</button></div><p class="family-feedback muted" data-feedback="6" aria-live="polite"></p><p><strong>7.</strong> Completa: “Eu ___ numa oficina.”</p><div class="searchrow"><button class="secondary" data-family-q="7" data-answer="trabalho">trabalho</button><button class="secondary" data-family-q="7" data-answer="trabalhador">trabalhador</button><button class="secondary" data-family-q="7" data-answer="trabalhar">trabalhar</button></div><p class="family-feedback muted" data-feedback="7" aria-live="polite"></p><p><strong>8.</strong> Qual é o infinitivo do verbo “trabalha”?</p><div class="searchrow"><button class="secondary" data-family-q="8" data-answer="trabalhar">trabalhar</button><button class="secondary" data-family-q="8" data-answer="trabalho">trabalho</button><button class="secondary" data-family-q="8" data-answer="trabalhador">trabalhador</button></div><p class="family-feedback muted" data-feedback="8" aria-live="polite"></p><p><strong>9.</strong> Um local onde se reparam carros ou se fazem trabalhos técnicos é uma…</p><div class="searchrow"><button class="secondary" data-family-q="9" data-answer="oficina">oficina</button><button class="secondary" data-family-q="9" data-answer="escritório">escritório</button><button class="secondary" data-family-q="9" data-answer="documento">documento</button></div><p class="family-feedback muted" data-feedback="9" aria-live="polite"></p><p><strong>10.</strong> Um local onde muitas pessoas trabalham com computadores e documentos é um…</p><div class="searchrow"><button class="secondary" data-family-q="10" data-answer="construção">construção</button><button class="secondary" data-family-q="10" data-answer="escritório">escritório</button><button class="secondary" data-family-q="10" data-answer="oficina">oficina</button></div><p class="family-feedback muted" data-feedback="10" aria-live="polite"></p><p><strong>11.</strong> A ação ou o processo de construir edifícios é a…</p><div class="searchrow"><button class="secondary" data-family-q="11" data-answer="construção">construção</button><button class="secondary" data-family-q="11" data-answer="documento">documento</button><button class="secondary" data-family-q="11" data-answer="oficina">oficina</button></div><p class="family-feedback muted" data-feedback="11" aria-live="polite"></p><p><strong>12.</strong> Um texto ou ficheiro que contém informação é um…</p><div class="searchrow"><button class="secondary" data-family-q="12" data-answer="escritório">escritório</button><button class="secondary" data-family-q="12" data-answer="documento">documento</button><button class="secondary" data-family-q="12" data-answer="construção">construção</button></div><p class="family-feedback muted" data-feedback="12" aria-live="polite"></p></div></div>
 <div class="panel">
  <details class="folder-panel" id="studyListsDetails" ${studyListsFolderOpen?"open":""}>
@@ -3032,11 +3376,23 @@ if(cornerRadEl){
 }
 updateCropBatchCounter();
 if(vocabCropState.items.length)drawCropResults();
-if(!localVocabPictures.length&&navigator.onLine)syncVocabPictures();
+if(!localVocabPictures.length)syncVocabPictures();
 let wordListLimit=60;
 const draw=()=>{
- let q=document.querySelector("#search").value.toLocaleLowerCase(),t=document.querySelector("#theme").value,st=document.querySelector("#wordStatus").value;
- let list=entries().filter(e=>{const searchable=[e.word,e.meaning,...(e.syn||[]),...(e.ant||[]),...(e.related||[]),...(e.expressions||[])].join(" ").toLocaleLowerCase();return searchable.includes(q)&&(!t||e.theme===t)&&(st==="all"||(st==="learned"&&learned.includes(e.id))||(st==="new"&&!learned.includes(e.id)))}).sort((a,b)=>a.word.localeCompare(b.word,variety));
+ const searchInp=document.querySelector("#search");
+ const clearBtn=document.querySelector("#clearWordSearch");
+ const rawQ=searchInp?searchInp.value:"";
+ if(clearBtn)clearBtn.hidden=!rawQ.trim();
+ const qFold=foldVocabPicKey(rawQ);
+ let t=document.querySelector("#theme").value,st=document.querySelector("#wordStatus").value;
+ let list=entries().filter(e=>{
+  if(t&&e.theme!==t)return false;
+  if(st==="learned"&&!learned.includes(e.id))return false;
+  if(st==="new"&&learned.includes(e.id))return false;
+  if(!qFold)return true;
+  const searchable=foldVocabPicKey([e.word,e.meaning,e.theme,...(e.syn||[]),...(e.ant||[]),...(e.related||[]),...(e.expressions||[]),...(e.wordForms||[]),...(e.searchAliases||[])].join(" "));
+  return searchable.includes(qFold);
+ }).sort((a,b)=>a.word.localeCompare(b.word,variety));
  const shown=list.slice(0,wordListLimit);
  document.querySelector("#wordCount").textContent=`${list.length} palavras`;
  document.querySelector("#wordlist").innerHTML=shown.map(e=>{const isLearned=learned.includes(e.id);const meaningIcon=resolveWordIconClient(e);const thumb=e.image?`<img src="${esc(e.image)}" data-fallback="${esc(e.imageFallback||"")}" alt="" loading="lazy" decoding="async">`:`<span class="word-thumb-emoji" aria-hidden="true">${esc(meaningIcon)}</span>`;return `<button class="word" data-open="${esc(e.id)}"><span class="word-thumb-box" aria-hidden="true">${thumb}</span><span class="word-card-info"><strong><span class="word-title-text">${esc(e.word)}</span><span class="word-inline-icon" aria-hidden="true">${esc(meaningIcon)}</span></strong><small>${esc(e.pos)} · ${esc(e.level)} · <span class="${isLearned?"word-learned-mark":""}">${isLearned?"✓ Na coleção":"Nova"}</span></small></span></button>`;}).join("")||'<p class="muted">Não foram encontradas palavras.</p>';
@@ -3086,10 +3442,64 @@ const drawDrafts=()=>{
  host.querySelectorAll("[data-draft-approve]").forEach(b=>b.onclick=async()=>{const item=await approveDraftEntry(b.dataset.draftApprove);drawDrafts();drawCustomFolder();draw();if(item)document.querySelector("#draftFolderStatus").textContent=`“${item.word}” foi adicionada ao vocabulário principal.`;});
  host.querySelectorAll("[data-draft-delete]").forEach(b=>b.onclick=async()=>{b.disabled=true;await deleteDraftEntry(b.dataset.draftDelete);drawDrafts();document.querySelector("#draftFolderStatus").textContent="Palavra removida da pasta.";});
 };
-document.querySelector("#search").oninput=()=>{wordListLimit=60;draw();};document.querySelector("#theme").onchange=()=>{wordListLimit=60;draw();};document.querySelector("#wordStatus").onchange=()=>{wordListLimit=60;draw();};draw();drawDrafts();drawCustomFolder();
+const searchInputEl=document.querySelector("#search");
+const clearSearchBtn=document.querySelector("#clearWordSearch");
+const onSearchChange=()=>{wordListLimit=60;draw();};
+if(searchInputEl){
+ searchInputEl.addEventListener("input",onSearchChange);
+ searchInputEl.addEventListener("search",onSearchChange);
+ searchInputEl.addEventListener("change",onSearchChange);
+ searchInputEl.addEventListener("compositionend",onSearchChange);
+}
+if(clearSearchBtn&&searchInputEl){
+ clearSearchBtn.onclick=()=>{searchInputEl.value="";onSearchChange();searchInputEl.focus();};
+}
+document.querySelector("#theme").onchange=onSearchChange;document.querySelector("#wordStatus").onchange=onSearchChange;draw();drawDrafts();drawCustomFolder();
 const familyAnswers={1:"professor",2:"aprendizagem",3:"aluno",4:"aprender",5:"trabalho",6:"trabalhador",7:"trabalho",8:"trabalhar",9:"oficina",10:"escritório",11:"construção",12:"documento"};document.querySelectorAll("[data-family-q]").forEach(btn=>btn.onclick=()=>{const q=btn.dataset.familyQ,ok=btn.dataset.answer===familyAnswers[q],host=document.querySelector(`[data-feedback="${q}"]`);document.querySelectorAll(`[data-family-q="${q}"]`).forEach(x=>x.disabled=true);host.textContent=ok?"Muito bem! Resposta correta.":`Ainda não. A resposta correta é ${familyAnswers[q]}.`;host.classList.toggle("correct",ok);host.classList.toggle("incorrect",!ok)});
 const drawLists=()=>{const host=document.querySelector("#studyListsView"),badge=document.querySelector("#studyListsBadge");const lists=listsForVariety();if(badge)badge.textContent=`${lists.length} lista${lists.length===1?"":"s"}`;host.innerHTML=lists.map(l=>`<details class="study-list-card study-list-folder"><summary class="study-list-head"><span class="study-list-label">${uiIcon("folder-list")}<strong>${esc(l.name)}</strong></span><span class="study-list-meta">${l.wordIds.length} palavra(s) <span class="folder-chevron" aria-hidden="true">${uiIcon("chevron")}</span></span></summary><div class="study-list-body"><p>${l.wordIds.map(id=>entries().find(e=>e.id===id)?.word).filter(Boolean).map(esc).join(" · ")||"Ainda sem palavras."}</p><div class="searchrow"><button class="secondary" data-practice-list="${esc(l.id)}">Praticar esta lista</button><button class="danger" data-delete-list="${esc(l.id)}">Apagar lista</button></div></div></details>`).join("")||'<p class="muted">Ainda não criaste listas de estudo.</p>';host.querySelectorAll("[data-practice-list]").forEach(b=>b.onclick=()=>{activePracticeListId=b.dataset.practiceList;store.set("activePracticeListId",activePracticeListId);currentView="games";gameMode=0;render()});host.querySelectorAll("[data-delete-list]").forEach(b=>b.onclick=async()=>{if(!(await askConfirm("Apagar esta lista? As palavras continuam no teu vocabulário.")))return;studyLists=studyLists.filter(l=>l.id!==b.dataset.deleteList);if(activePracticeListId===b.dataset.deleteList){activePracticeListId="all";store.set("activePracticeListId","all")}store.set("studyLists",studyLists);drawLists()})};
 document.querySelector("#createListForm").onsubmit=ev=>{ev.preventDefault();const status=document.querySelector("#listStatus");try{createStudyList(document.querySelector("#newListName").value);document.querySelector("#newListName").value="";status.textContent="Lista criada. Abre uma palavra para a adicionar.";drawLists()}catch(err){status.textContent=err.message}};drawLists();
+const lookupWordInBrowser=async(cleanQuery,varCode,level,context)=>{
+ if(navigator.onLine===false)return null;
+ try{
+  const ctrl=typeof AbortController!=="undefined"?new AbortController():null;
+  const tid=ctrl?setTimeout(()=>ctrl.abort(),4500):null;
+  const res=await fetch(`https://api.dicionario-aberto.net/word/${encodeURIComponent(cleanQuery)}`,ctrl?{signal:ctrl.signal}:{});
+  if(tid)clearTimeout(tid);
+  if(!res.ok)return null;
+  const rows=await res.json();
+  if(!Array.isArray(rows)||!rows.length)return null;
+  const parsedMeanings=[];
+  let posHint="";
+  const stripTags=s=>String(s||"").replace(/<[^>]+>/g," ").replace(/_([^_]+)_/g,"$1").replace(/\s+/g," ").trim();
+  const gramMap={"f.":"nome feminino","m.":"nome masculino","adj.":"adjetivo","v.":"verbo","adv.":"advérbio","prep.":"preposição","pron.":"pronome","interj.":"interjeição"};
+  for(const row of rows.slice(0,3)){
+   const xml=String(row?.xml||"");
+   const gMatch=xml.match(/<gramGrp>([\s\S]*?)<\/gramGrp>/i);
+   const rawG=gMatch?stripTags(gMatch[1]).toLowerCase():"";
+   if(!posHint&&rawG){
+    for(const [abbr,full] of Object.entries(gramMap)){if(rawG.includes(abbr)){posHint=full;break;}}
+   }
+   const defMatches=[...xml.matchAll(/<def>([\s\S]*?)<\/def>/gi)];
+   for(const dm of defMatches){
+    const lines=stripTags(dm[1]).split(/\.\s+/).map(x=>x.trim()).filter(Boolean).slice(0,3);
+    if(lines.length){
+     parsedMeanings.push({label:posHint||"Definição",explanation:lines.join(". ")+".",examples:[]});
+    }
+    if(parsedMeanings.length>=3)break;
+   }
+   if(parsedMeanings.length>=3)break;
+  }
+  if(!parsedMeanings.length)return null;
+  const base=buildOfflineWordLesson(cleanQuery,varCode,level,context);
+  return {
+   ...base,
+   pos:posHint||base.pos,
+   meaning:parsedMeanings[0].explanation,
+   meanings:parsedMeanings.map((m,i)=>({...m,examples:i===0?base.examples:[]})),
+   grammarNotes:[...base.grammarNotes,"Definição consultada diretamente no Dicionário Aberto."]
+  };
+ }catch{return null;}
+};
 const runLookup=async(word,context,level,status,button,forceAdd=false)=>{
  document.querySelectorAll(".lexical-match-list").forEach(el=>el.remove());
  const cleanQuery=String(word||"").trim().toLocaleLowerCase("pt-PT");
@@ -3109,15 +3519,18 @@ const runLookup=async(word,context,level,status,button,forceAdd=false)=>{
   }
   if(match?.relations?.length&&!context&&!isLegacyCustom){showLexicalMatches(cleanQuery,match.relations,status,()=>runLookup(cleanQuery,context,level,status,button,true));return}
  }
- lookupBusy=true;button.disabled=true;button.textContent="A preparar…";status.textContent="A verificar em português e a preparar a imagem WebP…";
+ lookupBusy=true;button.disabled=true;button.textContent="A preparar…";status.textContent="A procurar no dicionário e nas imagens locais…";
  try{
-  let entryData;let sourceTag="open-dictionary-local";
+  let entryData=null;let sourceTag="open-dictionary-local";
   try{
+   if(!serverApiAvailable||!/^https?:$/i.test(location.protocol))throw new Error("local-only");
    const response=await fetch("/api/word-explanation",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({word:cleanQuery,variety,interfaceLanguage:"pt",level,includeAllMeanings:true,context})});
+   if(response.status===404||response.status===405){serverApiAvailable=false;throw new Error("no-server-api");}
    if(!response.ok){
-    let problem={};try{problem=await response.json()}catch{}
+    const ctype=response.headers.get("content-type")||"";
+    let problem={};if(ctype.includes("json")){try{problem=await response.json()}catch{}}
     const msg=problem.error||`Erro ${response.status}`;
-    if(response.status>=400&&response.status<500){
+    if((response.status===400||response.status===422)&&ctype.includes("json")){
      throw Object.assign(new Error(msg),{noOfflineFallback:true});
     }
     throw new Error(msg);
@@ -3125,12 +3538,14 @@ const runLookup=async(word,context,level,status,button,forceAdd=false)=>{
    const data=await response.json();entryData=validateGeneratedEntry(data,cleanQuery,variety);sourceTag=data.editorialStatus==="ai-generated-review-pending"?"AI":(data.editorialStatus||"open-dictionary-local");
   }catch(fetchErr){
    if(fetchErr?.noOfflineFallback)throw fetchErr;
-   const offlineLemma=inferOfflineVerbLemma(cleanQuery);
-   const hasLocalPic=Boolean(findLocalVocabPictureClient(cleanQuery)||findLocalVocabPictureClient(offlineLemma));
-   if(!OFFLINE_LEXICON[offlineLemma]&&!OFFLINE_LEXICON[cleanQuery]&&!hasLocalPic){
-    throw new Error(navigator.onLine?"Não foi possível verificar esta palavra nos dicionários neste momento.":"Sem ligação à Internet: só é possível consultar offline as palavras já guardadas ou do léxico base.");
+   const browserEntry=await lookupWordInBrowser(cleanQuery,variety,level,context);
+   if(browserEntry){
+    entryData=browserEntry;sourceTag="open-dictionary-local";
+   }else{
+    const cleanWordValid=/^[\p{L}\s'/-]{2,60}$/u.test(cleanQuery);
+    if(!cleanWordValid)throw new Error("Escreve uma palavra em português com pelo menos 2 letras.");
+    entryData=buildOfflineWordLesson(cleanQuery,variety,level,context);sourceTag="local-offline";
    }
-   entryData=buildOfflineWordLesson(cleanQuery,variety,level,context);sourceTag="local-offline";
   }
   const existingMain=customEntries.find(e=>e.variety===variety&&lexicalKey(e.word)===lexicalKey(entryData.word));
   if(existingMain&&!forceAdd){
@@ -3139,11 +3554,11 @@ const runLookup=async(word,context,level,status,button,forceAdd=false)=>{
   }
   const duplicateDraft=draftEntries.find(e=>e.variety===variety&&(lexicalKey(e.word)===lexicalKey(entryData.word)||lexicalKey(e.word)===lexicalKey(cleanQuery))&&(!context||(e.contextNote||"")===entryData.contextNote));
   const id=duplicateDraft?.id||`local-${variety}-${Date.now()}`;
-  const fallbackImg=entryData.imageFallback||`/api/word-illustration?word=${encodeURIComponent(entryData.word)}&pos=${encodeURIComponent(entryData.pos||"")}&theme=${encodeURIComponent(entryData.theme||"")}`;
+  const fallbackImg=entryData.imageFallback||(serverApiAvailable?`/api/word-illustration?word=${encodeURIComponent(entryData.word)}&pos=${encodeURIComponent(entryData.pos||"")}&theme=${encodeURIComponent(entryData.theme||"")}`:offlineSvgUrl(entryData.word,entryData.pos));
   const saved={...entryData,word:String(entryData.word||cleanQuery).toLocaleLowerCase("pt-PT"),id,variety,source:sourceTag,image:entryData.image||fallbackImg,imageFallback:fallbackImg,alt:entryData.alt||`Ilustração de ${entryData.word}`,pendingSync:true};
   if(duplicateDraft)draftEntries=draftEntries.map(e=>e.id===id?saved:e);else draftEntries.unshift(saved);
   store.set("draftEntries",draftEntries);
-  await saveDraftToServer(saved);
+  if(serverApiAvailable)await saveDraftToServer(saved);
   status.textContent=`“${saved.word}” foi guardada na pasta de novas palavras para revisão.`;
   lesson(id);
  }catch(err){status.textContent=err.message||"Nenhuma palavra encontrada em português.";}
@@ -3161,7 +3576,7 @@ if(data.variety&&data.variety!==requestedVariety)throw new Error("A resposta vei
 if(data.conjugations!==undefined&&(!Array.isArray(data.conjugations)||data.conjugations.some(t=>!t||typeof t.tense!=="string"||!Array.isArray(t.forms))))throw new Error("As tabelas de conjugação não são válidas.");
 if(data.pronunciation!==undefined&&(!data.pronunciation||!Array.isArray(data.pronunciation.syllables)||data.pronunciation.syllables.length>12||data.pronunciation.syllables.some(x=>typeof x!=="string"||x.length>30)||!Number.isInteger(data.pronunciation.stress)||data.pronunciation.stress<0||data.pronunciation.stress>=data.pronunciation.syllables.length||typeof (data.pronunciation.ipa||"")!=="string"||typeof (data.pronunciation.note||"")!=="string"))throw new Error("Os dados de pronúncia não são válidos.");
 const cleanW=String(data.word||requestedWord).trim().toLocaleLowerCase("pt-PT");
-const fb=`/api/word-illustration?word=${encodeURIComponent(cleanW)}&pos=${encodeURIComponent(String(data.pos||""))}&theme=${encodeURIComponent(String(data.theme||""))}`;
+const fb=serverApiAvailable?`/api/word-illustration?word=${encodeURIComponent(cleanW)}&pos=${encodeURIComponent(String(data.pos||""))}&theme=${encodeURIComponent(String(data.theme||""))}`:offlineSvgUrl(cleanW,data.pos);
 return {word:cleanW,pos:String(data.pos),level:String(data.level),meaning:String(data.meaning),meanings:Array.isArray(data.meanings)?data.meanings:[],syn:data.syn,ant:data.ant,related:data.related,expressions:data.expressions,examples:data.examples,forms:String(data.forms),grammarNotes:Array.isArray(data.grammarNotes)?data.grammarNotes:[],conjugations:Array.isArray(data.conjugations)?data.conjugations:[],pronunciation:data.pronunciation||null,theme:String(data.theme),variety:requestedVariety,contextNote:typeof data.contextNote==="string"?data.contextNote:"",image:typeof data.image==="string"&&data.image.trim()?data.image.trim():fb,images:Array.isArray(data.images)?data.images:[],photoMode:typeof data.photoMode==="string"?data.photoMode:"",icon:typeof data.icon==="string"?data.icon:"",imageFallback:typeof data.imageFallback==="string"&&data.imageFallback.trim()?data.imageFallback.trim():fb,alt:typeof data.alt==="string"&&data.alt.trim()?data.alt.trim():`Ilustração de ${cleanW}`};
 }
 let lessonRenderSeq=0;
@@ -3602,8 +4017,33 @@ let crosswordDifficulty=store.get("crosswordDifficulty","medio"),crosswordClueTy
 let crosswordStats=store.get("crosswordStats",{points:0,puzzles:0,hints:0});
 let speechRunId=0;
 let activeFallbackAudio=null;
+let sharedTtsAudio=null;
 let speechDebounceTimer=null;
+let speechWatchdogTimer=null;
 let audioToastTimer=null;
+function ensureSharedTtsAudio(){
+ if(!sharedTtsAudio){
+  sharedTtsAudio=typeof Audio==="function"?new Audio():document.createElement("audio");
+  try{sharedTtsAudio.preload="auto";sharedTtsAudio.referrerPolicy="no-referrer";}catch{}
+  try{if(sharedTtsAudio.setAttribute)sharedTtsAudio.setAttribute("referrerpolicy","no-referrer");}catch{}
+ }
+ return sharedTtsAudio;
+}
+function primeSharedTtsAudio(){
+ try{
+  const a=ensureSharedTtsAudio();
+  a.load();
+ }catch{}
+}
+function clearSpeechStatus(){
+ clearTimeout(audioToastTimer);
+ const toast=document.querySelector("#pcmAudioToast");
+ if(toast){toast.hidden=true;toast.textContent="";}
+ const target=document.querySelector("#speechStatus")||document.querySelector("#feedback")||document.querySelector("#noteStatus");
+ if(target&&/^(A reproduzir|A preparar|Áudio concluído|Diálogo concluído|Áudio parado)/i.test((target.textContent||"").trim())){
+  target.textContent="";
+ }
+}
 function speechStatus(message,autoHide=false){
  const target=document.querySelector("#speechStatus")||document.querySelector("#feedback")||document.querySelector("#noteStatus");
  if(target){target.textContent=message;}
@@ -3621,11 +4061,11 @@ function selectPortugueseVoice(locale){
  let voices=[];
  try{voices=window.speechSynthesis.getVoices()||[]}catch(_){}
  const normalized=locale.toLowerCase();
- const exact=voices.find(v=>(v.lang||"").toLowerCase()===normalized);
+ const exact=voices.find(v=>(v.lang||"").toLowerCase().replace("_","-")===normalized);
  if(exact)return exact;
- const regional=voices.find(v=>(v.lang||"").toLowerCase().startsWith("pt-")&&(v.lang||"").toLowerCase().includes(normalized));
+ const regional=voices.find(v=>{const l=(v.lang||"").toLowerCase().replace("_","-");return l.startsWith("pt-")&&l.includes(normalized.slice(-2));});
  if(regional)return regional;
- return voices.find(v=>(v.lang||"").toLowerCase().startsWith("pt"))||voices.find(v=>v.default)||null;
+ return voices.find(v=>(v.lang||"").toLowerCase().startsWith("pt"))||null;
 }
 function speechErrorMessage(error){
  const messages={
@@ -3639,111 +4079,187 @@ function speechErrorMessage(error){
  return messages[error]||`Não foi possível reproduzir o áudio (${error||"erro"}). Tenta novamente.`;
 }
 function stopFallbackAudio(){
+ clearTimeout(speechWatchdogTimer);
  if(activeFallbackAudio){
-  try{activeFallbackAudio.onended=null;activeFallbackAudio.onerror=null;activeFallbackAudio.pause();activeFallbackAudio.removeAttribute("src");activeFallbackAudio.load();}catch{}
+  try{activeFallbackAudio.onplay=null;activeFallbackAudio.onended=null;activeFallbackAudio.onerror=null;activeFallbackAudio.pause();activeFallbackAudio.removeAttribute("src");activeFallbackAudio.load();}catch{}
   activeFallbackAudio=null;
  }
 }
 function speakWithServerFallback(text,rate,locale,runId,onDone){
- const canHttp=location.protocol==="http:"||location.protocol==="https:";
  const clean=String(text||"").replace(/\s+/g," ").trim().slice(0,220);
- if(!canHttp||!clean){
+ if(!clean){
+  setAudioStudioSpeaking(false);
+  return false;
+ }
+ const urls=[];
+ const isHttpOrigin=/^https?:$/i.test(location.protocol);
+ if(isHttpOrigin&&serverApiAvailable){
+  urls.push(`/api/tts?lang=${encodeURIComponent(locale)}&text=${encodeURIComponent(clean)}`);
+ }
+ if(navigator.onLine!==false){
+  urls.push(`https://translate.googleapis.com/translate_tts?ie=UTF-8&client=gtx&tl=${encodeURIComponent(locale)}&q=${encodeURIComponent(clean)}`);
+  urls.push(`https://translate.googleapis.com/translate_tts?ie=UTF-8&client=tw-ob&tl=${encodeURIComponent(locale)}&q=${encodeURIComponent(clean)}`);
+ }
+ if(!urls.length){
   setAudioStudioSpeaking(false);
   speechStatus("Ativa uma voz portuguesa nas definições do dispositivo ou liga-te à Internet.",true);
   return false;
  }
  stopFallbackAudio();
- try{
-  const url=`/api/tts?lang=${encodeURIComponent(locale)}&text=${encodeURIComponent(clean)}`;
-  const audio=new Audio(url);
-  audio.playbackRate=Math.max(0.65,Math.min(1.2,Number(rate)||1));
-  activeFallbackAudio=audio;
-  audio.onplay=()=>{if(runId===speechRunId){setAudioStudioSpeaking(true);speechStatus("A reproduzir áudio português…");}};
-  audio.onended=()=>{
+ const audio=ensureSharedTtsAudio();
+ activeFallbackAudio=audio;
+ let idx=0;
+ const tryNextUrl=()=>{
+  if(runId!==speechRunId){return;}
+  if(idx>=urls.length){
    if(activeFallbackAudio===audio)activeFallbackAudio=null;
-   if(runId===speechRunId){
-    setAudioStudioSpeaking(false);
-    if(typeof onDone==="function")onDone();
+   setAudioStudioSpeaking(false);
+   speechStatus("Áudio indisponível offline sem voz portuguesa instalada no dispositivo.",true);
+   return;
+  }
+  const url=urls[idx++];
+  try{
+   audio.onplay=()=>{if(runId===speechRunId){setAudioStudioSpeaking(true);speechStatus("A reproduzir áudio português…");}};
+   audio.onended=()=>{
+    if(activeFallbackAudio===audio)activeFallbackAudio=null;
+    if(runId===speechRunId){
+     setAudioStudioSpeaking(false);
+     if(typeof onDone==="function")onDone();
+    }
+   };
+   audio.onerror=()=>{
+    if(runId!==speechRunId)return;
+    if(url.startsWith("/api/tts"))serverApiAvailable=false;
+    tryNextUrl();
+   };
+   audio.src=url;
+   audio.playbackRate=Math.max(0.65,Math.min(1.2,Number(rate)||1));
+   const p=audio.play();
+   if(p&&typeof p.catch==="function"){
+    p.catch(err=>{
+     if(runId!==speechRunId)return;
+     if(err&&err.name==="NotAllowedError"){
+      setAudioStudioSpeaking(false);
+      speechStatus("Toca novamente no botão ▶ Ouvir para ativar o som.",true);
+      return;
+     }
+     if(url.startsWith("/api/tts"))serverApiAvailable=false;
+     tryNextUrl();
+    });
    }
-  };
-  audio.onerror=()=>{
-   if(activeFallbackAudio===audio)activeFallbackAudio=null;
-   if(runId===speechRunId){
-    setAudioStudioSpeaking(false);
-    speechStatus("Áudio indisponível offline sem voz instalada no dispositivo.",true);
-   }
-  };
-  audio.play().catch(()=>{
-   if(runId===speechRunId){setAudioStudioSpeaking(false);speechStatus("Toca novamente no botão ▶ Ouvir.",true);}
-  });
-  return true;
- }catch{
-  setAudioStudioSpeaking(false);
-  return false;
- }
+  }catch{tryNextUrl();}
+ };
+ tryNextUrl();
+ return true;
 }
-function speakUtterance(text,rate,runId,onDone,localeOverride=""){
+let deviceSpeechSilent=false;
+function speakUtterance(text,rate,runId,onDone,localeOverride="",delayMs=0){
  const locale=localeOverride==="pt-PT"||localeOverride==="pt-BR"?localeOverride:speechLocale();
- if(!speechAvailable()){
+ const voice=speechAvailable()?selectPortugueseVoice(locale):null;
+ let availableVoiceCount=0;
+ if(speechAvailable()){try{availableVoiceCount=(window.speechSynthesis.getVoices()||[]).length;}catch{}}
+ if(!speechAvailable()||((deviceSpeechSilent||(availableVoiceCount>0&&!voice))&&navigator.onLine!==false)){
   return speakWithServerFallback(text,rate,locale,runId,onDone);
  }
+ let started=false;
+ let finished=false;
  const utterance=new SpeechSynthesisUtterance(String(text));
  utterance.lang=locale;
  utterance.rate=Math.max(0.6,Math.min(1.2,Number(rate)||1));
- const voice=selectPortugueseVoice(locale);
  if(voice)utterance.voice=voice;
- utterance.onstart=()=>{if(runId===speechRunId){setAudioStudioSpeaking(true);speechStatus("A reproduzir áudio…");}};
- utterance.onend=()=>{if(runId===speechRunId){setAudioStudioSpeaking(false);if(typeof onDone==="function")onDone();}};
+ utterance.onstart=()=>{
+  started=true;
+  deviceSpeechSilent=false;
+  clearTimeout(speechWatchdogTimer);
+  if(runId===speechRunId){setAudioStudioSpeaking(true);speechStatus("A reproduzir áudio…");}
+ };
+ utterance.onend=()=>{
+  finished=true;
+  clearTimeout(speechWatchdogTimer);
+  if(runId===speechRunId){setAudioStudioSpeaking(false);if(typeof onDone==="function")onDone();}
+ };
  utterance.onerror=(event)=>{
+  finished=true;
+  clearTimeout(speechWatchdogTimer);
   if(runId!==speechRunId)return;
   setAudioStudioSpeaking(false);
   if(event&&["canceled","interrupted"].includes(event.error))return;
-  if(["voice-unavailable","language-unavailable","synthesis-failed"].includes(event&&event.error)){
-   if(speakWithServerFallback(text,rate,locale,runId,onDone))return;
-  }
+  if(speakWithServerFallback(text,rate,locale,runId,onDone))return;
   speechRunId++;
   speechStatus(speechErrorMessage(event&&event.error),true);
  };
- clearTimeout(speechDebounceTimer);
- speechDebounceTimer=setTimeout(()=>{
+ const startSpeak=()=>{
   if(runId!==speechRunId)return;
+  clearTimeout(speechWatchdogTimer);
+  speechWatchdogTimer=setTimeout(()=>{
+   if(!started&&!finished&&runId===speechRunId){
+    deviceSpeechSilent=true;
+    try{window.speechSynthesis.cancel();}catch{}
+    speakWithServerFallback(text,rate,locale,runId,onDone);
+   }
+  },1200);
   try{
-   window.speechSynthesis.resume();
+   if(window.speechSynthesis.paused&&typeof window.speechSynthesis.resume==="function")window.speechSynthesis.resume();
    window.speechSynthesis.speak(utterance);
   }catch(error){
+   clearTimeout(speechWatchdogTimer);
    if(!speakWithServerFallback(text,rate,locale,runId,onDone)){
     setAudioStudioSpeaking(false);
     if(runId===speechRunId){speechRunId++;speechStatus(speechErrorMessage(error&&error.name),true);}
    }
   }
- },35);
+ };
+ clearTimeout(speechDebounceTimer);
+ if(delayMs>0){
+  speechDebounceTimer=setTimeout(startSpeak,delayMs);
+ }else{
+  startSpeak();
+ }
  return true;
 }
 function speechAvailable(){return "speechSynthesis"in window&&typeof window.SpeechSynthesisUtterance==="function"}
 function speakWord(word,rate=1,localeOverride=""){
  clearTimeout(speechDebounceTimer);
+ clearTimeout(speechWatchdogTimer);
  stopFallbackAudio();
- if(speechAvailable()){try{window.speechSynthesis.cancel();}catch{}}
+ primeSharedTtsAudio();
+ let wasBusy=false;
+ if(speechAvailable()){
+  try{
+   wasBusy=Boolean(window.speechSynthesis.speaking||window.speechSynthesis.pending);
+   if(wasBusy)window.speechSynthesis.cancel();
+  }catch{}
+ }
  const runId=++speechRunId;
- speechStatus("A preparar a voz portuguesa…");
- return speakUtterance(word,rate,runId,()=>speechStatus("Áudio concluído.",true),localeOverride);
+ const stEl=document.querySelector("#speechStatus");
+ if(stEl)stEl.textContent="A preparar a voz portuguesa…";
+ return speakUtterance(word,rate,runId,()=>clearSpeechStatus(),localeOverride,wasBusy?40:0);
 }
 function speakDialogue(turns,rate=1){
  clearTimeout(speechDebounceTimer);
+ clearTimeout(speechWatchdogTimer);
  stopFallbackAudio();
+ primeSharedTtsAudio();
  if(!Array.isArray(turns)||!turns.length){speechStatus("Este diálogo não contém falas para reproduzir.",true);return false}
- if(speechAvailable()){try{window.speechSynthesis.cancel();}catch{}}
+ let wasBusy=false;
+ if(speechAvailable()){
+  try{
+   wasBusy=Boolean(window.speechSynthesis.speaking||window.speechSynthesis.pending);
+   if(wasBusy)window.speechSynthesis.cancel();
+  }catch{}
+ }
  const runId=++speechRunId;
  let index=0;
- speechStatus("A preparar o diálogo…");
- const playNext=()=>{
+ const stEl=document.querySelector("#speechStatus");
+ if(stEl)stEl.textContent="A preparar o diálogo…";
+ const playNext=(delayMs=0)=>{
   if(runId!==speechRunId)return;
-  if(index>=turns.length){setAudioStudioSpeaking(false);speechStatus("Diálogo concluído.",true);return}
+  if(index>=turns.length){setAudioStudioSpeaking(false);clearSpeechStatus();return}
   const turn=turns[index++];
-  if(!Array.isArray(turn)||turn.length<2){playNext();return}
-  speakUtterance(`${turn[0]}. ${turn[1]}`,rate,runId,()=>{if(runId===speechRunId)window.setTimeout(playNext,100)});
+  if(!Array.isArray(turn)||turn.length<2){playNext(0);return}
+  speakUtterance(`${turn[0]}. ${turn[1]}`,rate,runId,()=>{if(runId===speechRunId)window.setTimeout(()=>playNext(0),90)},"",delayMs);
  };
- playNext();
+ playNext(wasBusy?40:0);
  return true;
 }
 function stopActiveRecorder(){
@@ -3765,11 +4281,12 @@ function stopActiveRecorder(){
 function stopSpeech(keepRecorder=false){
  speechRunId++;
  clearTimeout(speechDebounceTimer);
+ clearTimeout(speechWatchdogTimer);
  setAudioStudioSpeaking(false);
  stopFallbackAudio();
  if(window.speechSynthesis?.cancel){try{window.speechSynthesis.cancel();}catch{}}
  if(!keepRecorder)stopActiveRecorder();
- speechStatus("Áudio parado.",true);
+ clearSpeechStatus();
 }
 if(window.speechSynthesis?.addEventListener){
  try{window.speechSynthesis.addEventListener("voiceschanged",()=>{selectPortugueseVoice(speechLocale())})}catch(_){}
@@ -4489,7 +5006,7 @@ document.querySelector("#nextGame").onclick=()=>{gameIndex++;gameFeedback="";act
 // Local music library: audio files are stored in IndexedDB, not localStorage.
 const musicDBName="pcm-music-library",musicStoreName="tracks";let musicQueue=[],currentTrackId=null,currentObjectUrl=null,musicShuffle=false,musicRepeat="off",musicPlaylists=store.get("musicPlaylists",[]);
 const musicAudio=document.querySelector("#musicAudio");
-function openMusicDB(){return new Promise((resolve,reject)=>{if(!("indexedDB" in window)){reject(new Error("O armazenamento de música não está disponível neste navegador."));return}const req=indexedDB.open(musicDBName,1);req.onupgradeneeded=()=>{const db=req.result;if(!db.objectStoreNames.contains(musicStoreName))db.createObjectStore(musicStoreName,{keyPath:"id"})};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error||new Error("Não foi possível abrir a biblioteca."))})}
+function openMusicDB(){return new Promise((resolve,reject)=>{if(!("indexedDB" in window)||!window.indexedDB){reject(new Error("O armazenamento de música não está disponível neste navegador."));return}const req=window.indexedDB.open(musicDBName,1);req.onupgradeneeded=()=>{const db=req.result;if(!db.objectStoreNames.contains(musicStoreName))db.createObjectStore(musicStoreName,{keyPath:"id"})};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error||new Error("Não foi possível abrir a biblioteca."))})}
 async function musicDBAction(mode,value){const db=await openMusicDB();return new Promise((resolve,reject)=>{const tx=db.transaction(musicStoreName,mode==="getAll"||mode==="get"?"readonly":"readwrite"),st=tx.objectStore(musicStoreName);let req=mode==="getAll"?st.getAll():mode==="get"?st.get(value):mode==="put"?st.put(value):st.delete(value),result;req.onsuccess=()=>{result=req.result};req.onerror=()=>reject(req.error);tx.oncomplete=()=>{db.close();resolve(result)};tx.onerror=()=>{db.close();reject(tx.error)}})}
 async function loadMusicTracks(){try{musicQueue=(await musicDBAction("getAll")).sort((a,b)=>a.addedAt-b.addedAt);return musicQueue}catch(err){console.warn(err);musicQueue=[];return []}}
 function formatAudioTime(n){if(!Number.isFinite(n))return "0:00";return `${Math.floor(n/60)}:${String(Math.floor(n%60)).padStart(2,"0")}`}
@@ -4936,7 +5453,7 @@ const PCM_PDFJS_VERSION="4.10.38";
 let pdfjsPromise=null, activePdf=null, activePdfId=null, activePdfPage=1, activePdfText="", activePdfZoom=1;
 let epubPromise=null, activeEpub=null, activeEpubRendition=null, activeEpubId=null, activeEpubSelection="";
 const libraryMeta=()=>store.get("libraryMeta",{});
-function pdfDb(){return new Promise((resolve,reject)=>{const req=indexedDB.open("pcm-library",1);req.onupgradeneeded=()=>{const db=req.result;if(!db.objectStoreNames.contains("books"))db.createObjectStore("books",{keyPath:"id"})};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
+function pdfDb(){return new Promise((resolve,reject)=>{if(!("indexedDB"in window)||!window.indexedDB){reject(new Error("A biblioteca local não está disponível neste navegador."));return}const req=window.indexedDB.open("pcm-library",1);req.onupgradeneeded=()=>{const db=req.result;if(!db.objectStoreNames.contains("books"))db.createObjectStore("books",{keyPath:"id"})};req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error)})}
 async function savePdfBlob(book){const db=await pdfDb();return new Promise((resolve,reject)=>{const tx=db.transaction("books","readwrite");tx.objectStore("books").put(book);tx.oncomplete=()=>{db.close();resolve()};tx.onerror=()=>{db.close();reject(tx.error)}})}
 async function getPdfBlob(id){const db=await pdfDb();return new Promise((resolve,reject)=>{const tx=db.transaction("books","readonly"),req=tx.objectStore("books").get(id);req.onsuccess=()=>{db.close();resolve(req.result||null)};req.onerror=()=>{db.close();reject(req.error)}})}
 async function deletePdfBlob(id){const db=await pdfDb();return new Promise((resolve,reject)=>{const tx=db.transaction("books","readwrite");tx.objectStore("books").delete(id);tx.oncomplete=()=>{db.close();resolve()};tx.onerror=()=>{db.close();reject(tx.error)}})}
@@ -6372,7 +6889,18 @@ window.addEventListener("appinstalled",()=>{
  syncInstallUi();
 });
 
-function render(){destroyLinguaMap();stopActiveRecorder();shell();({home,plan,words,grammar,daily,lingua,library,cards,games:gamesView,music,progress,settings}[currentView]||home)();updateConnectionStatus();syncInstallUi()}
+function render(){
+ destroyLinguaMap();stopActiveRecorder();shell();
+ try{
+  const fn={home,plan,words,grammar,daily,lingua,library,cards,games:gamesView,music,progress,settings}[currentView]||home;
+  const out=fn();
+  if(out&&typeof out.catch==="function")out.catch(err=>console.warn("Erro assíncrono na vista:",err));
+ }catch(err){
+  console.error("Erro ao abrir vista:",err);
+  if(app)app.innerHTML=`<div class="panel"><h2>Não foi possível abrir esta secção</h2><p class="muted">${esc(err?.message||"Ocorreu um erro inesperado.")}</p><div class="searchrow"><button type="button" class="primary" onclick="currentView='home';render()">Voltar ao Início</button></div></div>`;
+ }
+ updateConnectionStatus();syncInstallUi();
+}
 function route(e){let b=e.target.closest("[data-view],[data-open]");if(!b)return;stopSpeech(false);if(b.dataset.open){lesson(b.dataset.open);return}if(b.dataset.view){currentView=b.dataset.view;if(currentView!=="cards")cardPracticeUnitId=null;if(currentView!=="grammar")planReturnUnitId=null;flipped=false;render()}}
 document.addEventListener("click",route);document.querySelector("#varietyBtn").onclick=()=>{stopSpeech(false);variety=variety==="pt-PT"?"pt-BR":"pt-PT";store.set("variety",variety);activePracticeListId="all";store.set("activePracticeListId","all");linguaScope="country";linguaRegion="Todos";resetLinguaCamera();linguaPlaceIndex=0;applyVarietyTheme();render()};
 if(document.querySelector("#installAppBtn"))document.querySelector("#installAppBtn").onclick=()=>triggerAppInstall();

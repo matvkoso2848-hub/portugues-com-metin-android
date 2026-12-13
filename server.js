@@ -3860,7 +3860,8 @@ async function cropVocabPictures(inputBuf, opts = {}) {
 }
 
 const server = http.createServer(async (req, res) => {
-  const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
+ try {
+  const url = new URL(req.url || '/', `http://${req.headers.host || 'localhost'}`);
 
   if (req.method === 'POST' && url.pathname === '/api/word-explanation') {
     const ip = (req.headers['x-forwarded-for'] || req.socket.remoteAddress || 'local').toString().split(',')[0].trim();
@@ -4617,6 +4618,8 @@ const server = http.createServer(async (req, res) => {
         'conversation-data.js',
         'lingua-data.js',
         'vocab-extra-data.js',
+        'vocab-pictures-static.js',
+        'vocab-pictures-static.json',
         'sw.js',
         'manifest.webmanifest',
         'server.js',
@@ -4750,17 +4753,27 @@ const server = http.createServer(async (req, res) => {
   }
 
   if ((req.method === 'GET' || req.method === 'HEAD') && (url.pathname === '/' || url.pathname.startsWith('/'))) {
-    const rel = decodeURIComponent(url.pathname === '/' ? '/index.html' : url.pathname);
+    let rel;
+    try {
+      rel = decodeURIComponent(url.pathname === '/' ? '/index.html' : url.pathname);
+    } catch {
+      return send(res, 400, { error: 'URL inválido.' });
+    }
     const file = path.resolve(ROOT, '.' + rel);
     if (!file.startsWith(ROOT + path.sep) && file !== path.join(ROOT, 'index.html')) {
       return send(res, 403, { error: 'Acesso recusado.' });
     }
     fs.readFile(file, (err, data) => {
       if (err) return send(res, 404, { error: 'Ficheiro não encontrado.' });
-      res.writeHead(200, {
-        'Content-Type': mime[path.extname(file)] || 'application/octet-stream',
+      const ext = path.extname(file).toLowerCase();
+      const headers = {
+        'Content-Type': mime[ext] || 'application/octet-stream',
         'X-Content-Type-Options': 'nosniff'
-      });
+      };
+      if (ext === '.html' || ext === '.js' || ext === '.css' || ext === '.json' || ext === '.webmanifest') {
+        headers['Cache-Control'] = 'no-cache';
+      }
+      res.writeHead(200, headers);
       if (req.method === 'HEAD') return res.end();
       res.end(data);
     });
@@ -4768,6 +4781,18 @@ const server = http.createServer(async (req, res) => {
   }
 
   send(res, 404, { error: 'Não encontrado.' });
+ } catch (err) {
+  console.error('Erro no pedido HTTP:', err && err.message ? err.message : err);
+  if (!res.headersSent) {
+    try { send(res, 500, { error: 'Erro interno do servidor.' }); } catch {}
+  } else {
+    try { res.end(); } catch {}
+  }
+ }
+});
+
+process.on('unhandledRejection', err => {
+  console.error('Rejeição não tratada:', err && err.message ? err.message : err);
 });
 
 server.listen(PORT, HOST, () => console.log(`Português com Metin disponível em http://${HOST}:${PORT}`));

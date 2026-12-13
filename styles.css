@@ -1144,6 +1144,35 @@ html[data-variety] .tabs button.active{border-radius:12px}
 @media(max-width:560px){
  .pronunciation-actions button,.lesson-voice-clip button{min-height:44px}
  .install-app-btn{min-height:40px}
+ .tabs{scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+ .tabs button{scroll-snap-align:center}
 }
 
+.word-search-wrap{position:relative;display:flex;align-items:center;flex:1 1 210px;min-width:0}
+.word-search-wrap input{width:100%;padding-right:42px}
+.word-search-clear{position:absolute;right:8px;min-width:30px;min-height:30px;border-radius:8px;background:var(--sage2);color:var(--ink);font-weight:700;font-size:.9rem;line-height:1;display:inline-flex;align-items:center;justify-content:center}
+.word-search-clear[hidden]{display:none}
+
+/* Zero-level Photo-First Plano Visual Rules & Photo Strips */
+.plan-photo-strip{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:4px 0}
+.plan-photo-chip{display:inline-flex;flex-direction:column;align-items:center;gap:4px;padding:7px 10px;min-width:66px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--surface-tint);color:var(--ink);font-size:.82rem;font-weight:700;cursor:pointer;transition:border-color .15s,background-color .15s,transform .15s}
+.plan-photo-chip:hover{border-color:var(--sage);background:var(--paper);transform:translateY(-1px)}
+.plan-photo-chip img{width:46px;height:46px;object-fit:contain;display:block;border-radius:8px;background:var(--paper);padding:2px}
+.plan-photo-chip span{line-height:1.15}
+
+.plan-visual-rule-card{display:grid;gap:12px;padding:16px;border-radius:14px;border:1px solid var(--line);background:var(--paper)}
+.plan-visual-rule-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
+.plan-visual-rule-head h4{margin:0;font-size:1.12rem;color:var(--ink)}
+.plan-visual-rule-rows{display:grid;gap:10px}
+.plan-visual-rule-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 12px;border-radius:13px;border:1px solid var(--line);background:var(--surface-tint)}
+.plan-visual-rule-left{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.plan-visual-rule-right{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-left:auto}
+.plan-visual-rule-right strong{font-size:1.05rem;color:var(--ink)}
+
+.prog-a0-eq{justify-content:center}
+@media(max-width:560px){
+ .plan-visual-rule-right{margin-left:0;width:100%;justify-content:space-between}
+ .plan-photo-chip{min-width:58px;padding:6px 8px}
+ .plan-photo-chip img{width:40px;height:40px}
+}
 
